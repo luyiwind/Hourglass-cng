@@ -1,0 +1,4177 @@
+{
+    "publicConfig": {
+        "rewardAdFreeMinutes": 360,
+        "rewardTrialMinutes": 120,
+        "rewardFuncMinutes": 120,
+        "interstitialInterval": 60,
+        "adMinFocusMinutes": 15,
+        "interstitialChance": 0.5,
+        "reviewRequestCount": 2,
+        "reviewMinFocusMinutes": 2,
+        "bottomBg": "__enc_v2__:SQeNUQkUKMWZW8f3IWqK8jcHJxEsVkpOIDBeDBFBEE1aDionVT4UJixZEylXXhYmAjcHcQETEHA6MhQEDAZDHR06ITpaMQMrPF0EEQtIKBYEIx4gEkQvO1lKQw0WFRokBSYUSwsKBw0HF3E7HHAkOioREh4+NB9fCggUcAgeMxMWAUYSGww/A1xWAycmAxs9C0cbUQ4D",
+        "contentUpdateUrl": "__enc_v2__:RCf8bUEGfGWob+n9i8o5CxshJy8saHpGGD0LCEcFPBBPEyEHBCoWaSUKSR0MFgQ4Pj4QH2EwMQQdEVsxMxY9RgBHAjYXPFddGhUwMU9MWBEnFRpMX0wXBBlRPjsWfAsaPQdTP1EBBngKMRNNERcgAxBIN1UfRgUwAispHCEMHBwWDSsGaV4fMDE=",
+        "otaL10nUrl": "__enc_v2__:BMp6Sec9ENWiivQVYC424C8nMxUfDnB6BSoqHB5bHVZHOAABOioRWl0wZyEoBR4CHxUAFVs8Ajh8Jw0AChs3Kic+MgIgADNGNgocEF0MBQk7HnU3RDgGFk5dRgEEADYNBxVaGwwDIRIgBwAffzxeOHEFPgsiAx4CV0J8PTEfCh1XNkYgCF4QAAQnPBk9H2kGFgML",
+        "pixabayApiKey": "__enc_key__:TXW+fba1fxuOrfc51C37rlZCdEEGDG9xZUBXS2FGXzxAMkJRaTlUCwNQEwRwYXlACgY=",
+        "fontSuggestions": [
+            "Cabin Sketch",
+            "Rampart One",
+            "Mochiy Pop One",
+            "Londrina Sketch",
+            "Patrick Hand",
+            "ZCOOL QingKe HuangYou",
+            "Baloo 2",
+            "Fredoka",
+            "Comic Neue",
+            "Schoolbell",
+            "Neucha",
+            "ZCOOL KuaiLe",
+            "Luckiest Guy"
+        ],
+        "gallery": [
+            "__enc_v2__:hs+Xw3k9/5/2P9yhD1AYvjsCBhkfDkxKISkFOj4BFkIgPBM1BDMSBjtbVx04SBwtBFVHTRc6F0kKHTILLUd9AhoWMhFOAjwLGkQAMAR9ARULNw==",
+            "__enc_v2__:5uzHOicL2A3kOS1lkD7BKwErF0AsX2NGBlEAOlUDOlhcMAYRVRkXRz9yMR04HiMRNC0SaQEDBnxbMhcLOhpnRDcQOAtaDlktFDMxNVobBgsE",
+            "__enc_v2__:Wuj3BTUb0Bws8O83UzQfNSAnKwMsT2hDLTozUQ0fFV0NMBkTOAUIEABBDzEETQUNFRE/fCwJBVwFIS04FgBGJg45Gz1KFDIXNykUC0IbCRRE",
+            "__enc_v2__:v89uCCF548dxV5XDizwsXzoCKyIADnxbQlEzEVEsE0c3PAYtNDM+PxByDyIEHAASNFUffTE6Ah0uMi1VIhYfJyAWPypbAy8VCAIpEgRcHjABNw==",
+            "__enc_v2__:72aADG7aB3I8ioiqMzp2ZVorIQASZXAfAToYVRMhKVoYXQFCMl5TEBJyLw0BcUI+EgAsRzsAE2g7JVMgUSBfRgEAXyVwAhwHOzoSDn1HEAcc",
+            "__enc_v2__:R46aB+/uDMVIZK/x+hxCUTonQCUBSEZOGwMAKT4hDBo3MCoGAQomJkdBABgUcQMyNBEscVBRFXA6MhIXCSB8OCkgAFctJlw9MAcVXyFSMloOQng=",
+            "__enc_v2__:sN0Ak+5zXxPswZ7hcnbYkBw4ATgGcn1bNToFEVUhDHEkGRwXDgk+PxpeJCI4cQMVVRUfXAgXJR0aAQJVOiB8KxFcDwMRH2dBfSUWEgQPIw9E",
+            "__enc_v2__:Vq7NKLBREW1dOeoYw1YjnxwYKy87TnxbIFErCT4sA08kPSpAAiA+PyxyCg04QkQzVRM7SxZXAh06MhIULT9wOBE/CRAUCWNCZhs2AxMNKW5E",
+            "__enc_v2__:TdmsWwEwhZHM+z+DED68awsHFTcfaUlaBwwzOhcDOlsaDiAbBDMNGhoZUR00Hi8HDjcsXRcRKUMFPgQLVRpDC1UzMzYTNVxQTSgQMBk=",
+            "__enc_v2__:AjYKzCGaRVMQYjMuuayddx0YOC8AZV9nEwZcOgIfBn0BPQMtNABRFiZfADEVTQNRCxMDZjEpH102BCYvDABOBAI/XAAGD2hScUMMBwM=",
+            "__enc_v2__:NjTqpoTMQb5oDDf4iRZFTwknABYWCH1MLQYAA1MfNmk9MDkeEhw+AQBeAAIXTSUCOBFBcQIQJUYFDBI4EABbFD4gHBYeEGcBfCIEERY=",
+            "__enc_v2__:LDJcW3up9FfYivuj1uAH/jsXMzcAW3poIToPBAQsBhwgHBwbNDkVGjtyEDsScQMEBAQAXTE6KVwKJQA4AztOEhM5PzYGJh1lXBIwPUQ=",
+            "__enc_v2__:7rCzSC1E6F+mTKdz2N6N/B4rRAAVZVljEwkzUQgfCXE7MBZCC14yBSZ/PDEgfC8yVy00RzsARl82Gyk4BgVcLwIJBSIBDEwHcSQADgM=",
+            "__enc_v2__:pxfSj5rWCS3Z4kTlh597XAsVAQQAZV9wAgkFLT4sBk0aOhw+BgBRAEN/JAs4XTcmDjofHDYpH0MAGwIVLR9GDlUzDxUtD2hqaSQWBBM=",
+            "__enc_v2__:GUcWoN76ybMne9s/3GE7swQ4FS8WSnAbESkKNj4aOn06GSBAElw+LAFbDyYUGjhRERUsSwIMPnAAHT4ECSBKBDJcMxAePkpVGkcWEDw=",
+            "__enc_v2__:FdS8q4ZP0QbrwsvgA9C3qgsGIREaW0NwADYeCREhBkIbCQEnIDkCQRVyBTxXcTc+BlEscQc6BUpdGVURDCBGFDQzXjoBJk5Eb2IoNg5A",
+            "__enc_v2__:jCqmZylkxSJ1NTQkxyr3kAErHRUDSnx9HhAZBlEfBnFcXTIHV1w+LBBEChwEfAMVNAAQSA0MAnwaAQ0OIgVOKz4ZHwk1PmN5UE0UUQEA",
+            "__enc_v2__:RvpMPHSeRug4S3czVKCYbz0mHQI7ZUodNQQzEFUgABocMDIUAl4UAxp4Dwc4cQIyODYQGhYAEFoaMi0LOgdJOFMkHzoUDENYYXEBBhYv",
+            "__enc_v2__:KYaAi/J17J2C5QxrrOixHjoEIS9HT1p8GxMzEyYfN143XwEBOAUIOzR+ED0OTQYUNAwsQjsJGkwKXQ1XFgB8DikrXjceGkxDQE0lBgMc",
+            "__enc_v2__:+x4CYZ/LazZOO/XxStvFozpEMyUsTHwfBhYcKRUsVVg3DBwGVT8+ED9MUxgrXRkRNCIAcQFVAmhbPwgXVx9oVykFP1cHGmNYRHEwVQc8",
+            "__enc_v2__:CG+q7aQhbHvdDUfQw6jK5BsrKzgaSU56FDoPOj5DUVwJHAYXIA00Bx9eEAI4TSMINQkfXAc3KXA2AQArLTRwUz4+PgMBJnADRnwiEwET",
+            "__enc_v2__:nneBbEAf2pcLd8LBfPdUHhs8JhMADnxcFBYNBAQaFl4JCioBBjMpEh9MNjsSGhwUNRcgTzY6FX02Pz44AyB9HTcTJTdwCh0tFiwrAFYyWBs2VhM=",
+            "__enc_v2__:t5rDcW5yG73G0A9U5dYRFxoYFwQSCF1KBhYACVEQVV0ODAc+MhwHBj9+MQ0EXBkNUxYaHDsQQklbOBcUIhpoJjcUWRJwCjcFHREMAwRdFBM9ImwDdV0=",
+            "__enc_v2__:aHDrqCzB9tRXzWYXJtbQhTsnKxMaU2NwHiIzIggQKVggMCoBICsXHxBEEAdTXEIRBBE7TwcGBmMaHg0UNhpfRBo5CDdcAEQEBDI/DDcUWx4MUAJgF1xY",
+            "__enc_v2__:P0q96+kve/s5/beS/VAOIxoEJgYsZXBGHjozFg0BE0cOXyohOB8NNBBeUT01SAASUwwgHiwJOkwaAQQyE0cfJzcyJQFKIR8dBjsbEy8xDnsoBgE3",
+            "__enc_v2__:YOU/0kBLsR1vd283/T64D1wdGAIAU10bQBZcUQ0DDGY3WxYUBlgHLANMADE1HhwCODYAGjY2QnAcPyY4ExpMBgQqDD1wMjoIACsIGBkDHTYuE3woNhYv",
+            "__enc_v2__:NWLpL7XB+AhVRsvxixwsjzsrGBkfU3xfAAMeKVEhE103AydGBCspQxVBBRgEcQANEykFfRcGFUZdMlUXIiAfJiQDPj1OARMuMSw9V01HDBRC",
+            "__enc_v2__:cGYby27rq0YTVrLxlUazLDcrRgQScnBMLQkfKTMgOhwbXQU+Mgk+ASxOAhg4cTgECwAGHDsXPkYhHjMXNgdKAToABBJwEg1BCwU6Qm89FUgBAw4Fd0JPYg==",
+            "__enc_v2__:sLPGdEfqAK8Sr5RKKTm+2Bw8HUIDCBtaBiIfCTImBE0kCkECVxw+Gj9EAjw4WiISVRcgWw0QKUNbHjMRESxwFRgTMgtoBQUEGCctMjYmDDASGgMJARw=",
+            "__enc_v2__:qqrdIyEcY4QDEbpZ5O6Y0QEXKwMASF9JOxkEMi0hSyZaAEINMhVYQjwjGFsVNx1EPExUZ2UCXm9gBVdmQ2NWTj5lE2wVa38QeBZUBFZRQTMbYgA8LTICGEUTNhEJAC0GPHkbdQNaQ2JUGGJKYw==",
+            "__enc_v2__:cryWQrR9BxPR/0M+DL8JFgkrAS80b3BbGgwCOAQSfQY7HxkACAdaYjA6Hx0lPToVMGFdeEpqUwNjZ1hUbW1HeGsSWk4wBBBJF2cCTGwyKisnTRUfJwgHAXkuOhJ1K0AwFRYWDUVDXFkUFGgMUw==",
+            "__enc_v2__:XVeuUuOGum5+k1fs3smWAhoCABwQXGNwOlkSFAQ0fRYIIDw+Eh8ecSswPnwlAV8zWx0DQlVnQ39WbWFlaktVRGdbQmRlRFQHSlRMFmwAMgcwehNfLQEIBk8qNit1Nhs8HE8eXm5kd1YSB3VwUw==",
+            "__enc_v2__:aM1V249luJC32b70rEECqDsAKzwsX3ofOwgIFyIaSwcmPy8aPgYcTTwaWR8ZLx0dDB95RXleaHdqVGVRS1NTGUYVXABRXlMPcQptdF4SQScGSBQGADIEB0U5HRdoAi0wRE8ReldFRWNUAmJLbw==",
+            "__enc_v2__:BTFq+YricAEuty80Cd+dFgQdHTwsWVlcCCE+FQYHTQYNRzcaEgA7TzYZMkkDJBwVHH5SRFpVCGBtR30NUQBSeAc6FwZgZwU5bVNWPW0EJys9SQcGBDImJ24PGytiFi0wL2oiemJpWXhDNlRMYw==",
+            "__enc_v2__:bluCKSUqfxTtRRAQEOJO+AEBOCMhWXBwBQQVOBNBWyZaGgYkPgFacQAoIXAjGAkhPEFBVmJRXXtEVQt9AEVZWW1TCEF4DUYABEBFB1YHKisbTg8GET4HBnQHHAZ6DwFdPEcwCUNpXFZ5JFtRUw==",
+            "__enc_v2__:1g6Wu2dmuz2vtaWXcnCrdy8EASUQWXBcGzgNK1EfQiYHQxkYEwFaTwUbP1kvCzBEHERdalpdUWYDaUFHaEVLTjEiVwECVhdvZgZjAUsNGTM6XhUKIT4HJ3kDWR1xMSAGBFUWSG5pXHhKBFRUAg==",
+            "__enc_v2__:xUr2sTW+WtRdDOozWA7N6wsEBzgsShtwOw4mEjAscSAcQxEJPkM3QjwcBEYENxsrBkRjR3hean5mVUFUb3t4clZwbVUGIVVAeTFgBncCRzw8XjVbAA4tBEU5PAdYEQIKL1U/YldFRgBULmJUQg==",
+            "__enc_v2__:4EAr7BQiah8wTja7vELwaDsYBEISZXBcHTImDgwVfUcmEEAcNB8bTy8wBGhEBF8RDF5YQmd5WWIAfkRaYGdaWBNVd145QmJsRgFlS2o+MhIGbwUDOh0XJ1MUPBVJDxsDRHkEXlQGY3hPF2Jqbw==",
+            {
+                "url": "__enc_v2__:zQGAWT+DUBtyaU9JjA1nbwQBIQUAX1toBwReBBQHOho6BgEbNBktGhp4EzsOYiMyEQksQjEDRFwFMhQ4CUFnODIPXgYGFV8jDDAFcTIVVw==",
+                "cover": "__enc_v2__:OeV72ydCiuAur4+Yoi1gbDcdGDwsaE5MEyIeOgAFDFw3WxYEVTM0ACZEBVwyfQMILzYAXgE2KU42HlUCOkN8QA06DFVaODA6Mww9En0eMDECWDodEhM7ZWd6MxMxLgM2CChxIAUGDSoHWh1bTCswAUZVPwIsGl8rHDhjNh8SVSksXzwbFlkDShknXTM2AwIcKBABEQ=="
+            },
+            {
+                "url": "__enc_v2__:QSVbhwnTziPGQOxmZe1G1gQHBhksDlpjBjpYNjImBEgLDhM1VTMIBT8fPDE4WiJVFDdHTQE6Gl9bCD4TESxwOAAzMxYHFUxSFRQPJHElI2s=",
+                "cover": "__enc_v2__:eMRJSAbT6EQ3VxHsTkspqCAXBAAmDllfAFEzFikFCVwNHUVCEzMyQxVyPD0CfTwIFQwaRzs6RkZdMikyF0NZQA5RKiIdDgYmPAQ6Fg5HBzZWI08LETg3EGVjXTNBPlkoNjEXXRIfHRsZFEchPEwhGyoGBg0HAwBMLx5TSjYeJisJP3ohBFU+MB0XNhMXCTxQKxwoOj0Z"
+            }
+        ],
+        "musicConfigs": [
+            {
+                "id": "thunderstorm",
+                "names": {
+                    "zh": "雷雨",
+                    "en": "Thunderstorm",
+                    "zh_TW": "雷雨",
+                    "ko": "뇌우",
+                    "ja": "雷雨",
+                    "es": "Tormenta",
+                    "fr": "Orage",
+                    "de": "Gewitter",
+                    "th": "พายุฟ้าคะนอง",
+                    "pt_BR": "Tempestade",
+                    "id": "Badai Petir",
+                    "ru": "Гроза",
+                    "it": "Temporale",
+                    "vi": "Giông bão",
+                    "ar": "عاصفة رعدية",
+                    "hi": "आंधी",
+                    "tr": "Gök Gürültülü Fırtına",
+                    "nl": "Onweersbui",
+                    "pl": "Burza",
+                    "sv": "Åskväder",
+                    "fil": "Bagyo",
+                    "cs": "Bouřka",
+                    "da": "Tordenvejr",
+                    "fi": "Ukkosmyrsky",
+                    "hu": "Zivatar",
+                    "no": "Tordenvær",
+                    "ro": "Furtună",
+                    "sk": "Búrka",
+                    "he": "סופת רעמים"
+                },
+                "cover": "__enc_v2__:a4/Thrd8Ot+mnkp97A6yxgsVBhMAZWhGEwYNABIsKVwaOhMANAAIRyZfNhsGcUIIDjpHRzEpBXw2BD4BNztfQFwqMlZbAjsqMVA6HlgUEDEjZDcnKwAmTmd8JCoqGx42MQFCOFtEHDkHcQowHyEDAQYVIBUWGnJRHBNdBQ5VBCk/SQIkACpQXx03HCIjNgEcRVESQg==",
+                "icon": "cloud-lightning",
+                "hasAnim": true,
+                "isPro": false,
+                "hardcore": false,
+                "limitedFree": true,
+                "badgeText": {
+                    "zh": "限免",
+                    "en": "Free",
+                    "zh_TW": "限免",
+                    "ko": "무료",
+                    "ja": "無料",
+                    "es": "Gratis",
+                    "fr": "Gratuit",
+                    "de": "Gratis",
+                    "th": "ฟรี",
+                    "pt_BR": "Grátis",
+                    "id": "Gratis",
+                    "ru": "Бесплатно",
+                    "it": "Gratis",
+                    "vi": "Miễn phí",
+                    "ar": "مجاني",
+                    "hi": "मुफ्त",
+                    "tr": "Bedava",
+                    "nl": "Gratis",
+                    "pl": "Gratis",
+                    "sv": "Gratis",
+                    "fil": "Libre",
+                    "cs": "Zdarma",
+                    "da": "Gratis",
+                    "fi": "Gratis",
+                    "hu": "Ingyen",
+                    "no": "Gratis",
+                    "ro": "Gratis",
+                    "sk": "Zadarmo",
+                    "he": "חינם"
+                },
+                "badgeIcon": "gift",
+                "animThemeIds": [
+                    "zen",
+                    "blackGold",
+                    "xmas",
+                    "pool",
+                    "beach"
+                ],
+                "bg": "__enc_v2__:KEEcO83zrusf3aKjAjRvZz1APAVBSWdaLQwzBDIfCVgcMBAbFw0EGh8ZEDsvTS8RODoBQhE3BEMlPg04BgBcRFoZCwFGKw4WGDs3LRgOC0cSKVYDUyUJQlwcAjwZIWhoWhoqGAo/Ng9UYhcKBx4DAUgZMH07DCogDl5RASB+MB0LHwUyABUJLEMRARw4Uh8VNxwiNzcbEzEEWzBRFhM=",
+                "url": "__enc_v2__:Tvvj9YxuO5ylljRc66mWAAE4EgMSVkNwMDsbcQMcKxElFxVPNj0OHTsDHlw/BlERTBEqNjYZXFdEfl1KZVRMWUofEio7Og4qdRBUF2prdl4HCkI+OANtAFscFgg+HgxeMzU3LRYMKgIUbw9bJQEGHTYXD04AJjoxWBo9Kgs2fgAxF34ABwAmFQkeEywGW2NgcVIeBERA",
+                "vol": 1,
+                "thunderTimings": [
+                    2.2,
+                    37,
+                    69,
+                    104.5,
+                    137,
+                    180,
+                    205
+                ]
+            },
+            {
+                "id": "light_rain",
+                "names": {
+                    "zh": "小雨",
+                    "en": "Light Rain",
+                    "zh_TW": "小雨",
+                    "ko": "약한 비",
+                    "ja": "小雨",
+                    "es": "Lluvia ligera",
+                    "fr": "Pluie légère",
+                    "de": "Leichter Regen",
+                    "th": "ฝนตกเล็กน้อย",
+                    "pt_BR": "Chuva leve",
+                    "id": "Hujan ringan",
+                    "ru": "Легкий дождь",
+                    "it": "Pioggia leggera",
+                    "vi": "Mưa nhẹ",
+                    "ar": "مطر خفيف",
+                    "hi": "हल्की बारिश",
+                    "tr": "Hafif Yağmur",
+                    "nl": "Lichte regen",
+                    "pl": "Lekki deszcz",
+                    "sv": "Lätt regn",
+                    "fil": "Mahinang ulan",
+                    "cs": "Lehký déšť",
+                    "da": "Let regn",
+                    "fi": "Kevyt sade",
+                    "hu": "Könnyű eső",
+                    "no": "Lett regn",
+                    "ro": "Ploaie ușoară",
+                    "sk": "Ľahký dážď",
+                    "he": "גשם קל"
+                },
+                "cover": "__enc_v2__:95RwnSUvkmDoVHx+dhFw6htGFSUhZVpwOhc/BjQ7UXE7HyAGOB8IQRZLKxwTSyMVMhAscTcJGkobWQIOOgFwOBwcMlBnPgoSDisAVSEHWkU6DjhFTx4HEkQsU3xKWDkJWxQMGxZ9BgUrBAY3XDpdWi0cBxQOXDMsLGEwGgFwGQQUBgMfGxc3BhlQejNdEx0YFDNdMX0wNg48UA==",
+                "bg": "__enc_v2__:r79czKji5Dmn3JCzjhLVhAQ4My8sWU5oHgMrMCZDBnE6GRwtFB80GiFBChoOTTcyERUAZggEKVwfMhI4FjRGPDtFPgd9OTY0OwchUwgNLAFXRyIXFC9kPUQYJRZvXHweFj4dEToxAVoEOysaKgN7AChMF1tFOhUzJgUsSzw7ExsAHlM4BhZJRgsFJVZnMzY0GxUXPi4cawcUHhI6By8=",
+                "icon": "cloud-rain",
+                "hasAnim": true,
+                "isPro": false,
+                "hardcore": false,
+                "badgeText": {
+                    "zh": "限免",
+                    "en": "Free",
+                    "zh_TW": "限免",
+                    "ko": "무료",
+                    "ja": "無料",
+                    "es": "Gratis",
+                    "fr": "Gratuit",
+                    "de": "Gratis",
+                    "th": "ฟรี",
+                    "pt_BR": "Grátis",
+                    "id": "Gratis",
+                    "ru": "Бесплатно",
+                    "it": "Gratis",
+                    "vi": "Miễn phí",
+                    "ar": "مجاني",
+                    "hi": "मुफ्त",
+                    "tr": "Bedava",
+                    "nl": "Gratis",
+                    "pl": "Gratis",
+                    "sv": "Gratis",
+                    "fil": "Libre",
+                    "cs": "Zdarma",
+                    "da": "Gratis",
+                    "fi": "Gratis",
+                    "hu": "Ingyen",
+                    "no": "Gratis",
+                    "ro": "Gratis",
+                    "sk": "Zadarmo",
+                    "he": "חינם"
+                },
+                "badgeIcon": "gift",
+                "anim": [
+                    "rain",
+                    "flash"
+                ],
+                "rainDensity": 2,
+                "animThemeIds": [
+                    "zen",
+                    "blackGold",
+                    "jellyfish",
+                    "cartoonunicorn",
+                    "cartoon",
+                    "whale",
+                    "juice"
+                ],
+                "url": "__enc_v2__:zVMSWr0vH7EITuRW9a/dXAQVHQIsZVxoBjsYXRMaFAIwNE1IURw+RhEwJD0eDi0jWT4mUAwDekFWegZ6WWdZW2BwPioROxsMCABbFUATFhUJfloyFkU=",
+                "vol": 1,
+                "thunderTimings": [
+                    80
+                ]
+            },
+            {
+                "id": "forest",
+                "names": {
+                    "zh": "森林",
+                    "en": "Forest",
+                    "zh_TW": "森林",
+                    "ko": "숲",
+                    "ja": "森",
+                    "es": "Bosque",
+                    "fr": "Forêt",
+                    "de": "Wald",
+                    "th": "ป่า",
+                    "pt_BR": "Floresta",
+                    "id": "Hutan",
+                    "ru": "Лес",
+                    "it": "Foresta",
+                    "vi": "Rừng",
+                    "ar": "غابة",
+                    "hi": "जंगल",
+                    "tr": "Orman",
+                    "nl": "Bos",
+                    "pl": "Las",
+                    "sv": "Skog",
+                    "fil": "Kagubatan",
+                    "cs": "Les",
+                    "da": "Skov",
+                    "fi": "Metsä",
+                    "hu": "Erdő",
+                    "no": "Skog",
+                    "ro": "Pădure",
+                    "sk": "Les",
+                    "he": "יער"
+                },
+                "cover": "__enc_v2__:F73fKfB9fcynZgPxIuCvpTshBCM0b30fHgYzKQQsOmY3G0U6Dhg+ECFeURgScQQCEzoaTRc6JWgfDAQXAztjBiRHKhB8VCcbNiYBHkMGUBkeDRcdJRZZXB8zExA2BRlaFFsUXQAdBzFNNltDFwYAIRIKACAsSwo7IGc2Dg1TDCxGGD0qXw4bEgwROgA4fRsRDi8=",
+                "icon": "trees",
+                "bg": "__enc_v2__:k853dNROvStGYB8C9PFbFjcrREJHaV9GGxU+OgQgFV03MBYCODNRRzQdPFwSZgUALy00WzsRH3wKBDICAxBGIQ0QBAtDKigtFjQ8KlYgQigXEANAJEYXBBJZTEkzHBo2EQ89B1gXGjg9BiUaNhxcAFtBJxQcFBJBcgIHOEM6DAQ4OgdORAEgHTF9FTA+MCEGAD04fB4JPQU=",
+                "url": "__enc_v2__:FGyhyHrdhJvwKEV31Do9kAESKyNHX0ZjEAIIeyM7CD5WDUtxPBoqWQUDGxokMBQQfD4QEDYJTEJibWpwU2VGfGlcFDkIBRxvPUcVVCUDW1MXXUhfPGxeDzoACQsIDgZNKSAVHB8SNGouPT4XADNeAlsYO1gHBSsLThUEDzACBB0DfhIHVH88BiQbH1t4QGdZQwFfQgQGew==",
+                "vol": 1
+            },
+            {
+                "id": "birdsong",
+                "names": {
+                    "zh": "鸟鸣",
+                    "en": "Birdsong",
+                    "zh_TW": "鳥鳴",
+                    "ko": "새소리",
+                    "ja": "鳥のうたい声",
+                    "es": "Canto de pájaros",
+                    "fr": "Chant des oiseaux",
+                    "de": "Vogelgesang",
+                    "th": "เสียงนก",
+                    "pt_BR": "Canto dos pássaros",
+                    "id": "Kicau burung",
+                    "ru": "Пение птиц",
+                    "it": "Canto degli uccelli",
+                    "vi": "Tiếng chim hót",
+                    "ar": "غناء الطيور",
+                    "hi": "पक्षियों का गीत",
+                    "tr": "Kuş Cıvıltısı",
+                    "nl": "Vogelzang",
+                    "pl": "Śpiew ptaków",
+                    "sv": "Fågelsång",
+                    "fil": "Huni ng ibon",
+                    "cs": "Ptačí zpěv",
+                    "da": "Fuglesang",
+                    "fi": "Linnunlaulu",
+                    "hu": "Madárdal",
+                    "no": "Fuglesang",
+                    "ro": "Cântec de păsări",
+                    "sk": "Vtáčí spev",
+                    "he": "שירת ציפורים"
+                },
+                "icon": "bird",
+                "bg": "__enc_v2__:+lKY8vW1k9n90Z6D0haSET0nMxwsDl18ERYFOi0fMFscMBwRCzMHOwBMJB0RTS8HOBEAXSg6QkwIPwILFQBwGFo5PgNZDjYAMQARNVsbLT0VHj0mBDwsU3B8DQMQOxIaGxRaOFkCBEE9ZjsfQz4dGRQSMzIaA2EwJgRwWQ4yATcfRkYgMl0UcAEuIQ0sUlNYKAkHEw==",
+                "cover": "__enc_v2__:/t5NORo8lk6cAxWNoOaahDsrEjg7VhtDISlcED4BDHEgXRkXAg8+ITtbAAcUSBwyBAAsXBYWKVkKHSYLCUdMPBoAHgRJAwUhFh4eBi4jTBVUV0BcQCY8Q1NGXB8DJggFXQI2cTg2AgtBJU8FH1saBiYtETM+IANqMA0yfVkhPlM6AHwYBD1dC3oRNgQNHCQ2FhwPOnFS",
+                "url": "__enc_v2__:RqoFKuVsP7rRtzjG2V/16D0XBwAgaXBwEChaHBYAHhIWEioePDABHTcZKB4AKFUFcAAgDR0bY1dlQmpablFwZAB6FTIoJRkqQQQIXDtBaW4AO3EOQgFPADYFKQINDAliFj5CEhgfXAVRPUE5NH8qJxQtFhVYEQgmEQodFltrQlNfUEN7BBl0"
+            },
+            {
+                "id": "wave",
+                "names": {
+                    "zh": "海浪",
+                    "en": "Ocean",
+                    "zh_TW": "海浪",
+                    "ko": "파도",
+                    "ja": "波",
+                    "es": "Océano",
+                    "fr": "Océan",
+                    "de": "Ozean",
+                    "th": "มหาสมุทร",
+                    "pt_BR": "Oceano",
+                    "id": "Samudra",
+                    "ru": "Океан",
+                    "it": "Oceano",
+                    "vi": "Đại dương",
+                    "ar": "محيط",
+                    "hi": "समुद्र",
+                    "tr": "Okyanus",
+                    "nl": "Oceaan",
+                    "pl": "Ocean",
+                    "sv": "Hav",
+                    "fil": "Karagatan",
+                    "cs": "Oceán",
+                    "da": "Hav",
+                    "fi": "Valtameri",
+                    "hu": "Óceán",
+                    "no": "Hav",
+                    "ro": "Ocean",
+                    "sk": "Oceán",
+                    "he": "אוקיינוס"
+                },
+                "cover": "__enc_v2__:mGOPCIY7Si0JRFSbhJvidR0hGCIafUZwEQYrAAAaLWIBGyctIAVVAAFfChsyaRNTCzoFfQcWJUMABBIBOhBdBAtHPipcJD4kURokCTEDVgNOVBwLFSEEBWl8ejM9GF0eCBsHXDIdODsqPXE2DH0bAycUIAU+LEEdFxo4QxsyPgQ6H0ZAN0cdAXAoKToMfQMWMS9MJXVU",
+                "icon": "waves",
+                "bg": "__enc_v2__:XiULgCWYtTCLO0aPR0boMS8HKyIhSVxDLRYFIjIgUWkBDkctOD8yISxMVwc4cSMCFDcWfTcwI1khPzIUEQdwBzsqGCpnAxUlAAA9NHEoEQMlfw4XFy8sCl18GCBLWzs8GixCFRtGWhYEZjYwSi1dKi0EMwgaFkgkWgQdNhgUFzpBXQdcQRgXRiQmEy05BBJmEgwOIw==",
+                "url": "__enc_v2__:qVHEv6jOhqEwFHZ79rB0+w4rHSMsCkZGF1YdfRk2LRUOEj5mEAxZaCgfFiYrAz47cA0WBwUofFECR2NMU3VwAkV9Egc2ADAsQ14+ExcAelZbQk8EBkBLBxwANgcAHQBIOCY5XSYgJHgaAl4XK1gQAxdTN35TNF4yQQQCJToaSxsyFzotThoRKyoeInggA0ExVDRlTHdqR2YeIlo="
+            },
+            {
+                "id": "ocean",
+                "names": {
+                    "zh": "深海",
+                    "en": "Deep Sea",
+                    "zh_TW": "深海",
+                    "ko": "심해",
+                    "ja": "深海",
+                    "es": "Mar Profundo",
+                    "fr": "Mer Profonde",
+                    "de": "Tiefsee",
+                    "th": "ทะเลลึก",
+                    "pt_BR": "Mar Profundo",
+                    "id": "Laut Dalam",
+                    "ru": "Глубокое море",
+                    "it": "Mare Profondo",
+                    "vi": "Biển Sâu",
+                    "ar": "أعماق البحر",
+                    "hi": "गहरा समुद्र",
+                    "tr": "Derin Deniz",
+                    "nl": "Diepe Zee",
+                    "pl": "Głębokie Morze",
+                    "sv": "Djuphav",
+                    "fil": "Malalim na Dagat",
+                    "cs": "Hluboké moře",
+                    "da": "Dybhav",
+                    "fi": "Syvämeri",
+                    "hu": "Mélytenger",
+                    "no": "Dyphav",
+                    "ro": "Mare adâncă",
+                    "sk": "Hlboké more",
+                    "he": "ים עמוק"
+                },
+                "exclusiveThemeId": "jellyfish",
+                "cover": "__enc_v2__:4vba5WZ946NkQr4a4Qq/Aw0HIS8Wb3xGGxUFFj4gCUcdPAEBEhg+RzQdVz04cTwNATAsQgI6AnwKBDIyLQdZFwQBXzBDXS86EilxAwY9AFNzNxECLxYIW04PASYbRVkPFxwSOgcdBS57GjBnIQocIAsJB0MfSxZcOE5bCFUSIix9AQQWPw5GHzA3BBx9EQYxBkY=",
+                "icon": "waves",
+                "bg": "__enc_v2__:Wx0YT7r/7AxewVozV3Q+Zlg8AC8mU1pJPjo5ED4sAHELCjkBE1gIHwVeFwcLQgIyIBdBQjs2GnAZAT4LKT9JPAETHTAdMAAWUTxtAVUcQwYRRFkeEQADH1NZSh8FCTYFOjENfRIlFToyMVwFGloXBiAtC1wHQSFbAF4BfQAEDVMRH0wXBAUyMVwGVxMNAhMxOGIEIj0F",
+                "url": "__enc_v2__:QuK9ZbX+MEZwn1/CopN7P1wXJiMfXE5MKw0eQhE8Gwg9EyZmAAM4XQEoRzw5GyYIcAgmBxowcFtCUVxZb2lGU1obKQcFGjBrA0V+MDB6QBZ1ZU0EIl93NV0NBl4pCDZcFT4eUTE3ETczLAAIERswPkBDRCY9EhcGKD4VIgBLEzpeKUY+JH4VIwE9NhBEWzl+HVo2WRZeUFc+Pz4HUS0fLSkGNj4dDT4AXBd+UmZpVFtQWxlCWmc="
+            },
+            {
+                "id": "wind",
+                "names": {
+                    "zh": "风声",
+                    "en": "Wind",
+                    "zh_TW": "風聲",
+                    "ko": "바람",
+                    "ja": "風",
+                    "es": "Viento",
+                    "fr": "Vent",
+                    "de": "Wind",
+                    "th": "ลม",
+                    "pt_BR": "Vento",
+                    "id": "Angin",
+                    "ru": "Ветер",
+                    "it": "Vento",
+                    "vi": "Gió",
+                    "ar": "ريح",
+                    "hi": "हवा",
+                    "tr": "Rüzgar",
+                    "nl": "Wind",
+                    "pl": "Wiatr",
+                    "sv": "Vind",
+                    "fil": "Hangin",
+                    "cs": "Vítr",
+                    "da": "Vind",
+                    "fi": "Tuuli",
+                    "hu": "Szél",
+                    "no": "Vind",
+                    "ro": "Vânt",
+                    "sk": "Vietor",
+                    "he": "רוח"
+                },
+                "cover": "__enc_v2__:7oSSZVslVG6Tse/iwSlUBh4rAiMfdmdwHlEzOg0SFk07XSY6BBoELBByDzE1exwSVwBDTRcVBGcaMi0vEyx9FQsADhBORw8LBUIBABIjVn4vEjMZIVMbXT45CRtHIT07RwsAQDcyPUg2GVohBhZCNB8+ACB+ADFTfBkEVSAXEGcnGyYyKlwbNl4RQiQGCzdD",
+                "icon": "wind",
+                "bg": "__enc_v2__:wsYjy8Lo5ziicUcXjJINtDsSBwQaZXBdGxAPIhQsOl4gAyY+IDM+FUdEEAcOQiMUBDomHActPhs6AQAUCT9nHRoGGRJcEgwxOzw3NHFFBg4ZQDcBFQIBZVtcMyAKGQUKWjYcDjwSDhkuTzowQz0GBiERCQ0sRxkvXDVnNj8IUwQsfAELKjI9WRIfDSwpDjR8A1UEAw==",
+                "url": "__enc_v2__:E+vlQ+RtbpQkbxMyvDmY5A4AFyUsW1tDMCxcHhk8HRMOLQpaEDohTCwKBw1YGxMNcFMUOwUwHUFTQEBoY2xJBkZfNEc2Nh8+EQQKXGN4VzFUFnEIBntKNABYCR0VCDpiIR0wBzYCGz5ENzYCcgEwEgJBPw9eFkEgPCodMR9VXXRrVlBCDhZQ",
+                "vol": 1
+            },
+            {
+                "id": "wind_chime",
+                "names": {
+                    "zh": "风铃",
+                    "en": "Wind Chime",
+                    "zh_TW": "風鈴",
+                    "ko": "풍경",
+                    "ja": "風鈴",
+                    "es": "Campanillas de viento",
+                    "fr": "Carillon éolien",
+                    "de": "Windspiel",
+                    "th": "ระฆังลม",
+                    "pt_BR": "Sino de vento",
+                    "id": "Lonceng Angin",
+                    "ru": "Колокольчики ветра",
+                    "it": "Campanelli eolici",
+                    "vi": "Chuông gió",
+                    "ar": "أجراس الرياح",
+                    "hi": "विंड चाइम",
+                    "tr": "Rüzgar Çanı",
+                    "nl": "Windgong",
+                    "pl": "Dzwonki wiatrowe",
+                    "sv": "Vindspel",
+                    "fil": "Kampanilyang panghangin",
+                    "cs": "Zvonkohra",
+                    "da": "Vindspil",
+                    "fi": "Tuulikello",
+                    "hu": "Szélcsengő",
+                    "no": "Vindspill",
+                    "ro": "Clopoței de vânt",
+                    "sk": "Zvonkohra",
+                    "he": "פעמוני רוח"
+                },
+                "cover": "__enc_v2__:qLZy4LWNToFG8Fm7pmgX+wEGABMfTk5KGzozDBcsFlovCTkABCA0BjRBDyk0cRE+BFFBRxdXKUkKIS0EVTt6RhsqHVZOBzYCFykVGwAOOksWOhcjclkgKxUAA1toXTMALAUeNjENSxQ8RB0nAUchCXAEAwEhCx4NLBpEPB1TSgUyFwQpO0wSOiYBDnwWOhw7FxMbWw4WGgEtARNo",
+                "icon": "music",
+                "bg": "__enc_v2__:WjTRedC2WqAsj96sJkr4kiAnRDcGSRtMLRAzFwgsOnwNMBYbDj8+AQBEEAhTcS8XFRE0XQgwKUYFAQ1TNjtDJw45BDFMFwRdPwYNPTJNO1VWQkwjTm5gOwIHBixOXVkPKgk6AwhcEnE0CAQcKgteLjBaHTAnFxcYUSFDYVFaV0YFBBVVOgYfOAEDBFBKMAEaIQkABzRIHlclIw==",
+                "url": "__enc_v2__:ZxhgJ2OvEICkY26yK3i3aTcYBzwscnBfPA0mcRw2GylQMxhYUQoeHxcoEgI+XSYHShcnFAwdQ1tcUUdjRldGQ0B8PkURDz0YM0tXEENKQFBWA30EFgdJBR8NUR5RCzYJGAwmLg8wNQA8ID0RRF86IDcuTgA3Nl0EQ3IsBis+BnIQARMYAQ1OZlliQ1lVcTIEXw=="
+            },
+            {
+                "id": "night",
+                "names": {
+                    "zh": "夜晚",
+                    "en": "Night",
+                    "zh_TW": "夜晚",
+                    "ko": "밤",
+                    "ja": "夜",
+                    "es": "Noche",
+                    "fr": "Nuit",
+                    "de": "Nacht",
+                    "th": "กลางคืน",
+                    "pt_BR": "Noite",
+                    "id": "Malam",
+                    "ru": "Ночь",
+                    "it": "Notte",
+                    "vi": "Đêm",
+                    "ar": "ليل",
+                    "hi": "रात",
+                    "tr": "Gece",
+                    "nl": "Nacht",
+                    "pl": "Noc",
+                    "sv": "Natt",
+                    "fil": "Gabi",
+                    "cs": "Noc",
+                    "da": "Nat",
+                    "fi": "Yö",
+                    "hu": "Éjszaka",
+                    "no": "Natt",
+                    "ro": "Noapte",
+                    "sk": "Noc",
+                    "he": "לילה"
+                },
+                "cover": "__enc_v2__:cBSuD2YQ0/PJgcC737x3rDcXABkWWVx6QAwzDA0QOl0bHDk1Eh8yBwNqECk1XTgACwRBTQIEI3AcDg0EExJKITogHRFDOx1VAQd8BBUwAn9aNwEVLyxlSkMNAxhZKA8xN3EOPAc3RxdNPB99ITxBOlckDSwfZQYIFHBZMiYvOhZMEQsqPwdaAgU0ASdNFDoQN1I=",
+                "icon": "bedtime",
+                "bg": "__enc_v2__:faFS8e8+z2GmFFavSTuvIgQ4FTcBSV18E1dYUQ0/OkgLGSAbAT8HOyZdPDE1WARVFBUsXVAwQkw2GD44EwNjKwlFMjFwGjYVNx0zDhdbRTowGXcjYm5zATwYPD8KRl8AKj4MAwVcCBoCCkZaHA5bJTxMOjA5Fys/EwADXSQNDlkhHgdVEwZZKwEZGBdMHQUXCxVrBxdIBxFWIg==",
+                "url": "__enc_v2__:LYVuDcYHS/pUgyLDt19lvxgnKxUsdkxMFg09WgAAFBVSKQpbEBkeXQ1bPyJcKC07RgIZAgUfTltcYVcdWFFZAnVdMxk2WTprVmZCFAoVQVACD1gyBlpgNRoYDBsCDFVIB1U9BDY1PjIAIl4IGjUBEkwyXQ5ZBiYXNx8kBRU3ag8nNgA5BgdIPxkQOzt/YVRubERzWCoRQQ=="
+            },
+            {
+                "id": "forest_stream",
+                "names": {
+                    "zh": "森林小溪",
+                    "en": "Forest Stream",
+                    "zh_TW": "森林小溪",
+                    "ko": "숲속 시냇물",
+                    "ja": "森の小川",
+                    "es": "Arroyo del Bosque",
+                    "fr": "Ruisseau de Forêt",
+                    "de": "Waldbach",
+                    "th": "ลำธารในป่า",
+                    "pt_BR": "Riacho da Floresta",
+                    "id": "Aliran Sungai Hutan",
+                    "ru": "Лесной ручей",
+                    "it": "Ruscello Forestale",
+                    "vi": "Suối Rừng",
+                    "ar": "جداول الغابة",
+                    "hi": "जंगल की धारा",
+                    "tr": "Orman Deresi",
+                    "nl": "Bosbeek",
+                    "pl": "Leśny strumień",
+                    "sv": "Skogsbäck",
+                    "fil": "Sapa sa Gubat",
+                    "cs": "Lesní potok",
+                    "da": "Skovbæk",
+                    "fi": "Metsäpuro",
+                    "hu": "Erdei patak",
+                    "no": "Skogsbekk",
+                    "ro": "Pârâu de pădure",
+                    "sk": "Lesný potok",
+                    "he": "פלג יער"
+                },
+                "cover": "__enc_v2__:PvBRB9f48LvnCHA66UZSjx1EJyUsZRt8QAYZOg0gUV0BDCoGC14+OwNfCgIEcSMNCyIHcSgAKUwcBA0rFgdwJgscIVBZEwMADEcXKR8rBhMSHhwSFQQ8RQQnBwAhCGN8DSYJHEcFGFBNOAUBHhBQHjs6Wi4GKgI0HxUhGn4WHgRwHQQNIBZDcBg3AwFSSRMoITofKzwfHQY3Uz5NFAkLGQ==",
+                "icon": "waves",
+                "isPro": false,
+                "bg": "__enc_v2__:v8+FeCVw93dDJvXEBi6UNzoCBAIhZXAbAgYcOghBKXs3PEUUODNTLENfUzEgXkI+NFUaGjctE3AABAgvBgZfKyAWKj1nFgEeIlUqOhEBWz8GJRNgFU9XYAsnFwISVkZKHhwKBQUPAhJdOBodOioOXAAcTgQGQS0XDRUSR3IQDQEbOjgXUzoAHyY3Jz4xQwBAITA+HQw9C0coVz0v",
+                "url": "__enc_v2__:jVx5HEEuwWzEyDBamsWcOAsGBkAsWUlDAlYYfBUhETMRBx9NDxwBfTEfJDEZChISTlVBIyUOcERvRwJ8VkB8YmVwPhwSPBwMPQ0BfFUINAVnaHEeAGxTViEAIg0+WRFeOR4JNkMwJw0BPAAoMj4qKSE4NXgKKRoqXwAHGwk+X0QMGFsSKBc2Gh1BUEp/QVBdHwBD"
+            },
+            {
+                "id": "singing_bowl",
+                "names": {
+                    "zh": "颂钵",
+                    "en": "Singing Bowl",
+                    "zh_TW": "頌缽",
+                    "ko": "싱잉볼",
+                    "ja": "シンギングボウル",
+                    "es": "Cuenco Tibetano",
+                    "fr": "Bol Tibétain",
+                    "de": "Klangeschale",
+                    "th": "ชามเสียง",
+                    "pt_BR": "Taça Tibetana",
+                    "id": "Mangkuk Bernyanyi",
+                    "ru": "Поющая чаша",
+                    "it": "Ciotola Tibetana",
+                    "vi": "Chuông Chuông",
+                    "ar": "وعاء الغناء",
+                    "hi": "सिंगिंग बाउल",
+                    "tr": "Şarkı Kasesi",
+                    "nl": "Klankschaal",
+                    "pl": "Misę śpiewającą",
+                    "sv": "Sjungande skål",
+                    "fil": "Umaawit na Mangkok",
+                    "cs": "Tibetská mísa",
+                    "da": "Syngende skål",
+                    "fi": "Laulava kulho",
+                    "hu": "Tibeti hangtál",
+                    "no": "Syngende bolle",
+                    "ro": "Bol tibetan",
+                    "sk": "Tibetská misa",
+                    "he": "קערה טיבטית"
+                },
+                "cover": "__enc_v2__:UbEpiexueAEofGITsF9T2QsCKxk7VhtcGzoFLRIaFnEbPEdGAj4+EjQfJAsGaRE+BlUWfRYTKX0KCAIVNxB6GD0WGD1JIAUxFBwdASkRMDszaRERVkBsfwkSFUQgW3BZMxwVJSgKGCx7CzsnWCcqXiEccHowMgIEMz4sLE48C1dKOh4RCwxDXSc3JhklfAEAHDIFGyssCwY/AGY7DCoWZw==",
+                "icon": "music",
+                "isPro": true,
+                "bg": "__enc_v2__:zIlrtIjLJHvmleUiH8FyQAkdEgIaTGN6BBZeFT4HFkg9KBkUUz8XByBME15VYhxVOAYsGjdVBnBZPxQOAEF9KzcGHj1wEFlcBDYHIC0HEXE/BA4vWC8dETcgVkxJGSYVDCI7AihHIBwdICoRGg9fYzowAz5VHwIVAE4QDzhDChsHODYFXycbGQwlQyE2MSAZWi9vEhJ7Fjo3GQ==",
+                "url": "__enc_v2__:Z/FI/imxKzKKQRB135xEHzcBJxMDT0lwFzcaXRwPJwRQCDFcUwYBcCgnOw8+Az4WSg0WDQADcHoCUQR9RmxDVkxME0EjChw6QkBHZkhvKAxUQEc+E0BTFBwFED1RARNiHw5BMywHIAMYQQNeCiUVLHImOhYEJhdaQTEDFCsFHQocLXIhMDs6Kz4hNigNXV11VGpCAHE+QGw="
+            },
+            {
+                "id": "meditation",
+                "names": {
+                    "zh": "冥想",
+                    "en": "Meditation",
+                    "zh_TW": "冥想",
+                    "ko": "명상",
+                    "ja": "瞑想",
+                    "es": "Meditación",
+                    "fr": "Méditation",
+                    "de": "Meditation",
+                    "th": "การทำสมาธิ",
+                    "pt_BR": "Meditação",
+                    "id": "Meditasi",
+                    "ru": "Медитация",
+                    "it": "Meditazione",
+                    "vi": "Thiền",
+                    "ar": "تأمل",
+                    "hi": "ध्यान",
+                    "tr": "Meditasyon",
+                    "nl": "Meditatie",
+                    "pl": "Medytacja",
+                    "sv": "Meditation",
+                    "fil": "Pagninilay",
+                    "cs": "Meditace",
+                    "da": "Meditation",
+                    "fi": "Meditaatio",
+                    "hu": "Meditáció",
+                    "no": "Meditasjon",
+                    "ro": "Meditație",
+                    "sk": "Meditácia",
+                    "he": "מדיטציה"
+                },
+                "cover": "__enc_v2__:3/RsOW+LydrY9LMCp4QB5zcYHTgfW3BfITozOlMfFRpaDEEXNTk+QzsfD1wXfAUyAhYgXBI6PkYKCC0CEAVGKx0UMgR8MgAjGwEXAQ8fAloRNxZEEGQaFx0WA1xDHw85FTY7Ng0BSBRdGB1BPUcaXXAbXSo1FVgAICxEPB0gThkeKRcJGkkrPSAyDnABBjYcGAIBJRxacSgRDhNM",
+                "icon": "music",
+                "isPro": true,
+                "bg": "__enc_v2__:XVJTlvaUKxnTaMxtAqK1mRonGAImSElaLTYrLTIfFUcOMCcUEwoNGh9yCgsvfAUNUxEFGjtRKUMlGRIVBgVGFzc5Pj0dMhYHHzgyEi4fAiw9VR4oAD0cXxhGIUQaCkxOAAUaBQIFPAUeFzYnGxwRfCUaaAQJOQQ1BRQsLH4kDzhZAAQXCxMgcBgOPRk3TD82FAUHESsZXz08DgJiAxY9OA==",
+                "url": "__enc_v2__:kGGuJcrVCU/4j0QUMMKFeQkHACUHSV9bBhEHHjg2JwQ3ADVaLw5dYxEGMA0JMDIWcDNHO1s9RgBWXlFoQnpnVmhwEUcUNigvCgFHXQhWUFd4ZlsIBWBcEzYfBB1VHxdiAzoMEBonBgcXPjEOPgQcMRsXFUsBBgUFGDMrPDBaawULAhEDDgIhFhNGYnJFZGd8BkceL0A="
+            },
+            {
+                "id": "rain",
+                "names": {
+                    "zh": "雨声",
+                    "en": "Rain",
+                    "zh_TW": "雨聲",
+                    "ko": "비",
+                    "ja": "雨",
+                    "es": "Lluvia",
+                    "fr": "Pluie",
+                    "de": "Regen",
+                    "th": "ฝน",
+                    "pt_BR": "Chuva",
+                    "id": "Hujan",
+                    "ru": "Дождь",
+                    "it": "Pioggia",
+                    "vi": "Mưa",
+                    "ar": "مطر",
+                    "hi": "बारिश",
+                    "tr": "Yağmur",
+                    "nl": "Regen",
+                    "pl": "Deszcz",
+                    "sv": "Regn",
+                    "fil": "Ulan",
+                    "cs": "Déšť",
+                    "da": "Regn",
+                    "fi": "Sade",
+                    "hu": "Eső",
+                    "no": "Regn",
+                    "ro": "Ploaie",
+                    "sk": "Dážď",
+                    "he": "גשם"
+                },
+                "cover": "__enc_v2__:XPMszWa86AVzCig4tSv1hR0zEQYWZVljAAMFFj4HA1gBBgAhEl4yBRVBVz1VYkQRCxYVHgIARl9dMjIyAEFwRAsmAQFDBwJZMV0oERAVf0UbISs3LFxoRjMZDTYRHAIjTxMaHRsZC2kFPXAAWxM+BD4+HwBBPB0EYx9fBDgJBVwrWic+MFwhElseSwU6PQBB",
+                "icon": "cloud-rain",
+                "isPro": true,
+                "hasAnim": true,
+                "hardcore": false,
+                "animThemeIds": [
+                    "zen",
+                    "blackGold",
+                    "xmas",
+                    "pool",
+                    "beach"
+                ],
+                "bg": "__enc_v2__:bG+9DdJCopAT8Wre3ERnCgErJhU0aEYfLTAYNj4QOkIvHCoHDjMmECxZLzEUXSMtBAkgSBc2FWghMlMTCRJnAhsnJQ58OhIAC20SK2IlBhIRWgsrIRMSSV1KGUcPNgVZOzdcFB0GPSYEWw8KXxsGHC1XBQ0sGnI2WgFDHF0pUyIsTEA6R1k9WyFVNgg2ATRNPyIxBg==",
+                "url": "__enc_v2__:VoZey3/bBLiP8cLbTswN5hwEQAQhaXp9UzEPRzgaJw0uUSZiPCcZcAcbIloJPDI7HQgqVjoMcGF3bWt8Qm1nQ0NoDQUsG10XXwNtO1htVQ5FV2IYE1paBRoJLRpVMhdvDhoYDhdGGRc2EgIzMjAQKV1MAwAMNhZEIgMeXnIXVToNLB0XWz4fQDpQRBIcGydVXjEGGiARcj42JxlHfl9sWlZxKhFs",
+                "vol": 1
+            }
+        ],
+        "notificationConfigs": [
+            {
+                "id": "bell",
+                "names": {
+                    "zh": "铃铛",
+                    "zh_TW": "鈴鐺",
+                    "hi": "घंटी",
+                    "tr": "Zil",
+                    "nl": "Bel",
+                    "pl": "Dzwonek",
+                    "sv": "Klocka",
+                    "fil": "Kampana",
+                    "cs": "Zvonek",
+                    "da": "Klokke",
+                    "fi": "Kello",
+                    "hu": "Harang",
+                    "no": "Bjelle",
+                    "ro": "Clopoțel",
+                    "sk": "Zvonček",
+                    "he": "פעמון"
+                },
+                "cover": "__enc_v2__:N54v9rvAGs8N1p7BQaRsaQQrEi8hWVpoEToFBAIsEGY6AxkeOB4IGgAfJDsVcRYCESksYjcMGlwICAI4DDtDBjsDHhRnVgY/OVsEOhETf0VYBBgAEGlcejMTGCEkGx1QTVc7RBoqA1o2A30rOhweNCsIBRpEFzw4ZzYyExNRIXAdLyYqVmM9Vw8zfR46MQZU",
+                "url": "__enc_v2__:PagoJoUeZD5LD5me8JXLylgSOCIQVkpwMAUxSDwlCxIBDQ9xEQwYQzs6RQIaGQAFaD4FNwAcSX5EbVNwQEN6ZV9cUT1QCAMpeTtFRBNMbDsVXkcOI2FgFlskAwIIBDpiJjwuBDotAFYZAFgoQR4hJjICDAcRflxRTV9rT1VXVFFaPgMH"
+            },
+            {
+                "id": "gong",
+                "names": {
+                    "hi": "घंटा",
+                    "tr": "Çan",
+                    "nl": "Klok",
+                    "pl": "Dzwon",
+                    "sv": "Klockringning",
+                    "fil": "Kampanada",
+                    "zh": "钟声",
+                    "en": "Chime",
+                    "zh_TW": "鐘聲",
+                    "ko": "종소리",
+                    "ja": "鐘の音",
+                    "es": "Campanada",
+                    "fr": "Carillon",
+                    "de": "Glockenschlag",
+                    "th": "เสียงระฆัง",
+                    "pt_BR": "Badalo",
+                    "id": "Bunyi Lonceng",
+                    "ru": "Звон колокола",
+                    "it": "Rintocco",
+                    "vi": "Tiếng chuông",
+                    "ar": "رنين الجرس",
+                    "cs": "Gong",
+                    "da": "Gongong",
+                    "fi": "Gongi",
+                    "hu": "Gong",
+                    "no": "Gongong",
+                    "ro": "Gong",
+                    "sk": "Gong",
+                    "he": "גונג"
+                },
+                "cover": "__enc_v2__:9SlEx0ckcFgDvH3o+HCy9AQ4IS8DaFlDIAYcFwgfKUgLGQEBVzMyECxfUwhTTUJVFBUsQg02Rlw6BAhTNgBfKwlFXzBoLwwPLxowOjccVXM6HREGEFlofQ8mGjYDOwcIcSAcJxsHC3EbMFw8MAMeKz8CFUNMCh00Rh0MLVU2EFk8GxkONxs0Jx04fEUAUgNQ",
+                "url": "__enc_v2__:TZp6BL+oqiCC0GaznoAC7QsYMwMDaVtwChcxexkKHS0QAhB9UzAhQyM8BBpYHBNWRhIGMQAbHX5TZ1lwY1dJQwROMgEjJR8pSkBmBzRrBRE3Y3syEwE="
+            },
+            {
+                "id": "nature",
+                "names": {
+                    "zh": "自然",
+                    "zh_TW": "自然",
+                    "hi": "प्रकृति",
+                    "tr": "Doğa",
+                    "nl": "Natuur",
+                    "pl": "Natura",
+                    "sv": "Natur",
+                    "fil": "Kalikasan",
+                    "cs": "Příroda",
+                    "da": "Natur",
+                    "fi": "Luonto",
+                    "hu": "Természet",
+                    "no": "Natur",
+                    "ro": "Natură",
+                    "sk": "Príroda",
+                    "he": "טבע"
+                },
+                "cover": "__enc_v2__:rU+l5py4F44nwOBW46DUHzsdFyMmZR0dEQYNFlMgAEs3WwctEwARAwFeNj0XcQITEzYaWjspA1oADD4yEAdJEiQqWS4dGAgdQSc6WhE6VkQSWDtGEQAfVnxwJCoVWyg2HihxFxxECxY9cQoncC0wKgdVGBQVGl4QGi9dDB4UCwkaXzgBGSoDTjECHQceA2I7CRdCTA==",
+                "url": "__enc_v2__:/Orhgn4cH9gXOav3EfTVkCQYFy8mSFxwU1BeR0IKGz4UMwscFwk+HQIqBy4fXXVEQkJGVWobZVRoPjIHHAY2fwcwUERQOUATD0IEA1U=",
+                "isPro": true,
+                "vol": 1
+            },
+            {
+                "id": "upbeat",
+                "names": {
+                    "zh": "轻快",
+                    "en": "Upbeat",
+                    "zh_TW": "輕快",
+                    "ko": "경쾌한",
+                    "ja": "明るい",
+                    "es": "Alegre",
+                    "fr": "Enjoué",
+                    "de": "Heiter",
+                    "th": "สดใส",
+                    "pt_BR": "Animado",
+                    "id": "Ceria",
+                    "ru": "Бодрый",
+                    "it": "Allegra",
+                    "vi": "Vui Tươi",
+                    "ar": "مبهج",
+                    "hi": "उत्साहित",
+                    "tr": "Neşeli",
+                    "nl": "Opgewekt",
+                    "pl": "Radosny",
+                    "sv": "Munter",
+                    "fil": "Masaya",
+                    "cs": "Veselý",
+                    "da": "Munter",
+                    "fi": "Iloinen",
+                    "hu": "Vidám",
+                    "no": "Lystig",
+                    "ro": "Voios",
+                    "sk": "Veselý",
+                    "he": "קצבי"
+                },
+                "cover": "__enc_v2__:+g3hI+AznbVpQu3PE7+wTD0nFwMaTnBcIRUfFlESMB4cJwcTICBTEiwdMA8Eey8IOAYafAdXE30dBDQ1IixwM1oHWT1cBQU9KSYAcRQ2KhNJAScnEQZcfB0PKioaPwwdERo4ISEBGSpeGicfKQwHEwE/FRAsQTwNEk4MDjQVAyZDKyQHMgFcBxYwFyYrR0M6PQQ=",
+                "icon": "zap",
+                "url": "__enc_v2__:PcLLM0qywzKbGPWqC93+NVgEGBEaSExwPBYeHiMIDhIBUSt7JAkecFYJRw0zOhEIaAgDOwpbTnpVBl9oRGwfYl9oMioXNjo6QWxwCmwxW0ARVR4lEWxgFA8zBh1TJSJuORwaDDsfMBMCCF4CChETXycAMxdyOThWOi0VeBgdBwoCNB0PMBgEM3JfJywPCkw1MCYSWDwJXzkeFTpyWA1jXQVrfTIVAw=="
+            },
+            {
+                "id": "calm",
+                "names": {
+                    "zh": "宁静",
+                    "en": "Calm",
+                    "zh_TW": "寧靜",
+                    "ko": "평온한",
+                    "ja": "穏やか",
+                    "es": "Tranquilo",
+                    "fr": "Calme",
+                    "de": "Ruhig",
+                    "th": "สงบ",
+                    "pt_BR": "Calmo",
+                    "id": "Tenang",
+                    "ru": "Спокойный",
+                    "it": "Calmo",
+                    "vi": "Bình Yên",
+                    "ar": "هادئ",
+                    "hi": "शांत",
+                    "tr": "Sakin",
+                    "nl": "Kalm",
+                    "pl": "Spokojny",
+                    "sv": "Lugn",
+                    "fil": "Mahinahon",
+                    "cs": "Klidný",
+                    "da": "Rolig",
+                    "fi": "Rauhallinen",
+                    "hu": "Nyugodt",
+                    "no": "Rolig",
+                    "ro": "Calm",
+                    "sk": "Pokojný",
+                    "he": "רגוע"
+                },
+                "cover": "__enc_v2__:XxzNXl87O7RHLDQ0f+uRSQRGKwMsfUNcFDYZFwcAOlgLHyohCwUCIB9yCggLTwQRFBA7eygWBXo2GQ1TOiFjRAkcCBZZMAAYHmIUOj0GEkU6GAYvA299cABHCjYbOh4jcQQPRlgBPRw7H0M8I0UHBD8SRxZEPD0CWRw/LREGGlw8CSoYJR0rFBwLWEUVJRw=",
+                "icon": "cloud",
+                "url": "__enc_v2__:y5KkOU5vVcMHy4qr+FvKFjsrETgsTh9wExEYWxk6TBI9PgxLECMOXFEcNwBbZ2FRRnxJQlUddlhGDUUIOgwANnoBVAdhSQ1icE0OE2Y="
+            }
+        ]
+    },
+    "themes": [
+        {
+            "id": "zen",
+            "names": {
+                "zh_TW": "禪意",
+                "hi": "ध्यान",
+                "tr": "Zen",
+                "nl": "Zen",
+                "pl": "Zen",
+                "sv": "Zen",
+                "fil": "Zen",
+                "cs": "Zen",
+                "da": "Zen",
+                "fi": "Zen",
+                "hu": "Zen",
+                "no": "Zen",
+                "ro": "Zen",
+                "sk": "Zen",
+                "he": "זן"
+            },
+            "geometry": {
+                "neckY": 200,
+                "baseY": 392,
+                "neckWidth": 9,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    35,
+                    75,
+                    130,
+                    200
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M25,20 C25,100 95.5,185 95.5,200 C95.5,215 25,300 25,380 C25,395 175,395 175,380 C175,300 104.5,215 104.5,200 C104.5,185 175,100 175,20 Z",
+                "topClip": "M27.5,22.5 C27.5,100 98,185 98,197.5 L102,197.5 C102,185 172.5,100 172.5,22.5 Z",
+                "bottomClip": "M98,202.5 C98,215 27.5,300 27.5,377.5 C27.5,392.5 172.5,392.5 172.5,377.5 C172.5,300 102,215 102,202.5 Z"
+            },
+            "statsBlur": true
+        },
+        {
+            "id": "cartoon",
+            "names": {
+                "zh_TW": "卡通",
+                "hi": "कार्टून",
+                "tr": "Çizgi Film",
+                "nl": "Tekenfilm",
+                "pl": "Kreskówka",
+                "sv": "Tecknad",
+                "fil": "Cartoon",
+                "cs": "Kreslený",
+                "da": "Tegnefilm",
+                "fi": "Piirretty",
+                "hu": "Rajzfilm",
+                "no": "Tegnefilm",
+                "ro": "Desen animat",
+                "sk": "Kreslený",
+                "he": "מצויר"
+            },
+            "paths": {
+                "glass": "M25,60 C25,140 94,225 94,240 C94,255 25,340 25,420 C25,435 175,435 175,420 C175,340 106,255 106,240 C106,225 175,140 175,60 Z",
+                "topClip": "M27.5,62.5 C27.5,140 96.5,225 96.5,237.5 L103.5,237.5 C103.5,225 172.5,140 172.5,62.5 Z",
+                "bottomClip": "M96.5,242.5 C96.5,255 27.5,340 27.5,417.5 C27.5,432.5 172.5,432.5 172.5,417.5 C172.5,340 103.5,255 103.5,242.5 Z"
+            },
+            "statsBlur": true
+        },
+        {
+            "id": "blackGold",
+            "names": {
+                "zh_TW": "黑金",
+                "hi": "काला सोना",
+                "tr": "Siyah Altın",
+                "nl": "Zwart Goud",
+                "pl": "Czarne Złoto",
+                "sv": "Svart Guld",
+                "fil": "Itim na Ginto",
+                "cs": "Černé zlato",
+                "da": "Sort Guld",
+                "fi": "Musta Kulta",
+                "hu": "Fekete Arany",
+                "no": "Svart Gull",
+                "ro": "Aur Negru",
+                "sk": "Čierne zlato",
+                "he": "זהב שחור"
+            },
+            "geometry": {
+                "neckY": 200,
+                "baseY": 391,
+                "neckWidth": 10,
+                "strokeWidth": 3,
+                "topSandPoints": [
+                    35,
+                    75,
+                    125,
+                    200
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M25,20 C25,100 95,185 95,200 C95,215 25,300 25,380 C25,395 175,395 175,380 C175,300 105,215 105,200 C105,185 175,100 175,20 Z",
+                "topClip": "M28,23 C28,100 98,185 98,197 L102,197 C102,185 172,100 172,23 Z",
+                "bottomClip": "M98,203 C98,215 28,300 28,377 C28,392 172,392 172,377 C172,300 102,215 102,203 Z"
+            }
+        },
+        {
+            "id": "xmas",
+            "names": {
+                "zh": "圣诞节",
+                "zh_TW": "聖誕節",
+                "en": "Christmas",
+                "ja": "クリスマス",
+                "ko": "크리스마스",
+                "de": "Weihnachten",
+                "fr": "Noël",
+                "es": "Navidad",
+                "it": "Natale",
+                "pt_BR": "Natal",
+                "ru": "Рождество",
+                "ar": "عيد الميلاد",
+                "hi": "क्रिसमस",
+                "th": "คริสต์มาส",
+                "vi": "Giáng Sinh",
+                "id": "Natal",
+                "tr": "Noel",
+                "nl": "Kerstmis",
+                "pl": "Boże Narodzenie",
+                "sv": "Jul",
+                "fil": "Pasko",
+                "cs": "Vánoce",
+                "da": "Jul",
+                "fi": "Joulu",
+                "hu": "Karácsony",
+                "no": "Jul",
+                "ro": "Crăciun",
+                "sk": "Vianoce",
+                "he": "חג המולד"
+            },
+            "timerFontFamily": "Cinzel Decorative",
+            "icon": "snowflake",
+            "pro": true,
+            "dark": true,
+            "minVersion": 180,
+            "colors": {
+                "sand": "#D9A441",
+                "light": "#F5DA9B",
+                "dark": "#9A6A16",
+                "highlight": "#FFF4D6",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "uiColors": {
+                "text": "#E6F4E9",
+                "timerText": "#FFFFFF",
+                "timerStrokeWidth": 3,
+                "highlightText": "#F4C879",
+                "timerCircle": "#3FA46A",
+                "buttonBg": "rgba(20, 38, 28, 0.55)",
+                "presetBg": "rgba(20, 38, 28, 0.45)",
+                "presetActive": "#4CAF7D",
+                "sliderAccent": "#4CAF7D",
+                "settingsBg": "rgba(14, 28, 20, 0.88)",
+                "primaryButton": "#2E8B57",
+                "themeStoreButton": "#4CAF7D",
+                "buttonIcon": "#FFF7E8",
+                "sliderThumb": "#DFF5E6"
+            },
+            "geometry": {
+                "neckY": 232,
+                "baseY": 406,
+                "neckWidth": 7,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    100,
+                    140,
+                    200,
+                    232
+                ],
+                "moundStartX": -16,
+                "moundEndX": 224
+            },
+            "paths": {
+                "glass": "M40,70 C19.5,99 -5.9,154.5 101,231 L107,231 C213.9,154.5 187,97.5 168,70 ZM101,231 C58,273.5 -14.5,301 48.5,409.5 L157,410.5 C228.5,301.5 141.5,268.5 107,231 Z",
+                "topClip": "M40,70 C19.5,99 -5.9,154.5 101,231 L107,231 C213.9,154.5 187,97.5 168,70 Z",
+                "bottomClip": "M101,231 C58,273.5 -14.5,301 48.5,409.5 L157,410.5 C228.5,301.5 141.5,268.5 107,231 Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 50,
+                    "staticBottom": 60,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": true,
+                "useGrainBlur": true,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#6B4A0F"
+                },
+                "glassReflectionOpacities": [
+                    0,
+                    0
+                ],
+                "sandCapStroke": "#F5DA9B",
+                "sandCapStrokeWidth": 0.6,
+                "topSandRyFactor": 0.12
+            },
+            "relativeToBackground": true,
+            "waterMode": {
+                "ink": "#5A3317",
+                "condensation": false
+            },
+            "snowEffect": {
+                "enabled": true,
+                "color": "#F2FAFF",
+                "motion": "drift",
+                "count": 48,
+                "sizeMin": 0.75,
+                "sizeMax": 2.2,
+                "opacity": 0.95,
+                "flakeRatio": 0.32
+            },
+            "frameImage": "__enc_v2__:QuqeB+za2mTwznr5tgZyU1wYISU7ZXxMAQkgDDIVFl03PQEGAl4pARJOFVovQhwNOBMscRYAFUY7HhE0Bix9JgQ2X1dJDR9VLD5WLSYyE1g7VQcVGA4dJyMhU1tGACYqHxQcGztCUzY8Nxk9XSVfHzgoExQ4MzIHEH4AXDRZCg5RDgkfQwc3KSpVXB04ETQYDwE+MilCA1cLEw==",
+            "frameTransform": {
+                "x": 66,
+                "y": 100,
+                "scale": 0.33
+            },
+            "autoBottomImage": true,
+            "frameBase": "__enc_v2__:/b7C3eH1Re+au4EBW0ZlTDcmESMVb18bPgAKKT4gCR5aMAA6CxhRLAVYDxhVcTwIAjYVTTs6H3AZCz4XAAdZMx0tARdcSioNQzMRUQE6XhQDAS9FBBEXPBplQ0YKR0kaGxsdUHwSGgIvBi5CXQpGKTAcHjQaBxIDTg8YBHAcKjQUUSFwJwQwXRZjCB4+FTw9DSATWkc6PRk=",
+            "frameBaseTransform": {
+                "x": -67,
+                "y": 55,
+                "scale": 0.767
+            },
+            "click": {
+                "url": "__enc_v2__:AE8MVAZbHHwrrvT0ghOqfCAdJy8mDmh9ERc/FT4GIkgNWz0tEzMILABLK14URxNVFTYQZjs6BXwIWQIOCR9cOAczHgBAFXwwOD4BGC8zCDxfWh4TEw==",
+                "vol": 0.4
+            },
+            "notification": {
+                "url": "__enc_v2__:aPoyw/ZcWvGoWOz5RXKKZjsmKxkmSRtcFxdaRxMaDT4qPgppFzwyTi0mO10cfFRjUWdDUm96bmMdNCo3CDozcUJ9ahICFlQ+EVoBL2E=",
+                "vol": 0.8
+            },
+            "music": {
+                "url": "__enc_v2__:Tjch9vSHdSCMALiEJqK6AgEAGC8AU11wFTs9fRkFEQIlLRpCAlsLQzIZLDZbfUF3UQdcfWN8Bn0fLRYQOhkMUUpIUUdqZzoVV1gfPGY=",
+                "vol": 0.8
+            },
+            "portraitBackground": "__enc_v2__:8U6UftwERor5OIOuVWL/lFgSPC8gZUpDEQkPCRIQV3ELAxAeLwAUIQFOEA00XRUpIDoBYgcpEFkAHgAUMBJaEQEWCxNdDgEyRz43BnElAxADQFwEHQAsCnx9MycmNhsPPTZxV11EGxY9cToZZxswQScRMwggGkEkGjRnOggpFDoHfBgvOio3RiddAkMtAQtxKFUuEw==",
+            "video": "__enc_v2__:Ha1ENJSBSD7218qajtJLuVoVIRwGaUZwITYZFSYsV0cYOgEgDiQmHztlCl4OHBUSEjosWAgGFWMKDg0OFhZaNAgzXjYRC1wOHxMQaQwCUnkEPBFAAFNOXwUcCgoiDwIQTQIcFwlBNx5dW0M7MEEtOB8TFTR/MDEOfDo/ADg6AB0GBwAFOi0maC04FyFmMhxR",
+            "cover": "__enc_v2__:C5bzQhkklNHC2OERGj1S5DpEGC9BaGgbLRUAExIgUVw3DBYeFzMILAAdMT0GZiMINCIAYhE2BXAFBBdXNxBwQCAMDBNGMD4NIRgxBFgwETETXzoEGBMmdllMXDIqADs2HDdxVwoGHAMxXQAMHztdARsyPwgAGnITXgZoGg4yFylHWzwvBFlXHxE/AhIYNxIcJDoBEw==",
+            "screenshots": [
+                "__enc_v2__:ycbu3xLNhB+gaAsPzYdNsQsSPBUsckZcGzYPERIFVWIbAxAHFAkmEjRyECI0fRlTBjoBSAgXFX0KGQBVMENoAzsSFh86CQdwCyE0A25HFBA9HBg3AkARIFsdcBkqPhoeNjw7XTQ2ISAgEn0PJ0wpAz0EOABRLCxOPBsvQwweNAQAIEMhDQ0vATsJF3AKDD4AQx47EyU8",
+                "__enc_v2__:rmRbgZeADr5FlgXvc3NGEAkmBjwfZUZMETocMBIABB49MBMEBF5VAQFBUxo0TyIIODZHXhcAJUYAIQg4MCFwNDEpL0MJGisbTBsmQW1YJAYqE3MBJhIEIGlfTAkqKiEEDBwIaTgFODcqUl0bJx8rDgcbKw8yLEFZFwcGSQwOEzIDR1kAJhIAPzcDJhsKKggsBn0HBAEc",
+                "__enc_v2__:cfVI3qsn/Y6EFWMipTQDtztAJwAfaUkdGy0KFT4fBkc3MD1CNSQNA0dID144TTcNEzoQRxIGKVo6Hz4OLQBGECINAjQ7HQdGJwsSNFBCBBZQPEULRB0cH04bQw8HKzoWGRhQXQRdJgs5PWIaBlkdPQACNA0mIAVeUTERTl0+FTgMQ3AmBz4jEg0bBH0rXT4gX0cDOhEE",
+                "__enc_v2__:QhlvdZkijkp9F/rUhwRhqFwAJzgAZVlMLRAFOj4QBlw3IyoXNAAyAEFEV1w4XAMIOFcHXDEpRk4MATICLRpORwIRPBUcGRd6DQ4+BlddJTYuBR5cKwQ3LFxcWwoHKjYoHwcUcVVZHTcZA3FdBnobGwUeEjMEGgBlPDxVcF0ZKStVEEYfGyYjFjcZEXArMgJBXV0bKQQT"
+            ]
+        },
+        {
+            "id": "growth",
+            "names": {
+                "zh": "万圣节",
+                "zh_TW": "萬聖節",
+                "en": "Halloween",
+                "ja": "ハロウィン",
+                "ko": "할로윈",
+                "de": "Halloweennacht",
+                "fr": "Nuit d'Halloween",
+                "es": "Noche de Brujas",
+                "it": "Notte delle Streghe",
+                "pt_BR": "Dia das Bruxas",
+                "ru": "Хэллоуин",
+                "ar": "هالووين",
+                "hi": "हैलोवीन",
+                "th": "ฮาโลวีน",
+                "vi": "Đêm Halloween",
+                "id": "Malam Halloween",
+                "tr": "Cadılar Bayramı",
+                "nl": "Halloweenavond",
+                "pl": "Noc Halloween",
+                "sv": "Halloweenkväll",
+                "fil": "Gabi ng Halloween",
+                "cs": "Halloweenská noc",
+                "da": "Allehelgensaften",
+                "fi": "Halloweenyö",
+                "hu": "Halloween éjszakája",
+                "no": "Allehelgensaften",
+                "ro": "Noaptea de Halloween",
+                "sk": "Halloweenska noc",
+                "he": "ליל כל הקדושים"
+            },
+            "purchaseDesc": {
+                "zh": "完成沙漏来让房间被点得更亮吧",
+                "zh_TW": "完成沙漏來讓房間被點得更亮吧",
+                "en": "Finish the hourglass to light up the room",
+                "ja": "砂時計を完成させて、部屋をもっと明るく灯そう",
+                "ko": "모래시계를 완성해서 방을 더 밝게 밝혀 보세요",
+                "de": "Vervollständige die Sanduhr und lass den Raum heller erstrahlen",
+                "fr": "Terminez le sablier pour illuminer la pièce",
+                "es": "Completa el reloj de arena para iluminar más la habitación",
+                "it": "Completa la clessidra per illuminare la stanza",
+                "pt_BR": "Complete a ampulheta para iluminar mais o ambiente",
+                "ru": "Завершите песочные часы — и комната засияет ярче",
+                "ar": "أكمل الساعة الرملية لتضيء الغرفة أكثر",
+                "hi": "रेतघड़ी पूरी करें और कमरे को और रोशन करें",
+                "th": "ทำนาฬิกาทรายให้สำเร็จ เพื่อให้ห้องสว่างขึ้น",
+                "vi": "Hoàn thành đồng hồ cát để căn phòng sáng hơn",
+                "id": "Selesaikan jam pasir agar ruangan makin terang",
+                "tr": "Kum saatini tamamla, oda daha da aydınlansın",
+                "nl": "Voltooi de zandloper en laat de kamer feller stralen",
+                "pl": "Ukończ klepsydrę, aby rozświetlić pokój",
+                "sv": "Slutför timglaset så lyser rummet starkare",
+                "fil": "Tapusin ang hourglass para lumiwanag ang silid",
+                "cs": "Dokončete přesýpací hodiny a rozsviťte místnost",
+                "da": "Færdiggør timeglasset, så lyser rummet stærkere",
+                "fi": "Viimeistele tiimalasi, niin huone kirkastuu",
+                "hu": "Fejezd be a homokórát, és ragyogjon fel a szoba",
+                "no": "Fullfør timeglasset, så lyser rommet sterkere",
+                "ro": "Finalizează clepsidra ca să luminezi camera",
+                "sk": "Dokončite presýpacie hodiny a rozsvieťte miestnosť",
+                "he": "השלימו את שעון החול והאירו את החדר"
+            },
+            "timerFontFamily": "Cabin Sketch",
+            "icon": "flame",
+            "pro": true,
+            "dark": true,
+            "minVersion": 170,
+            "colors": {
+                "sand": "#F97316",
+                "light": "#FDBA74",
+                "dark": "#C2410C",
+                "highlight": "#FFFFFF",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "uiColors": {
+                "text": "#F2E3CB",
+                "timerText": "#FFFFFF",
+                "timerStrokeWidth": 3,
+                "highlightText": "#F0B96A",
+                "timerCircle": "#7A4BA8",
+                "buttonBg": "rgba(40, 24, 60, 0.55)",
+                "presetBg": "rgba(40, 24, 60, 0.45)",
+                "presetActive": "#C77A2E",
+                "sliderAccent": "#C77A2E",
+                "settingsBg": "rgba(30, 18, 44, 0.85)",
+                "primaryButton": "#A8571E",
+                "themeStoreButton": "#C77A2E",
+                "sliderThumb": "#E39A45"
+            },
+            "geometry": {
+                "neckY": 254,
+                "baseY": 402,
+                "neckWidth": 4,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    160,
+                    180,
+                    210,
+                    254
+                ],
+                "moundStartX": 4,
+                "moundEndX": 204
+            },
+            "paths": {
+                "glass": "M45,127.5 C14,176.5 70,219 97,253.5 L109.5,253 C133.5,211 195,189 161,127.5 ZM80,403.5 C-8,359 50.5,287.5 98,254.5 L108.5,254 C166.5,288.5 200.5,357 132,402 Z",
+                "topClip": "M45,127.5 C14,176.5 70,219 97,253.5 L109.5,253 C133.5,211 195,189 161,127.5 Z",
+                "bottomClip": "M80,403.5 C-8,359 50.5,287.5 98,254.5 L108.5,254 C166.5,288.5 200.5,357 132,402 Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 50,
+                    "staticBottom": 60,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": true,
+                "useGrainBlur": true,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#7C2D12"
+                },
+                "glassReflectionOpacities": [
+                    0,
+                    0
+                ],
+                "sandCapStroke": "#FDBA74",
+                "sandCapStrokeWidth": 0.6,
+                "topSandRyFactor": 0.12
+            },
+            "relativeToBackground": true,
+            "frameImage": "__enc_v2__:k+1cLfw9jLlm+qJf14mtgDcCMxkWDltjGwMzAAI7Fn03PBw1EjMtBUdBEBsVSxE0L1UATQI6RF86Mg0BDAF6AA0GPhZDCwJfKAc6MxUbPjIXaSIEPTxZAQAYBixpG3BeExAdIhoYDWkrOwQ3IDFmDFtcFzAZAgsPUwVDQRcxAlo2PlM4N0NMBw0VBClwEwAJKCENFxAbEgwQHjATUDw=",
+            "frameTransform": {
+                "x": 68,
+                "y": 93,
+                "scale": 0.304
+            },
+            "autoBottomImage": false,
+            "frameBase": "__enc_v2__:M5bxuvA2+a3JURyH63Y8bAtEBi80CF9nQC0fERIhNlwbDBMeDhxRFgNIAiI0cUAIBiJHYhcQH10cHzNVMCBMQD0MMhN8DjUJHhI3Lz1RNDZxBDoSJUALQBhEIE9wTAUqJjobWRoHXTgKK1gTKmkaG2cdIxwtFA0+ACxODwsOfCUIFREiQU4hBAkZInAVATpFBjcvAQQhOmIlKQsD",
+            "frameBaseTransform": {
+                "x": -39,
+                "y": 160,
+                "scale": 0.631
+            },
+            "click": {
+                "url": "assets/audio/halloween_click.wav",
+                "vol": 0.7
+            },
+            "notification": {
+                "url": "__enc_v2__:nVWj56BG+Ls0UFG3TTxYiBsABBEgSnx8K1ZefUI2NFExLUl7K18lZwEfFCYcXVMNelMcOwoGTFFCR3FMRFVfdkZfJioWLh0tXlgMQFUUTFdrRE0lGVBWD10AFgcNCwxOUAYeB10dR1sqDQVeN1UADQobBBc9TCAmLAMwPQA6Tj0aEScJLXgpOgYfNjoCckZyDhIzWBsoEREifygVPhgbclpQZmx4bXEyQkU=",
+                "vol": 0.8
+            },
+            "music": {
+                "url": "__enc_v2__:gocaQjEFKjoNA0Yo5cDNjT0RAi8gb0ZDACgHTUAFJ1UWFCpCPBsqTBcZQx0PPRU3cAdFKB0wTEFRQmZOd09jbQBDAgMoWxw+MQE5bFRCAkJXamkdQlZeNDYFETESXRVxHBcGUhUHMnI8NTo2ERBYWgcAHwYCAzo9ZQFXJDk0RBwDPSNqXVxnf1dLSw4vUA==",
+                "vol": 1
+            },
+            "cover": "__enc_v2__:rVdvwcW5pPJgntbY6lWg8DsCJxUQb0ZwIQY/BlUABF43PCoHFBhVHztfKxw4TyIUE1UHSAU6JWMKBAIOOiFwHSQWIQ56RjcDH1YtUwYZJBhaaUU6PRVYGB0nGSB2fGcPBRAZBDYbKB5TNgc9R1JNGhpcPQM9FFUFMgcgWRMNFU4APgg1AB9fMz0qOD1aMwEnATczEQAwAhccHANXCxk=",
+            "frameCompanion": {
+                "frames": [
+                    "__enc_v2__:JDEkd1wrxW0763HTOrQgGFwdBwVHU3xbASIeKTQsAHE3WxQbOCs+PyBEBRgTHAIVODYhQjsGAh08HlUXOhZJOAQ6MgZDADwZEDYtAWYFUVA8WDsHOBFBT3B6MxwcDygZGChmBh8hGBxQWh0DXXwwAAJVDzMDLFgPCzhjCgs+CwxDXwY3VTIMTAE4WxdRLX1CHhALIw==",
+                    "__enc_v2__:nA9ubE3I1RHdrSsjk6lAQlwRKxMQVnBOFBA/AD4GDE03GgYBFD4NJh9EPBsLRxwSOAMfTwUTOnA2ARUBKR9MFQQJPzB6IAY2FwY+XhwoFjA8cx4rK0ADckNcXioJGhY2GBd9ODYXWBAwTwwwWiQ9JgILXCk7NEQRGDVaBQQzOC1DfRcNAAQiSQMGDygJBGFNHhMlAg=="
+                ],
+                "thread": "__enc_v2__:Ojz5rIY1zE4qRTzX8rGDrR5EJhwaTGdDGww5ADImCV07DCogID8EIUdqFxsvWjwNVyIgWAdVBFk6Dj4BBixZJgsMJTZcDw89Ol1FCSU4XB4zBxNDW2gbXAEYDCgAC1R9DjoGCyALcQojejowBgAOXBImGmo8HThoWzIHCzYVaBc7EVkMcD8FBwB9Qyk3RA==",
+                "refWidth": 889,
+                "refHeight": 1899,
+                "threadX": 834,
+                "threadY": 578,
+                "spiderW": 200,
+                "restGap": 80,
+                "travel": 330,
+                "threadW": 10,
+                "spiderY": -0.314,
+                "sway": 4,
+                "sound": "__enc_v2__:+LPc0baPnXEJtcb4mnTndBs8OAVHTHBnETAaAwQsCXwJCgMbOD9TFgFZMAISQi8XNRcDQjtVE10AMlE4Az9cND4KXAYeGloOVV4PHENXCV4MRxgGKSYNGiQEMUA3BCYTO2VoThocFTYoHA0ocRIfMwsqAXwZHHAXGxMBEQAIIBpfDx04HzQSADNREwljGFgWBClOOwg5ACNFOjBeKRASJlEXPmYwFTo=",
+                "soundVol": 0.5
+            },
+            "background": {
+                "type": "solid",
+                "color": "#1A1024",
+                "elements": [
+                    {
+                        "type": "image",
+                        "stages": [
+                            "__enc_v2__:o+GyErboRaFhR/3JPn/wjDcRPBNHZV9GAgw/EDIaNkJaGhABODNRNEMZPAcvGkA+AgMBTzstH0wAPhULBiBMBx0JCzBDAjUcMCskUmkiIg4Wc1wrOAIQW0xbXgYQHR47AhdxOB8SGyARYgwDXBccAy0LMykDR0w8D1VaOz5TNDYAfRgNVTIwcDUXCQEhDWQeGxMuAg==",
+                            "__enc_v2__:wTaPgIZsBPZlXk4fa1riqjcYGCIaaXpwFDoaKVMsLUJaPSctIDMVQR8fMBgXHBM+AhMFfQcRKUo2CFEXEBZdBx02Pi1cK0AaBAELAkgFDA4WHFgXFUIWXENJKxwVD0M7AgdNFTwEHRkwQgoDcHw8Ay0gKwgsBks8GDhcCh4+ODYARh1cOgQJXBctDgQYN0YeGxYRIw==",
+                            "__enc_v2__:dgnpuI2lvJQVzZuRCtPJ4x4hGAMfU3xDQCIcUT4gCVs7GychNVgpEANEUzEUZi8HVzoFexI2FVwcHgg4CRBcGAtXPhF8OAAOHicvX2IwCT03SVgrRAQaaEN6DzkPACUaBxFNVQo4XCoBWhpdXzsZGQEBKwQ0QX4wHThOGV0yNDcgQx0dDB06Zws6PQIdPQNYIjoRFg==",
+                            "__enc_v2__:mSMOUlznbJ26wrmYiksCfBpAERxHTk58ITYcOikFAEgOMAAgOCA0OztyU1wCfQJVUzoVWDtXKUwKGQgCF0NJKzcJATZDFy0dBTgvQUceUT0vYDdEOAU7U0YdDxNNLigFAhJdBB8dDUFWXhpbfCswOT4XACYDH18wPRJONjISCxMFHyYBVQ4DcDIUPSgACXheBwwUAw==",
+                            "__enc_v2__:sk6MsVvgQ9uIiUxqBIOoMx4SKzgfXHBKExEYOgQSEBo7AwYXBABTBiZhLzESexYyVzofXBc6E0k2X1MvAyxDKwsWPwNOFAcDKAQYUBokOhY3QB5AJhwVZWdaGQcmIQQlBzZ9ODYmBAYHRw8GcCsDRwERXD4gBXIPHAtDXQETNRUgfBcELT4WfQ4tMCQ4AUNbIlUlPA==",
+                            "__enc_v2__:872yH5hpoHIu4bMXz49M/RohPDdHU0ofEwQzIj5HLVgOGxAbOFgUECZ4DwcLcRMRUzoBXTs2EGg2Mi0UKSxdRDdXCzZDOB4GKCseZRwDDAsvSVwhOAQsSWdnHCAJJUMuAhFxEx84GyYHSxwwWno8Fj4BMz4DQUE2HBVGNgQROBYFQxhaVR03Ww4bAz8YHUJPBzouFQ==",
+                            "__enc_v2__:06xGJq6BN6UQWFy46LC3ClgnOCIFaR9wExYgFSYsBkILMAMtNCQCACZ+FV4OQjctIBEDfVQGMUM2OBEOFj9GAgEpXS1MFRs9KABYcE9FFhIDHgEXMxkATGdwBRYsGSRZPRRpFQBAOyYHHAUccD06HCcSDwgAIHhTHAJMCDIIEyIHRgdcNjIRTA4AHCU8BGhNKAkDIw==",
+                            "__enc_v2__:Q7ydlOaZtwgRmZbByxPZVxsrK0ASSXBfHik5BA0GBmI7AxkRMg0NQyFbFzsERwNTMik/aTs3OkYfHT44Fh9OBBwTGwxwOAQoJERaZ0IoNxcvXBgHPCMDWR9GCT0rGigAXFQeNAw8WAYBaRsMWSQ8GRcOBTQBEEQCKQRJGz4zLwYGaDMcAx8iegQBWx5EHltdEQYBLw=="
+                        ],
+                        "x": 0,
+                        "y": 0,
+                        "width": "100%",
+                        "height": "100%",
+                        "fit": "cover"
+                    }
+                ]
+            },
+            "screenshots": [
+                "__enc_v2__:4d2P13fWx2DTYTi9J33RBBg4GAMBZUNwLQBYDAIaOkhYGScTAQAzQR9YPFoUaThVDhUFfFApAEolCz40BBBKLClRIyw3GSdaER4DKCYbLWxNHlUxL1xYEgQvP05wTgoZCi4UIQJUTQtZB1oqMXxdI04rKBY+Dis+Gh9dUSY4cB84Eg4XBWgaHQ08Bg0MJ3AXLQ4EHRg8QEIUEwsF",
+                "__enc_v2__:+wbHKuOY909ACwzfZgOj4ToHFwAQSXBbPgwzBAAWOmY3PAZCFD9TPwUZEDsyWyMCNDASRwUwEx0ZPg04OhVnASYVJTQ9GwFfVy09KCdcPFtNKDoBL3MOAR0EBXJncB5BC1soGjFWQg4uOBgWAXEAPEYtJxQ6AjMNEEEdERwLGzZZFAIwFloADRIVGgEGOHwTIQkFKxo5Xl0WECVE",
+                "__enc_v2__:ht0yiFuU7+OjlGYywT3n6Ds4KxYfSENOERYzVQ0gCV0gGQYeBAoCJgB+EA01Zi8ABBUfcRdRBXAIOA0gExBcJhxRIgAJMBVwMgY9HgQvM25HHhMOInM6PCsvBUkfRj4qTS4kOzEIcQI2RhgUC10fJ3wrXwMhKz8TOxYdNik0fAwyEgQ2O1k7CAICGjcMIR8VBg4wRAsvUhoFAyUv",
+                "__enc_v2__:MyzVKGxyaMdg679vsi3QOAsEGC8sCEZbISIPEDQFKXwbXxZAFBxVPztEEAcTfUIXBgwASwgQJR0KHgALOkNfIDsmEQY6BitfFSE6FDwBKgRxFDcEBkAcAR0lLElKaAUWJhooBT0HYg5dADsZEE0FKGcpPCpCFF4NICxlMQgUTAAINC8WEE4DDTQ4EB5bFVwUADAUGC8NQV0DABAj"
+            ]
+        },
+        {
+            "id": "unicorn",
+            "names": {
+                "zh": "独角兽",
+                "zh_TW": "獨角獸",
+                "hi": "यूनिकॉर्न",
+                "tr": "Tek Boynuzlu At",
+                "nl": "Eenhoorn",
+                "pl": "Jednorożec",
+                "sv": "Enhörning",
+                "fil": "Unicorn",
+                "cs": "Jednorožec",
+                "da": "Enhjørning",
+                "fi": "Yksisarvinen",
+                "hu": "Egyszarvú",
+                "no": "Enhjørning",
+                "ro": "Inorog",
+                "sk": "Jednorožec",
+                "he": "חד-קרן"
+            },
+            "paths": {
+                "glass": "M 31 163 C 24 226 64 236 98 268 H 105 C 153 233 184 227 180 166 Z M 76 376 C -31 370 82 278 98 267 H 105 C 119 278 229 368 127 376 Z",
+                "topClip": "M 31 163 C 16.964 228.638 99.979 248.312 98 268 H 105 C 103.098 247.832 186.592 243.993 180 166 Z",
+                "bottomClip": "M127.096 374.962C228.597 385.326 118.299 269.134 105 267H98C81.714 271.66-31.768 382.287 75.816 374.621Z"
+            },
+            "pro": true,
+            "show": true
+        },
+        {
+            "id": "bunny",
+            "names": {
+                "zh": "萌兔",
+                "zh_TW": "萌兔",
+                "hi": "बनी",
+                "tr": "Tavşan",
+                "nl": "Konijn",
+                "pl": "Króliczek",
+                "sv": "Kanin",
+                "fil": "Bunny",
+                "cs": "Králíček",
+                "da": "Kanin",
+                "fi": "Pupu",
+                "hu": "Nyuszi",
+                "no": "Kanin",
+                "ro": "Iepuraș",
+                "sk": "Zajačik",
+                "he": "שפנפן"
+            },
+            "paths": {
+                "glass": "M 26 129 C 27 196 71 210 94 237 H 105 C 125 212 176 198 174 129 Z M 25 358 C 20 277 82 260 94 237 H 105 C 112 258 176 276 175 358 Z",
+                "topClip": "M31 133C28 197 89 221 95 236H103C107 222 172 202 170 133Z",
+                "bottomClip": "M29 358C24 285 93 253 96 237H102C114 265 175 277 170 358Z"
+            },
+            "uiColors": {
+                "timerStrokeWidth": 3
+            },
+            "pro": true,
+            "show": true,
+            "statsBlur": true
+        },
+        {
+            "id": "zenpro",
+            "names": {
+                "zh": "禅境专业版",
+                "en": "Zen Pro",
+                "zh_TW": "禪境專業版",
+                "ko": "젠 프로",
+                "ja": "ゼンプロ",
+                "es": "Zen Pro",
+                "fr": "Zen Pro",
+                "de": "Zen Pro",
+                "th": "เซนโปร",
+                "pt_BR": "Zen Pro",
+                "id": "Zen Pro",
+                "ru": "Дзен Про",
+                "it": "Zen Pro",
+                "vi": "Zen Pro",
+                "ar": "زين برو",
+                "hi": "ज़ेन प्रो",
+                "tr": "Zen Pro",
+                "nl": "Zen Pro",
+                "pl": "Zen Pro",
+                "sv": "Zen Pro",
+                "fil": "Zen Pro",
+                "cs": "Zen Pro",
+                "da": "Zen Pro",
+                "fi": "Zen Pro",
+                "hu": "Zen Pro",
+                "no": "Zen Pro",
+                "ro": "Zen Pro",
+                "sk": "Zen Pro",
+                "he": "זן פרו"
+            },
+            "icon": "leaf",
+            "pro": true,
+            "colors": {
+                "sand": "#C5C8C3",
+                "light": "#EAECEA",
+                "dark": "#7B8079",
+                "highlight": "#FFFFFF",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "dark": false,
+            "liquid": false,
+            "uiColors": {
+                "text": "#0A1E0C",
+                "timerText": "#FFFFFF",
+                "timerStrokeWidth": 3,
+                "highlightText": "#4F7052",
+                "timerCircle": "#4F7052",
+                "buttonBg": "rgba(245, 247, 242, 0.45)",
+                "presetBg": "rgba(255, 255, 255, 0.6)",
+                "presetActive": "#4F7052",
+                "sliderAccent": "#4F7052",
+                "settingsBg": "rgba(236, 240, 235, 0.7)",
+                "primaryButton": "#4F7052",
+                "themeStoreButton": "#4F7052",
+                "sliderThumb": "#4F7052"
+            },
+            "geometry": {
+                "neckY": 269,
+                "baseY": 377,
+                "neckWidth": 9,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    200,
+                    223,
+                    246,
+                    269
+                ],
+                "moundStartX": 5,
+                "moundEndX": 205
+            },
+            "paths": {
+                "glass": "M76 173C41 221 89 244 103 269H107C123 246 169 217 135 173ZM92 377C47 363 61 319 103 269H107C149 320 162 364 118 377Z",
+                "topClip": "M76 173C41 221 89 244 103 269H107C123 246 169 217 135 173Z",
+                "bottomClip": "M92 377C47 363 61 319 103 269H107C149 320 162 364 118 377Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 50,
+                    "staticBottom": 60,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": true,
+                "useGrainBlur": true,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#373A39"
+                },
+                "glassReflectionOpacities": [
+                    0,
+                    0
+                ],
+                "sandCapStroke": "#929890",
+                "sandCapStrokeWidth": 0.6,
+                "topSandRyFactor": 0.12,
+                "glassShadow": {
+                    "style": "fill",
+                    "opacity": 0.1,
+                    "blurRadius": 10
+                }
+            },
+            "mask": {
+                "type": "image",
+                "fit": "cover",
+                "url": "__enc_v2__:nipC9Tgfxg6obIlaJhk7URsrBwM7Dk5MBjozNwgAOhoJXRQTAjM0AD9yPDFTTzgyNQAhfBY6KU5bJSk0NiFKKzcQMjpJFjo7ABcKFzgXAR99ETYxRGAgKwECAVlbfAo5MQU/ITESSzgAEgEyPR5dXUwXDBYtFx4pH0cZClwEcBkfEhUXHx8SDTo+NlwfIjEFGwM2BC0aX1wEOj0j",
+                "scale": 1
+            },
+            "frameTransform": {
+                "x": 37,
+                "y": 25,
+                "scale": 0.5
+            },
+            "frameBaseTransform": {
+                "x": -173,
+                "y": -63,
+                "scale": 1
+            },
+            "cover": "__enc_v2__:7lG3xPKoVlNtRTYGaj2jIh4rGBZHaVpnLQwrBhcgOkg7HBYeODMIFixqChw0ZiNVVwkAcTsRGl0hDhIOVRBnKwsnDBFDOAsTCBEMTgwpEy0oWCUJLkJfXAYVJSB9Rl0AHCo2JR8eBXEBPCs9FhFHJRwfGxkFBzUzVSwsWRA9U1k6Dik0VRpwGDsmJT1OITsFOCU8SgwCIz4wZhJXNwQ=",
+            "frameBase": "__enc_v2__:4OzmN+FTdQLzU5lt1KBA9jsrKwYVTF1wIBAzLTIgDE0gMAYhCz8HHyxEUQsvcRwSBC0fHjtVQmM6AQQVBgdMFRoAPwZcGToYOBEaOSU+ADdHBRMlHGs3BBcDFQ5GHQ0qTQ8kADwNQlcbFVwmEUs7PHx8XwYEFCAIGiFyPD0ScCEyPgQ2IHwCLxYbOlsvAz0TBjAYN1EmFU0kNg48",
+            "frameImage": "__enc_v2__:C0SWdeCBNS7G/b9P4rkQHDorATgaaR18BjoPLRcaLXE3AxwXICQRLD9eEAs0aRMpNCkfXAcGA1tbAQAVVRBdESATDgNcCAwiACA6OQ8BCB8GXgRRAxlAWgECL0d9ThsKB0kIKDxaB14OOic7FjB9XQZGGjAqIRQZDUM7chAxOHBdKj4LOixOHTcMDhFOKRExIxE8Ey4GMwEWaQUpNzg=",
+            "portraitBackground": "__enc_v2__:lqTA9urm2tSrecEADEfGSyAEJy8FVnxwQDA/NwASEGYNXz0eND4pHwNZPDEyexYCFQwQYlQTFWMcMhU0OixDBg4iHxNMKRcYGUAjFzE0cQNEBEUYM0QZA1ZKHQ89MRpDNh1QHg4KQFgWF0suDEwkPCoTNAUSNCBEEAgSRhsfMzgJJnAzOwwyIkNOAx0ZGxkrLjhaCSUU",
+            "video": "__enc_v2__:fK0aKpehRKQe+8Hu9D6hwS8VAgAfX3xMAQw/OgQDCVgBOiZCBBkpABIZPAISHjwRFDpDRxcDFU47PhUrAxpZVzIzDyITFV0vOjE8BFtCHRlhZC8XJi8aZXxbXgUmCkcuGgFHFDYHXCoqYgwacDsGFi0VHwAgH34rDVVaAAEAIBZBSTQ0JD46Fz5KHAkiIhEOS1klaw==",
+            "autoBottomImage": true,
+            "relativeToBackground": true,
+            "rainAreaPolygons": [
+                [
+                    0,
+                    0,
+                    800,
+                    0,
+                    800,
+                    1450,
+                    0,
+                    1530
+                ]
+            ],
+            "minVersion": 110,
+            "screenshots": [
+                "__enc_v2__:za0chrA/BuW6nL+75NNhcAQVPBM7SWNbIRUPDCkgBl06OhAAAg0XPzsdECkCZgMAEToBRxY3Bh0KBAAEFxBOJj0+FkcOMERfCCI7AxsoDW8BZkM2ViNFHR0XLxIORnAzFhw2KDYmI0dTGic6JhF9IShdFxsqEQQAMhI7cjw9L0oACw0rCQFcEDszEyAcOhddCVEiQj4GPkNFcQUtLgQ=",
+                "__enc_v2__:LTRyYbVkRUrgik2JvM3rLxgnACUfSl9MLTozEwgAOltYMDkGBFxRAAByPD1TTwQHDhFBcRcMH04FJSlXNiFjHyktAEEJKDN6KAALEycZbW9RHAIAMBNPNwIGAjROfF8fBgkAAjYdF3E0Dx0LKlJbBQ5aJAkmEwYkUUdHXlENDn08BAILLSZ6FgcyIxINKBhZJQkdLxEwAEJ1cSgwFxk=",
+                "__enc_v2__:rnaTz35Jz7PtbTqjCNxvxwlGRjgmU10bHhMfBAggCWk9HwUXEysHLBB+AjtTcS8COBAGXDsGQnAaXTM4NgdcADEIGRVaHCtDGwYxLycwM1F7QhtRBxFzJCYzIztOHX05EBoKKBw7CFg4AEQLKgdYNh1cOzATLSscMgAQX1EbNHAPDAALCSxZQ14ANxoNCURnTjc8PC0nL1lQex5RFxw=",
+                "__enc_v2__:jiwxLDpWgd4HCv1CqolnhDcEFxMGCl9JAgM/BhQ7OnEbXwYADg9RH0NBPBwOSyMyCwwSRwgiH3AAMhUOCQFnOzwmJUcLBjNcPRYiRC0GPFNCTSg2EQNPBBcYQiBJG10eJgo2KAg9F3wUOxE9GTFHAF9OABsnJwYaAAUGWTExUxsKOAQrOgd6IDwRFiweGyd8PTocQiEwAABrHhtXMTw="
+            ]
+        },
+        {
+            "id": "juice",
+            "names": {
+                "zh": "夏日清凉",
+                "en": "Watermelon Juice",
+                "zh_TW": "夏日清涼",
+                "ko": "수박 주스",
+                "ja": "スイカジュース",
+                "es": "Jugo de Sandía",
+                "fr": "Jus de Pastèque",
+                "de": "Wassermelonen Saft",
+                "th": "น้ำแตงโม",
+                "pt_BR": "Suco de Melancia",
+                "id": "Jus Semangka",
+                "ru": "Арбузный сок",
+                "it": "Succo di Anguria",
+                "vi": "Nước Ép Dưa Hấu",
+                "ar": "عصير البطيخ",
+                "hi": "तरबूज का रस",
+                "tr": "Karpuz Suyu",
+                "nl": "Watermeloensap",
+                "pl": "Sok Arbuzowy",
+                "sv": "Vattenmelonsjuice",
+                "fil": "Watermelon Juice",
+                "cs": "Vodní meloun",
+                "da": "Vandmelonssaft",
+                "fi": "Vesimeloni",
+                "hu": "Görögdinnye",
+                "no": "Vannmelonsaft",
+                "ro": "Suc de Pepene",
+                "sk": "Vodný melón",
+                "he": "מיץ אבטיח"
+            },
+            "icon": "58065",
+            "pro": false,
+            "minVersion": 123,
+            "colors": {
+                "sand": "#dc2626",
+                "light": "#fca5a5",
+                "dark": "#991b1b",
+                "highlight": "#fecaca",
+                "glassLine": "#7dd3fc",
+                "glassFill": "#197dd3fc"
+            },
+            "dark": false,
+            "liquid": false,
+            "waterEffect": {
+                "bodyGradient": [
+                    "#b91c1c",
+                    "#dc2626",
+                    "#fc3c44",
+                    "#dc2626",
+                    "#b91c1c"
+                ],
+                "surfaceColor": "#b3fca5a5",
+                "surfaceFade": "#67fee2e2",
+                "seedColor": "#9927272a",
+                "dropColor": "#ccef4444",
+                "rippleColor": "#f87171",
+                "splashColor": "#f87171",
+                "seedCount": 40,
+                "seedSize": null,
+                "pulpColor": "#960000",
+                "pulpSize": 1.2,
+                "pulpDensity": 0.25,
+                "slushDensity": 180,
+                "slushSize": 0.8,
+                "seedDepth": true,
+                "seedHighlight": true,
+                "glassShineOverlay": true,
+                "condensation": true,
+                "showDuck": true
+            },
+            "uiColors": {
+                "text": "#0c4a6e",
+                "highlightText": "#0284c7",
+                "timerCircle": "#0ea5e9",
+                "buttonBg": "#80FFFFFF",
+                "presetBg": "#CCFFFFFF",
+                "presetActive": "#0369a1",
+                "sliderAccent": "#0ea5e9",
+                "settingsBg": "#E6FFFFFF",
+                "primaryButton": "#0369a1",
+                "themeStoreButton": "#0ea5e9",
+                "sliderThumb": "#0ea5e9"
+            },
+            "geometry": {
+                "neckY": 240,
+                "baseY": 462,
+                "neckWidth": 20,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    75,
+                    115,
+                    170,
+                    240
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M10,30 C10,135 90,225 90,240 C90,255 10,345 10,450 C10,465 190,465 190,450 C190,345 110,255 110,240 C110,225 190,135 190,30 Z",
+                "topClip": "M15,35 C15,135 95,225 95,235 L105,235 C105,225 185,135 185,35 Z",
+                "bottomClip": "M95,245 C95,255 15,345 15,445 C15,460 185,460 185,445 C185,345 105,255 105,245 Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 0,
+                    "staticBottom": 0,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": false,
+                "useGrainBlur": false,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#991b1b"
+                },
+                "glassReflectionOpacities": [
+                    0.7,
+                    0.3
+                ],
+                "glassReflectionTranslate": [
+                    40,
+                    40
+                ],
+                "topSandRyFactor": 0.12
+            },
+            "background": {
+                "type": "gradient",
+                "gradient": {
+                    "type": "radial",
+                    "center": [
+                        0.5,
+                        0.3
+                    ],
+                    "radius": 1,
+                    "colors": [
+                        "#e0f2fe",
+                        "#bae6fd",
+                        "#7dd3fc"
+                    ],
+                    "stops": [
+                        0,
+                        0.4,
+                        1
+                    ]
+                },
+                "overlay": {
+                    "type": "gradient",
+                    "gradient": {
+                        "type": "linear",
+                        "begin": [
+                            0.5,
+                            0
+                        ],
+                        "end": [
+                            0.5,
+                            1
+                        ],
+                        "colors": [
+                            "rgba(0,0,0,0)",
+                            "rgba(14, 165, 233, 0.6)"
+                        ],
+                        "stops": [
+                            0,
+                            1
+                        ]
+                    }
+                },
+                "water": {
+                    "position": [
+                        "0%",
+                        "70%"
+                    ],
+                    "size": [
+                        "100%",
+                        "30%"
+                    ],
+                    "color": "rgba(186, 230, 253, 0.35)",
+                    "opacity": 0.4
+                },
+                "sparkles": [
+                    {
+                        "type": "animated_icon",
+                        "icon": "snowflake",
+                        "position": [
+                            "8%",
+                            "8%"
+                        ],
+                        "size": 28,
+                        "color": "#ffffff",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.2,
+                            0.3,
+                            0.42,
+                            0.53,
+                            0.6,
+                            0.53,
+                            0.42,
+                            0.3,
+                            0.2
+                        ],
+                        "scaleRange": [
+                            0.7,
+                            0.82,
+                            0.95,
+                            1.06,
+                            1.1,
+                            1.06,
+                            0.95,
+                            0.82,
+                            0.7
+                        ],
+                        "duration": 3500
+                    },
+                    {
+                        "type": "animated_icon",
+                        "icon": "snowflake",
+                        "position": [
+                            "88%",
+                            "20%"
+                        ],
+                        "size": 36,
+                        "color": "#e0f2fe",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.15,
+                            0.24,
+                            0.35,
+                            0.45,
+                            0.5,
+                            0.45,
+                            0.35,
+                            0.24,
+                            0.15
+                        ],
+                        "scaleRange": [
+                            0.8,
+                            0.9,
+                            1.02,
+                            1.14,
+                            1.2,
+                            1.14,
+                            1.02,
+                            0.9,
+                            0.8
+                        ],
+                        "duration": 4500,
+                        "delay": 1200
+                    },
+                    {
+                        "type": "animated_icon",
+                        "icon": "droplets",
+                        "position": [
+                            "50%",
+                            "5%"
+                        ],
+                        "size": 24,
+                        "color": "#bae6fd",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.1,
+                            0.18,
+                            0.27,
+                            0.36,
+                            0.4,
+                            0.36,
+                            0.27,
+                            0.18,
+                            0.1
+                        ],
+                        "scaleRange": [
+                            0.8,
+                            0.85,
+                            0.91,
+                            0.97,
+                            1,
+                            0.97,
+                            0.91,
+                            0.85,
+                            0.8
+                        ],
+                        "duration": 3000,
+                        "delay": 600
+                    },
+                    {
+                        "type": "animated_icon",
+                        "icon": "snowflake",
+                        "position": [
+                            "78%",
+                            "75%"
+                        ],
+                        "size": 24,
+                        "color": "#ffffff",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.2,
+                            0.28,
+                            0.37,
+                            0.45,
+                            0.5,
+                            0.45,
+                            0.37,
+                            0.28,
+                            0.2
+                        ],
+                        "scaleRange": [
+                            0.7,
+                            0.78,
+                            0.87,
+                            0.96,
+                            1,
+                            0.96,
+                            0.87,
+                            0.78,
+                            0.7
+                        ],
+                        "duration": 4000,
+                        "delay": 2500
+                    },
+                    {
+                        "type": "animated_icon",
+                        "icon": "droplets",
+                        "position": [
+                            "20%",
+                            "65%"
+                        ],
+                        "size": 20,
+                        "color": "#7dd3fc",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.15,
+                            0.23,
+                            0.32,
+                            0.41,
+                            0.45,
+                            0.41,
+                            0.32,
+                            0.23,
+                            0.15
+                        ],
+                        "scaleRange": [
+                            0.7,
+                            0.82,
+                            0.95,
+                            1.06,
+                            1.1,
+                            1.06,
+                            0.95,
+                            0.82,
+                            0.7
+                        ],
+                        "duration": 3500,
+                        "delay": 1800
+                    }
+                ],
+                "vignette": [
+                    {
+                        "type": "radial_blur",
+                        "center": [
+                            0.5,
+                            0.45
+                        ],
+                        "size": [
+                            0.65,
+                            0.65
+                        ],
+                        "color": "#0c4a6e",
+                        "opacity": 0.2
+                    }
+                ],
+                "elements": [
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -250
+                        ],
+                        "duration": 6000,
+                        "opacityRange": [
+                            0.35,
+                            0
+                        ],
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "20%",
+                                "cy": "85%",
+                                "r": 2.5,
+                                "fill": "rgba(186, 230, 253, 0.35)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -230
+                        ],
+                        "duration": 5200,
+                        "opacityRange": [
+                            0.3,
+                            0
+                        ],
+                        "delay": 800,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "35%",
+                                "cy": "78%",
+                                "r": 3.5,
+                                "fill": "rgba(147, 215, 253, 0.3)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -270
+                        ],
+                        "duration": 7000,
+                        "opacityRange": [
+                            0.4,
+                            0
+                        ],
+                        "delay": 1500,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "55%",
+                                "cy": "90%",
+                                "r": 2,
+                                "fill": "rgba(186, 230, 253, 0.4)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -240
+                        ],
+                        "duration": 4800,
+                        "opacityRange": [
+                            0.25,
+                            0
+                        ],
+                        "delay": 2200,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "72%",
+                                "cy": "82%",
+                                "r": 3,
+                                "fill": "rgba(147, 215, 253, 0.25)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -200
+                        ],
+                        "duration": 5500,
+                        "opacityRange": [
+                            0.45,
+                            0
+                        ],
+                        "delay": 3500,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "45%",
+                                "cy": "95%",
+                                "r": 1.8,
+                                "fill": "rgba(186, 230, 253, 0.45)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -220
+                        ],
+                        "duration": 6500,
+                        "opacityRange": [
+                            0.3,
+                            0
+                        ],
+                        "delay": 500,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "80%",
+                                "cy": "88%",
+                                "r": 2.2,
+                                "fill": "rgba(206, 238, 254, 0.3)"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "animated_group",
+                        "animation": "rise",
+                        "yRange": [
+                            0,
+                            -260
+                        ],
+                        "duration": 5800,
+                        "opacityRange": [
+                            0.3,
+                            0
+                        ],
+                        "delay": 2800,
+                        "elements": [
+                            {
+                                "type": "circle",
+                                "cx": "10%",
+                                "cy": "92%",
+                                "r": 2.8,
+                                "fill": "rgba(186, 230, 253, 0.3)"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "decorations": {
+                "head": {
+                    "type": "juice_head",
+                    "translate": [
+                        100,
+                        75
+                    ],
+                    "animation": "float",
+                    "yRange": [
+                        0,
+                        -2,
+                        0
+                    ],
+                    "duration": 4000,
+                    "easing": "easeInOut",
+                    "elements": [
+                        {
+                            "type": "group",
+                            "translate": [
+                                -65,
+                                -50
+                            ],
+                            "rotate": -20,
+                            "elements": [
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": -45,
+                                    "width": 6,
+                                    "height": 90,
+                                    "rx": 3,
+                                    "fill": "#FFFFFF",
+                                    "stroke": "#e2e8f0",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": -30,
+                                    "width": 6,
+                                    "height": 10,
+                                    "fill": "#ef4444"
+                                },
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": -5,
+                                    "width": 6,
+                                    "height": 10,
+                                    "fill": "#ef4444"
+                                },
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": 20,
+                                    "width": 6,
+                                    "height": 10,
+                                    "fill": "#ef4444"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                55,
+                                -20
+                            ],
+                            "elements": [
+                                {
+                                    "type": "circle",
+                                    "cx": 0,
+                                    "cy": 0,
+                                    "r": 16,
+                                    "fill": "#FCD34D",
+                                    "stroke": "#F59E0B",
+                                    "strokeWidth": 2
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 0,
+                                    "cy": 0,
+                                    "r": 13,
+                                    "fill": "#FEF3C7"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M0,-4 L-4,-11 L4,-11 Z",
+                                    "fill": "#FDE68A"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M4,0 L11,-4 L11,4 Z",
+                                    "fill": "#FDE68A"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M-4,0 L-11,-4 L-11,4 Z",
+                                    "fill": "#FDE68A"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M0,4 L-4,11 L4,11 Z",
+                                    "fill": "#FDE68A"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                -30,
+                                -60
+                            ],
+                            "rotate": 15,
+                            "elements": [
+                                {
+                                    "type": "rect",
+                                    "x": -7,
+                                    "y": -7,
+                                    "width": 14,
+                                    "height": 14,
+                                    "rx": 3,
+                                    "fill": "rgba(186, 230, 253, 0.55)",
+                                    "stroke": "#7dd3fc",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": -5,
+                                    "width": 5,
+                                    "height": 3,
+                                    "rx": 1,
+                                    "fill": "rgba(255,255,255,0.5)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                40,
+                                -55
+                            ],
+                            "rotate": -12,
+                            "elements": [
+                                {
+                                    "type": "rect",
+                                    "x": -6,
+                                    "y": -6,
+                                    "width": 12,
+                                    "height": 12,
+                                    "rx": 3,
+                                    "fill": "rgba(186, 230, 253, 0.5)",
+                                    "stroke": "#7dd3fc",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "rect",
+                                    "x": -3,
+                                    "y": -4,
+                                    "width": 4,
+                                    "height": 3,
+                                    "rx": 1,
+                                    "fill": "rgba(255,255,255,0.5)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                -5,
+                                -45
+                            ],
+                            "rotate": 25,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,-10 L-8,6 L8,6 Z",
+                                    "fill": "#ef4444"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M-9,6 Q0,10 9,6",
+                                    "fill": "none",
+                                    "stroke": "#22c55e",
+                                    "strokeWidth": 2.5
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                65,
+                                -5
+                            ],
+                            "rotate": -15,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 C-4,-8 -2,-16 0,-22 C2,-16 4,-8 0,0 Z",
+                                    "fill": "#4ade80",
+                                    "opacity": 0.9
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 Q-1,-10 0,-20",
+                                    "fill": "none",
+                                    "stroke": "#16a34a",
+                                    "strokeWidth": 0.8
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                45,
+                                25
+                            ],
+                            "elements": [
+                                {
+                                    "type": "animated_group",
+                                    "animation": "drip",
+                                    "yRange": [
+                                        0,
+                                        15
+                                    ],
+                                    "duration": 3000,
+                                    "opacityRange": [
+                                        0.5,
+                                        0.1
+                                    ],
+                                    "delay": 0,
+                                    "elements": [
+                                        {
+                                            "type": "circle",
+                                            "cx": 0,
+                                            "cy": 0,
+                                            "r": 2.5,
+                                            "fill": "rgba(186, 230, 253, 0.5)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "animated_group",
+                                    "animation": "drip",
+                                    "yRange": [
+                                        0,
+                                        12
+                                    ],
+                                    "duration": 3500,
+                                    "opacityRange": [
+                                        0.4,
+                                        0.1
+                                    ],
+                                    "delay": 1200,
+                                    "elements": [
+                                        {
+                                            "type": "circle",
+                                            "cx": -3,
+                                            "cy": 12,
+                                            "r": 2,
+                                            "fill": "rgba(186, 230, 253, 0.4)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "animated_group",
+                                    "animation": "drip",
+                                    "yRange": [
+                                        0,
+                                        12
+                                    ],
+                                    "duration": 2800,
+                                    "opacityRange": [
+                                        0.4,
+                                        0.1
+                                    ],
+                                    "delay": 600,
+                                    "elements": [
+                                        {
+                                            "type": "circle",
+                                            "cx": -5,
+                                            "cy": 6,
+                                            "r": 1.5,
+                                            "fill": "rgba(186, 230, 253, 0.4)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "animated_group",
+                                    "animation": "drip",
+                                    "yRange": [
+                                        0,
+                                        10
+                                    ],
+                                    "duration": 4000,
+                                    "opacityRange": [
+                                        0.35,
+                                        0.1
+                                    ],
+                                    "delay": 2000,
+                                    "elements": [
+                                        {
+                                            "type": "circle",
+                                            "cx": 2,
+                                            "cy": 18,
+                                            "r": 1.2,
+                                            "fill": "rgba(186, 230, 253, 0.35)"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "animated_group",
+                                    "animation": "drip",
+                                    "yRange": [
+                                        0,
+                                        10
+                                    ],
+                                    "duration": 3200,
+                                    "opacityRange": [
+                                        0.35,
+                                        0.1
+                                    ],
+                                    "delay": 900,
+                                    "elements": [
+                                        {
+                                            "type": "circle",
+                                            "cx": 4,
+                                            "cy": 8,
+                                            "r": 1.8,
+                                            "fill": "rgba(255, 255, 255, 0.35)"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "feet": {
+                    "type": "juice_feet",
+                    "translate": [
+                        100,
+                        460
+                    ],
+                    "elements": [
+                        {
+                            "type": "rect",
+                            "x": -95,
+                            "y": -9,
+                            "width": 190,
+                            "height": 18,
+                            "rx": 4,
+                            "fill": "rgba(255,255,255,0.25)",
+                            "stroke": "rgba(186, 230, 253, 0.35)",
+                            "strokeWidth": 1
+                        },
+                        {
+                            "type": "rect",
+                            "x": -90,
+                            "y": -7,
+                            "width": 180,
+                            "height": 14,
+                            "rx": 3,
+                            "fill": "rgba(255,255,255,0.12)"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "pool",
+            "names": {
+                "zh": "泳池派对",
+                "en": "Pool Party",
+                "zh_TW": "泳池派對",
+                "ko": "풀 파티",
+                "ja": "プールパーティー",
+                "es": "Fiesta en la piscina",
+                "fr": "Fête à la piscine",
+                "de": "Poolparty",
+                "th": "ปาร์ตี้สระน้ำ",
+                "pt_BR": "Festa na piscina",
+                "id": "Pesta Kolam",
+                "ru": "Вечеринка у бассейна",
+                "it": "Festa in piscina",
+                "vi": "Tiệc Bể Bơi",
+                "ar": "حفلة المسبح",
+                "hi": "पूल पार्टी",
+                "tr": "Havuz Partisi",
+                "nl": "Zwembadfeest",
+                "pl": "Impreza przy basenie",
+                "sv": "Poolfest",
+                "fil": "Pool Party",
+                "cs": "Bazénová párty",
+                "da": "Poolparty",
+                "fi": "Uima-allasjuhlat",
+                "hu": "Medencés buli",
+                "no": "Bassengfest",
+                "ro": "Petrecere la piscină",
+                "sk": "Bazénová párty",
+                "he": "מסיבת בריכה"
+            },
+            "icon": "58943",
+            "pro": true,
+            "minVersion": 123,
+            "colors": {
+                "sand": "#dc2626",
+                "light": "#fca5a5",
+                "dark": "#991b1b",
+                "highlight": "#fecaca",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "dark": false,
+            "liquid": false,
+            "waterEffect": {
+                "bodyGradient": [
+                    "#b91c1c",
+                    "#dc2626",
+                    "#fc3c44",
+                    "#dc2626",
+                    "#b91c1c"
+                ],
+                "surfaceColor": "#b3fca5a5",
+                "surfaceFade": "#67fee2e2",
+                "seedColor": "#9927272a",
+                "dropColor": "#ccef4444",
+                "rippleColor": "#f87171",
+                "splashColor": "#f87171",
+                "seedCount": 40,
+                "seedSize": 0.7,
+                "pulpSize": 0.5,
+                "pulpDensity": 0.1,
+                "pulpColor": "#960000",
+                "seedDepth": true,
+                "seedHighlight": true,
+                "glassShineOverlay": false,
+                "showDuck": true
+            },
+            "uiColors": {
+                "text": "#0c4a6e",
+                "highlightText": "#0284c7",
+                "timerCircle": "#0ea5e9",
+                "buttonBg": "#80FFFFFF",
+                "presetBg": "#CCFFFFFF",
+                "presetActive": "#0369a1",
+                "sliderAccent": "#0ea5e9",
+                "settingsBg": "#E6FFFFFF",
+                "primaryButton": "#0369a1",
+                "themeStoreButton": "#0ea5e9",
+                "sliderThumb": "#0ea5e9"
+            },
+            "geometry": {
+                "neckY": 234,
+                "baseY": 381,
+                "neckWidth": 20,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    75,
+                    115,
+                    170,
+                    240
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M51 105C11 169 92 221 96 233H101C122 207 188 158 147 106ZM89 381C4 360 50 278 96 233H101C173 311 175 370 107 381Z",
+                "topClip": "M51 105C11 169 92 221 96 233H101C122 207 188 158 147 106Z",
+                "bottomClip": "M89 381C4 360 50 278 96 233H101C173 311 175 370 107 381Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 0,
+                    "staticBottom": 0,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": false,
+                "useGrainBlur": false,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#991b1b"
+                },
+                "topSandRyFactor": 0.25
+            },
+            "frameTransform": {
+                "x": 46,
+                "y": -22,
+                "scale": 0.55
+            },
+            "frameBaseTransform": {
+                "x": 1,
+                "y": 262,
+                "scale": 0.49
+            },
+            "cover": "__enc_v2__:EABVXbnRntaaUMZXzXzPxA1EK0QsfXx9PlcaFhIQNx4dDCotCwUpLAVdMA80XAYIASI7cSgWFXwZGFE1MBp8MwQcCA5ZJxo9XQs8LzAcXE0oFhA8XD0dFxkffXxwPxYKGiQPGFRaUxszCxZSZjwoTiQ6QQIOMzIaEF4QDQJbADgzEzpDaEY3QR4OTjMaKh49KS8wBg9LAzYDIg==",
+            "frameBase": "__enc_v2__:Y2qt208tfPjh0wk1sXfDXTcXGDwgU3pfITAKIj4/V0cEHScEOFgVQyxZDwcLWBUNKwwFXhA2KUYdMj4UKQNaFx5RPlVjL10oIG0RMkEQSAQVMUBFWgARE0FfQ3ocHBUIRzYNI14rHAcYAC5xHANwGgYBNQQZUxUSWAUYOEYKHj4gKRpcHRgJOAMbACcDHzMxAkEWTxsQPS8=",
+            "frameImage": "__enc_v2__:tEBu4LQSUstPiGfv7hgNYiAYKxM0aVlnLQk/MDQAOn0NDAYADjMyFix/PBoTfSM0FRYfRxcRRl0hGxU4OiZnAA4EP1F8PAwJCQwqQCkyBnFDNxQjeVozQAJDCEpKMwdLNig6MRBeDjYSCxAQXCEGShc8RQY4GRIsR2oWCAFKXRgNLwY/HR07CT4GSURbHT85KhEmXwBCIik9Aw==",
+            "portraitBackground": "__enc_v2__:PtT/D3ra7E9P+rUB3/JwUR0GFxlHZVpbLQM+KQ0DURoBCQc1OF4IPyxBPBg1HiMyC1EaTTsAGh0hMjIXExpwKws6WRZDBQwfCSwqV14bERYDczsVOBYAT11DDxxJCjslDwhxMh8YCRwEfC4DRjtdRyArGD4DLH8PWhFGCioAFxUsWTg3VR46TCMfHB88MBJbJBVQOA==",
+            "video": "__enc_v2__:MNvncGKfKP0NeR6UKRa8oAEhJxw/aUpGETA5OjIfOkIvGyogESQURwBZFwI4TS8tBDoHWBQGEHwIMj4rEQBDERJeIDZCC0MvOl1eWDIceFwJEUZAGlNwWzMQHBlFOxhUexIZFy9BEWI2Gl09CgMCDjMHBjROMAJVZw8LCBI2Q2g4DQUFFi0rXxNbWwBIXRlX",
+            "autoBottomImage": true,
+            "screenshots": [
+                "__enc_v2__:vh4yIFMj1EZQKdRind63mT1EKxwsb1xMBAwgAwcfBkccDAYROBgAASAZFQILfDcNOCIfXSw6JEZZPhE4OgVGEFwIIhINXSsbEzBfHwBAQl0SFhQiXg0nJzcHU0NDXCYYHCQ6MQJbLzYdJBkuYgA6fS46RSFTCgIHAB8AGBFoHTINEwY7cB8cLREWGx8ETC88MDMYU25xHlc3BQ==",
+                "__enc_v2__:jdPc+CEbgEXlBrSKjnP3aAsBOCIAT3xKLRU5VyYABhwbBgMtNAUpBiwdFx4OTwMEBgkDfTEJFUkhBD4SFiFOBjsCQDscDAZDFShdBT5GYEgoFgsTcxsdKwIQX0N6PyoVNhYuHFZPUxoSGwc9cVk8cAA9FhsCPjIfR0wFHThMIR4EOBZHWiwxMyMhXAM8aBMDHT8+Y1R9AxM9Lw==",
+                "__enc_v2__:q9r8+6iyAg2H30oEyiBGZwsrJyMsSFxGIToNFSYDBFgbAz06FAoARyxeNl4OHiIRBikQTQhRJHwdAT4OFhpwQzsXAgE6MCtwPD0wKz5cYEcoFQsZWjcnAEIFckx6Dz0+NkddWjdCLyUEOxYRcRoMTAAGJiFXIAJBBh0RDzhOGx4EIDosTAUcERYaAT08fRkOHQ8rRHReHhAONw==",
+                "__enc_v2__:LMFH4JecTJpjQcCrFiPXlTsnKxMfaHB9ETYzECYaA30gJ0cABDMSLAFlEAcOaURRBAYWRxc2GnwADg0LFhBwEBwTBUcJJyZnRB09Dz5Da2keDAQjfgsCFyMaTFx6DRkQXUMFMTtcNBsrXAUOcTsjXBs8KgY0BVEaB35TPDhwHz4+OBY/Z0cNVS8mARk8fAA6GxgzAld9MDZQBA=="
+            ]
+        },
+        {
+            "id": "beach",
+            "names": {
+                "zh": "海滩时光",
+                "en": "Beach Day",
+                "zh_TW": "海灘時光",
+                "ko": "해변의 날",
+                "ja": "ビーチデイ",
+                "es": "Día de playa",
+                "fr": "Journée à la plage",
+                "de": "Strandtag",
+                "th": "วันชายหาด",
+                "pt_BR": "Dia de praia",
+                "id": "Hari Pantai",
+                "ru": "День на пляже",
+                "it": "Giornata in spiaggia",
+                "vi": "Ngày Biển",
+                "ar": "يوم الشاطئ",
+                "hi": "बीच डे",
+                "tr": "Plaj Günü",
+                "nl": "Stranddag",
+                "pl": "Dzień na plaży",
+                "sv": "Stranddag",
+                "fil": "Beach Day",
+                "cs": "Plážový den",
+                "da": "Stranddag",
+                "fi": "Rantapäivä",
+                "hu": "Strandnap",
+                "no": "Stranddag",
+                "ro": "Zi la plajă",
+                "sk": "Plážový deň",
+                "he": "יום חוף"
+            },
+            "icon": "57753",
+            "pro": true,
+            "minVersion": 123,
+            "colors": {
+                "sand": "#dc2626",
+                "light": "#fca5a5",
+                "dark": "#991b1b",
+                "highlight": "#fecaca",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "dark": false,
+            "liquid": false,
+            "waterEffect": {
+                "bodyGradient": [
+                    "#b91c1c",
+                    "#dc2626",
+                    "#fc3c44",
+                    "#dc2626",
+                    "#b91c1c"
+                ],
+                "surfaceColor": "#b3fca5a5",
+                "surfaceFade": "#67fee2e2",
+                "seedColor": "#9927272a",
+                "dropColor": "#ccef4444",
+                "rippleColor": "#f87171",
+                "splashColor": "#f87171",
+                "seedCount": 40,
+                "seedSize": 0.7,
+                "pulpColor": "#960000",
+                "seedDepth": true,
+                "seedHighlight": true,
+                "glassShineOverlay": false,
+                "showDuck": true
+            },
+            "uiColors": {
+                "text": "#164e63",
+                "highlightText": "#0891b2",
+                "timerCircle": "#06b6d4",
+                "buttonBg": "#80FFFFFF",
+                "presetBg": "#CCFFFFFF",
+                "presetActive": "#0e7490",
+                "sliderAccent": "#06b6d4",
+                "settingsBg": "#E6FFFFFF",
+                "primaryButton": "#0e7490",
+                "themeStoreButton": "#06b6d4",
+                "sliderThumb": "#06b6d4"
+            },
+            "geometry": {
+                "neckY": 213,
+                "baseY": 356,
+                "neckWidth": 20,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    75,
+                    115,
+                    170,
+                    240
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M61 88C15 139 75 185 97 213H103C128 187 185 126 140 88ZM94 355C9 335 58 258 97 213H103C183 303 158 343 109 355Z",
+                "topClip": "M61 88C15 139 75 185 97 213H103C128 187 185 126 140 88Z",
+                "bottomClip": "M94 355C9 335 58 258 97 213H103C183 303 158 343 109 355Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 0,
+                    "staticBottom": 0,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": false,
+                "useGrainBlur": false,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#991b1b"
+                },
+                "topSandRyFactor": 0.3
+            },
+            "frameTransform": {
+                "x": 46,
+                "y": -22,
+                "scale": 0.55
+            },
+            "frameBaseTransform": {
+                "x": 28,
+                "y": 244,
+                "scale": 0.47
+            },
+            "cover": "__enc_v2__:onjQZAHEe788SyGfRcXS4iREPC8fWXBGAQQzDAI7Nh4eDBBABB8NNBJ4UVoUS0AIFyIBSxcEOkw7MgQ0BAFMM1gcCxdOIR4GMj0qPTcIJAtHBFEEInMYFSc4FU5wGwUGPjooBTE7HjIhEVwqMX0aDkwdMCohLwU+EAFyUSY4fDweFQsWO0ozNzIEPUoXHCAyAwAuCQIRC2YeUQ4F",
+            "frameBase": "__enc_v2__:P3spmGI4dG2bcEo7J68/DxozKxw/ClpbLVUNMAIABmYOBkcREQ8IP0FONhoUTzcCUxYWXRQiGh0MKj44BCFGBjc2GAQfCwYRFgEAUDMFFkcoMAQiRRsHARYAckpwPyZNBQMFMSN9BgAYOxYQfVk6fAQwKiEEOTMfLHgRCC9MHTIXVRY7XAA3BjI6RlYGJjwcLwcNEARxJBYOLw==",
+            "frameImage": "__enc_v2__:JuTlzvP0XOt+AILNLnAeqBsSF0IAZVxaIToFURcfNlwJAwYCNAAAGjtBVzE0TUAINToSWzEpJEMKITI4VQBMQDcWOAxbFDoCER4AChsNKjZ9GzoOL1w7Bx0AB3ZofQUqMTsoClxUZgZdRDdHAVgaG0w+JwYXDg8zIBofEx00fCUfMgIEBmgGNzABAFoDVTRRAW8UIAcODH0DBhcZ",
+            "portraitBackground": "__enc_v2__:HtSvmTnTg5eDCP4I1XbpwyAGK0RDDkxcFAYNAxEhFmYNCSotBDMTEh9fNgJXcRECFVE7cSM6H302BD44DCB6Bg46CAlGDlE+EFwAEQseKAxWL14kBzgjIFZ8ZwAWGjZDNgICWDQfKyAnPU0lHGgAPCo+Uxw0AwdOFRoVWQgEBDgJBXBEHFUhF189DBExGy0WK14oDD0Z",
+            "video": "__enc_v2__:L7fGX/7vmLIfrMg8ezBAFQszHQMafVxDLVUkNxFDDBoaBkETIAUAEB9OBjFXTRwyDhYgfAcWJFwlKhM0DDRMOFU/MzoBKnADEwgFIEIOA0B/PQAnESZpfV8fQRoKBAgiO1orISEcPT0eOjxoOw4nQBMzUxAscgA9Dno2BAAyOgNjVREeM1cAMUM9ERIxN30YQlE=",
+            "autoBottomImage": true,
+            "screenshots": [
+                "__enc_v2__:we8JmZiJmS0WIshpLL1n/Dc8JkRHZXBwOjokERUsOnFaCiotOB8NABYfBiIrXSMyAhcgcTsJOkMbCBNVVx9nOxsHOB8EPQJ9BBAHEw0TU1JIQwYuPFoYAkAWR09aWR4HFTYFHxg3HjQ2GDsTBF4ABnAXBgUCVwVRLCxyDwJXG10eDVNVQ0w0DRUvBzcwHXwxCS0wATZ3Umk7CS4D",
+                "__enc_v2__:kmL92X/ed/nJhyo9GbhCgxwrBCUhWUNKQAQzKRIQDFokA0UGOB4CBgN4EBg0XAM+VSkacTcMBUkcMg0XMBp8QR4XN0EgWxVDCzozUzcsZVdbBwYHE386Kxg4BVNwfBgAEFkEHBw7cRQKERgZKns2CUMhDhMbEz8NAAEdAAsTHQUOJjIJR2M7PA0ZGhsdK0o9FgI8NwwCUVglUSUR",
+                "__enc_v2__:i677TgBW56Cr7/Smhe4rAg4YKxM0CnBMQBY/Og0hOk0EPUcBDg8+AQNMKzE1cSMmOBMWTxciPkYcPwIvEyBnGh0yBSY7BhEbCzoTBhhvU0BCRwM9JV8aJxgjGkgfTB4mKwobNho3SDgKPBscC2kAOlkPMD0tMlgVABB+VykOGx0+CBQAQVssIg03JjsMB3w9VRIPGjpvbBwlDBYv"
+            ]
+        },
+        {
+            "id": "cartoonjelly",
+            "names": {
+                "zh": "水母 (卡通)",
+                "en": "Jellyfish (Cartoon)",
+                "zh_TW": "水母 (卡通)",
+                "ko": "해파리 (카툰)",
+                "ja": "水母 (カトゥーン)",
+                "es": "Medusa (Dibujo)",
+                "fr": "Méduse (Animé)",
+                "de": "Qualle (Cartoon)",
+                "th": "แมงกะพรุน (การ์ตูน)",
+                "pt_BR": "Água-viva (Desenho)",
+                "id": "Ubur-ubur (Kartun)",
+                "ru": "Медуза (Мульт)",
+                "it": "Medusa (Cartoon)",
+                "vi": "Sứa (Cartoon)",
+                "ar": "قنديل البحر (كرتون)",
+                "hi": "जेलीफ़िश (कार्टून)",
+                "tr": "Denizanası (Çizgi Film)",
+                "nl": "Kwal (Tekenfilm)",
+                "pl": "Meduza (Kreskówka)",
+                "sv": "Manet (Tecknad)",
+                "fil": "Jellyfish (Kartun)",
+                "cs": "Medúza (Kreslená)",
+                "da": "Gople (Tegnefilm)",
+                "fi": "Meduusa (Piirretty)",
+                "hu": "Medúza (Rajzfilm)",
+                "no": "Manet (Tegnefilm)",
+                "ro": "Meduză (Desen animat)",
+                "sk": "Medúza (Kreslená)",
+                "he": "מדוזה (מצויר)"
+            },
+            "iconCodePoint": 57987,
+            "pro": false,
+            "colors": {
+                "sand": "#f472b6",
+                "light": "#fbcfe8",
+                "dark": "#db2777",
+                "highlight": "#fce7f3",
+                "glassLine": "#ec4899",
+                "glassFill": "rgba(255, 255, 255, 0.2)"
+            },
+            "dark": false,
+            "liquid": false,
+            "uiColors": {
+                "text": "#831843",
+                "highlightText": "#ec4899",
+                "timerCircle": "#ec4899",
+                "buttonBg": "#80FFFFFF",
+                "presetBg": "#CCFFFFFF",
+                "presetActive": "#DB2778",
+                "sliderAccent": "#ec4899",
+                "settingsBg": "#E6FFFFFF",
+                "primaryButton": "#DB2778",
+                "themeStoreButton": "#ec4899",
+                "sliderThumb": "#ec4899"
+            },
+            "geometry": {
+                "neckY": 240,
+                "baseY": 432,
+                "neckWidth": 12,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    75,
+                    115,
+                    170,
+                    240
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M25,60 C25,140 94,225 94,240 C94,255 25,340 25,420 C25,435 175,435 175,420 C175,340 106,255 106,240 C106,225 175,140 175,60 Z",
+                "topClip": "M27.5,62.5 C27.5,140 96.5,225 96.5,237.5 L103.5,237.5 C103.5,225 172.5,140 172.5,62.5 Z",
+                "bottomClip": "M96.5,242.5 C96.5,255 27.5,340 27.5,417.5 C27.5,432.5 172.5,432.5 172.5,417.5 C172.5,340 103.5,255 103.5,242.5 Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 0,
+                    "staticBottom": 0,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": true,
+                "useGrainBlur": false,
+                "grainyFilterSettings": {
+                    "slope": 3.5,
+                    "intercept": -0.8,
+                    "opacity": 0.6,
+                    "grainColor": "#db2777"
+                },
+                "glassReflectionOpacities": [
+                    0.08,
+                    0.05
+                ],
+                "glassReflectionTranslate": [
+                    40,
+                    40
+                ],
+                "topSandRyFactor": 0.12
+            },
+            "frameTransform": {
+                "x": 0,
+                "y": 0,
+                "scale": 1
+            },
+            "screenshots": [
+                "__enc_v2__:FOON8EwbhlxFllnePOJHkQEdJwIaT0ZwETozNi1BCXtcKCoUUwVVHwFBDzERXjw+NAYHGjcJJWMAIS0TFQZZLDESPCw3DCtZXhMaIAwAGTscPlE+BgcbHz0vQANHG1UHPHkYGDgRPwpwHxkQFTYeG1w7WytbJlocFkcAGkw7KBMCOAUXAyxdJDELQw8eDQRRBmcfHhQjBgtdF0wGBD4fJg8MEFg2KwcBERwcMQ1GUHEbFxEZ",
+                "__enc_v2__:rfKL0t6dZ0i9IZezuqG06jsGFwIWdklJESk+MAgSNnE3CQYUEhoNHwFbPBoge0AVE1ESGgIVKXAAHTI4BixMPyI+JSwEXwdcXlUkXgo1LkFaADw+LR0DAz02U1dPPwwSAEA3GAc3IWhwaCsHKwoEHBsoZisFFx4DFk0ACXA6PBwbEQkXIQB+MDEUXF0+CDIJH18BHhcRQ1hdFXw1LVgYGgVZFVgMNggbET06MTxjbV0EDFYZ",
+                "__enc_v2__:QaGWzZOoTimVwJ/5QoltYgQ4AQZDaU5GAQYKDAg7F30LGRwhBDM0NCBeD1ogSxk0FBUfHiMRKUw8DD40BgEbBw9RExABIytcHjAfMwoPOiw6NhAmAUYnDjEAXEdPQzpQL2sJHScAFm8dcCAqKzoDDD0HfBQ8ARoqB2YfXXAXIwA6FDMyBxpLPBwEXww+FVUDEE4gOz4cRyAJBh8fLSAcFRQ8OxxtADIRQAYGCDwCRnEeOgEv",
+                "__enc_v2__:02oqkM0IB7NZYqV2Jztd0lgXJy9BZXAbAQYAOgI/Bl4LHT0tF15TLCBfMQIUWDcUIAwQZhEAE3A8BBcrBANGGgdVAhYBGgFDHlE/GisTGh8bDAoTHhIJIzEMAERxHjYBI3NcEhccH0wdcAUAKgUiGjsQfVMaKzcFB1ouBmcrGxQGKzM+EgBeUxw4TAUOEjg3LB0HMTMcHwEJRlwJFw1eJlQZPwQAMS0eQAoOHTZiUX0SEFA8"
+            ],
+            "background": {
+                "type": "gradient",
+                "gradient": {
+                    "type": "radial",
+                    "center": [
+                        0.5,
+                        0.3
+                    ],
+                    "radius": 1,
+                    "colors": [
+                        "#fce7f3",
+                        "#fbcfe8",
+                        "#fdf2f8"
+                    ],
+                    "stops": [
+                        0,
+                        0.4,
+                        1
+                    ]
+                },
+                "overlay": {
+                    "type": "gradient",
+                    "gradient": {
+                        "type": "linear",
+                        "begin": [
+                            0.5,
+                            0
+                        ],
+                        "end": [
+                            0.5,
+                            1
+                        ],
+                        "colors": [
+                            "rgba(0,0,0,0)",
+                            "rgba(249, 168, 212, 0.8)"
+                        ],
+                        "stops": [
+                            0,
+                            1
+                        ]
+                    }
+                }
+            },
+            "decorations": {
+                "head": {
+                    "type": "jellyfish_hood",
+                    "translate": [
+                        100,
+                        65
+                    ],
+                    "elements": [
+                        {
+                            "type": "path",
+                            "d": "M-60,0 C-60,-40 -30,-60 0,-60 C30,-60 60,-40 60,0",
+                            "fill": "rgba(236, 72, 153, 0.2)",
+                            "stroke": "#ec4899",
+                            "strokeWidth": 2
+                        },
+                        {
+                            "type": "path",
+                            "d": "M-50,0 C-50,-30 -25,-45 0,-45 C25,-45 50,-30 50,0",
+                            "fill": "rgba(236, 72, 153, 0.3)"
+                        },
+                        {
+                            "type": "path",
+                            "d": "M-60,0 Q-45,10 -30,0 Q-15,-10 0,0 Q15,10 30,0 Q45,-10 60,0",
+                            "fill": "none",
+                            "stroke": "#ec4899",
+                            "strokeWidth": 2
+                        },
+                        {
+                            "type": "animated_path",
+                            "animation": "wave",
+                            "frames": [
+                                "M-40,0 Q-50,30 -30,60",
+                                "M-40,0 Q-30,30 -50,60",
+                                "M-40,0 Q-50,30 -30,60"
+                            ],
+                            "duration": 3000,
+                            "fill": "none",
+                            "stroke": "#f472b6",
+                            "strokeWidth": 3,
+                            "strokeCap": "round"
+                        },
+                        {
+                            "type": "animated_path",
+                            "animation": "wave",
+                            "frames": [
+                                "M40,0 Q50,30 30,60",
+                                "M40,0 Q30,30 50,60",
+                                "M40,0 Q50,30 30,60"
+                            ],
+                            "duration": 3500,
+                            "fill": "none",
+                            "stroke": "#f472b6",
+                            "strokeWidth": 3,
+                            "strokeCap": "round"
+                        },
+                        {
+                            "type": "animated_path",
+                            "animation": "wave",
+                            "frames": [
+                                "M-15,0 Q-25,40 -10,70",
+                                "M-15,0 Q-5,40 -20,70",
+                                "M-15,0 Q-25,40 -10,70"
+                            ],
+                            "duration": 4000,
+                            "fill": "none",
+                            "stroke": "#db2777",
+                            "strokeWidth": 3,
+                            "strokeCap": "round"
+                        },
+                        {
+                            "type": "animated_path",
+                            "animation": "wave",
+                            "frames": [
+                                "M15,0 Q25,40 10,70",
+                                "M15,0 Q5,40 20,70",
+                                "M15,0 Q25,40 10,70"
+                            ],
+                            "duration": 4200,
+                            "fill": "none",
+                            "stroke": "#db2777",
+                            "strokeWidth": 3,
+                            "strokeCap": "round"
+                        }
+                    ]
+                },
+                "feet": {
+                    "type": "jellyfish_feet",
+                    "translate": [
+                        0,
+                        440
+                    ],
+                    "elements": [
+                        {
+                            "type": "group",
+                            "translate": [
+                                45,
+                                10
+                            ],
+                            "rotate": -15,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 Q-10,-10 -5,-20 Q10,-25 20,-10 Q10,10 0,0",
+                                    "fill": "#ec4899"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 5,
+                                    "cy": -12,
+                                    "r": 2,
+                                    "fill": "black"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M20,-10 L25,-15 L25,-5 Z",
+                                    "fill": "#ec4899"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                155,
+                                10
+                            ],
+                            "rotate": 15,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 Q10,-10 5,-20 Q-10,-25 -20,-10 Q-10,10 0,0",
+                                    "fill": "#ec4899"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": -5,
+                                    "cy": -12,
+                                    "r": 2,
+                                    "fill": "black"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M-20,-10 L-25,-15 L-25,-5 Z",
+                                    "fill": "#ec4899"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "jellyfish",
+            "mask": {
+                "type": "lottie",
+                "fit": "fill",
+                "url": "__enc_v2__:WSYjUYkaagOWA3GFu7+GslorBxEQCnB6HyMGFQ8EWDcfHyd6QgdDQlkQBzZBMBN7QGFhbAAhQWZkRQVyPWZSUghCTWs3UWMCcHprOBsFHxckOA1mNQAZCw==",
+                "scale": 1.2,
+                "offsetY": -20,
+                "portraitOffsetY": -20,
+                "portraitOffsetX": -100
+            },
+            "names": {
+                "zh": "水母",
+                "zh_TW": "水母",
+                "hi": "जेलीफ़िश",
+                "tr": "Denizanası",
+                "nl": "Kwal",
+                "pl": "Meduza",
+                "sv": "Manet",
+                "fil": "Jellyfish",
+                "cs": "Medúza",
+                "da": "Gople",
+                "fi": "Meduusa",
+                "hu": "Medúza",
+                "no": "Manet",
+                "ro": "Meduză",
+                "sk": "Medúza",
+                "he": "מדוזה"
+            },
+            "paths": {
+                "glass": "M 28 130 C 28 210 97 217 97 241 H 103 C 102 217 168 212 174 130 Z M 64 362 C -22 343 80 271 97 241 H 103 C 126 271 219 342 133 363 Z",
+                "topClip": "M28 130C32.855 210.104 97 217 97 241H103C102 217 166.347 212.107 173.085 129.79Z",
+                "bottomClip": "M64 362C-18.918 340.995 80 271 97 241H103C126 271 214.562 339.31 133 363Z"
+            },
+            "uiColors": {
+                "timerStrokeWidth": 3
+            },
+            "pro": true,
+            "show": true
+        },
+        {
+            "id": "jewel",
+            "names": {
+                "zh": "宝石",
+                "zh_TW": "寶石",
+                "hi": "रत्न",
+                "tr": "Mücevher",
+                "nl": "Juweel",
+                "pl": "Klejnot",
+                "sv": "Juvel",
+                "fil": "Hiyas",
+                "cs": "Klenot",
+                "da": "Juvel",
+                "fi": "Jalokivi",
+                "hu": "Ékkő",
+                "no": "Juvel",
+                "ro": "Nestemată",
+                "sk": "Klenot",
+                "he": "יהלום"
+            },
+            "paths": {
+                "glass": "M 33 143 C 26 204 91 228 95 239 H 105 C 111 228 172 205 165 142 Z M 71 349 C -12 351 56 273 96 239 H 105 C 143 274 207 343 138 349 Z",
+                "topClip": "M37 143C36 206 97 223 98 239H104C104 223 166 207 163 142Z",
+                "bottomClip": "M71 349C-6 354 53 271 99 239H103C133 262 212 340 138 349Z"
+            },
+            "pro": false,
+            "limitedFree": true,
+            "badgeIcon": "gift",
+            "badgeText": {
+                "zh": "限免",
+                "en": "Free",
+                "zh_TW": "限免",
+                "ko": "무료",
+                "ja": "無料",
+                "es": "Gratis",
+                "fr": "Gratuit",
+                "de": "Gratis",
+                "th": "ฟรี",
+                "pt_BR": "Grátis",
+                "id": "Gratis",
+                "ru": "Бесплатно",
+                "it": "Gratis",
+                "vi": "Miễn phí",
+                "ar": "مجاني",
+                "hi": "मुफ्त",
+                "tr": "Bedava",
+                "nl": "Gratis",
+                "pl": "Gratis",
+                "sv": "Gratis",
+                "fil": "Libre",
+                "cs": "Zdarma",
+                "da": "Gratis",
+                "fi": "Gratis",
+                "hu": "Ingyen",
+                "no": "Gratis",
+                "ro": "Gratis",
+                "sk": "Zadarmo",
+                "he": "חינם"
+            }
+        },
+        {
+            "id": "felt",
+            "names": {
+                "zh": "毛毡时光",
+                "en": "Felt",
+                "zh_TW": "毛氈時光",
+                "ko": "펠트",
+                "ja": "フェルト",
+                "es": "Fieltro",
+                "fr": "Feutrine",
+                "de": "Filz",
+                "th": "สักหลาด",
+                "pt_BR": "Feltro",
+                "id": "Felt",
+                "ru": "Войлок",
+                "it": "Feltro",
+                "vi": "Vải Nỉ",
+                "ar": "اللباد",
+                "hi": "फेल्ट",
+                "tr": "Keçe",
+                "nl": "Vilt",
+                "pl": "Filc",
+                "sv": "Filt",
+                "fil": "Felt",
+                "cs": "Plst",
+                "da": "Filt",
+                "fi": "Huopa",
+                "hu": "Filc",
+                "no": "Filt",
+                "ro": "Fetru",
+                "sk": "Plsť",
+                "he": "לבד"
+            },
+            "icon": "sparkle",
+            "pro": false,
+            "colors": {
+                "sand": "#2B5296",
+                "light": "#547EBE",
+                "dark": "#162D5A",
+                "highlight": "#89AEDC",
+                "glassLine": "rgba(0, 0, 0, 0)",
+                "glassFill": "rgba(0, 0, 0, 0)"
+            },
+            "dark": false,
+            "liquid": false,
+            "uiColors": {
+                "text": "#5C3A0A",
+                "timerText": "#FFFFFF",
+                "timerStrokeWidth": 3,
+                "highlightText": "#8B5E1A",
+                "timerCircle": "#7B5C1E",
+                "buttonBg": "rgba(255, 248, 230, 0.75)",
+                "presetBg": "rgba(255, 244, 215, 0.80)",
+                "presetActive": "#C8862A",
+                "sliderAccent": "#C8862A",
+                "settingsBg": "rgba(255, 248, 230, 0.90)",
+                "primaryButton": "#A86820",
+                "themeStoreButton": "#C8862A",
+                "sliderThumb": "#D4943A"
+            },
+            "geometry": {
+                "neckY": 229,
+                "baseY": 357,
+                "neckWidth": 10,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    138,
+                    168,
+                    198,
+                    229
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M36 114C34 191 73 189 97 229H104C128 187 165 197 167 114ZM69 365C-12 347 70 262 97 229H104C181 307 181 361 134 365Z",
+                "topClip": "M36 114C34 191 73 189 97 229H104C128 187 165 197 167 114Z",
+                "bottomClip": "M69 365C-12 347 70 262 97 229H104C181 307 181 361 134 365Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 55,
+                    "staticBottom": 65,
+                    "falling": 110,
+                    "sliding": 130,
+                    "topSliding": 110
+                },
+                "useGrainyFilter": true,
+                "useGrainBlur": true,
+                "grainyFilterSettings": {
+                    "slope": 3.2,
+                    "intercept": -0.7,
+                    "opacity": 0.55,
+                    "grainColor": "#1A325E"
+                },
+                "glassReflectionOpacities": [
+                    0,
+                    0
+                ],
+                "sandCapStroke": "#3E659F",
+                "sandCapStrokeWidth": 0.8,
+                "topSandRyFactor": 0.14,
+                "glassShadow": {
+                    "style": "fill",
+                    "opacity": 0.08,
+                    "blurRadius": 8
+                }
+            },
+            "badgeIcon": "gift",
+            "badgeText": {
+                "zh": "限免",
+                "en": "Free",
+                "zh_TW": "限免",
+                "ko": "무료",
+                "ja": "無料",
+                "es": "Gratis",
+                "fr": "Gratuit",
+                "de": "Gratis",
+                "th": "ฟรี",
+                "pt_BR": "Grátis",
+                "id": "Gratis",
+                "ru": "Бесплатно",
+                "it": "Gratis",
+                "vi": "Miễn phí",
+                "ar": "مجاني",
+                "hi": "मुफ्त",
+                "tr": "Bedava",
+                "nl": "Gratis",
+                "pl": "Gratis",
+                "sv": "Gratis",
+                "fil": "Libre",
+                "cs": "Zdarma",
+                "da": "Gratis",
+                "fi": "Gratis",
+                "hu": "Ingyen",
+                "no": "Gratis",
+                "ro": "Gratis",
+                "sk": "Zadarmo",
+                "he": "חינם"
+            },
+            "frameTransform": {
+                "x": 46,
+                "y": -22,
+                "scale": 0.55
+            },
+            "frameBaseTransform": {
+                "x": -202,
+                "y": 30,
+                "scale": 0.97
+            },
+            "cover": "__enc_v2__:ABeLf+aaGVZqmsaNTLGLpyAVFyUSZR9dEzoaEBcmF1sNOgYGMgACFSYfMAc0WhkHFToScTspMRs2CFELVSwbGA4qOFBwAgEqMhc8BQwkJ3FDLT0VZBgHKzgVfVxoCSoKNhI2GwEeNAURBBYOTRsbQxcdPRQVBTQ/AXIQPBRJJT8NAQAfSTMcAwQ9TgIJQV8UE1IXM0BNKBVWHA==",
+            "frameBase": "__enc_v2__:mzIzGSR4SmPn7bmrpfVS/QQXJwYmVkZKQFEcED4aUVgLHCohEw9VBgNyUwc4aSMRFAQHHjsWJUkcMggLLRBwRAkwIQYdBzoAHTMlAhAWWh43PUJrDSYALx92TFweFDUuKDYeDVs4JQcLAxFCAD0dKzw9BxQKMkEfXhMPNRs2HRIvABp8GCAVPwlaNBM/JyoDAgEJeygGFwY=",
+            "frameImage": "__enc_v2__:b43Ngg/OAzHK17CmpcndwAsrKy8VCnBbOjZYOj40CXEbHCpACw8NPxZlPDE4RzwyBgk7SzsiOh0bDj4vLQBZPD03CBBcDxMcEi0KFwIMFU0oExAWQBsEAUQadl1dOUULNiQPAjZ9VwArXEcLRzYGRgBfQS0ROQgfLH4TWlNwLlkEBDoAfAAvBhkwWjU2JBcMFDU+AVVxFBYuBA==",
+            "portraitBackground": "__enc_v2__:l6pYxsuyEqHAnogGVdwvaFgXPBMsSE5GGwYYBhIgVRwLHBABOAo0NEdfLxw0cRkEIAQBTyxRKUw6BFMOMAdoAQEwCzBKOTofK2sSU3E1EwFfN0ArAixyTls/ACo2RRoCN3E4NhIEEDdiNgl6AAoULTIkPjtHYRExVVsFGQQSMABbEQQAMhNJOQAzKwAQAXEGLxU=",
+            "landBackground": "__enc_v2__:EA4NfhsDOgEIVwHxhfm6tg0EBC9DSWhcF1E+KQ0sDE0dX0UeBA0IEgZyPBg1XQMmAQwaYiM3BX0PMjIXEx98HQQiKhNGOTYzGDMkUR4oewQ6ARNcGychIyx2TEZcAw06BBodVH0vHTwbAyVCAB9wHQMUEw45AiwQQRMHBGhZXxU1MCZoABpXHylaFRYPHTozFzE7TSgMBxk=",
+            "autoBottomImage": true,
+            "screenshots": [
+                "__enc_v2__:C9DhNDwpSFyq/Kn3np+6uzpGFxw0X0ZwBAZeDAgsDHE3HwcgDhkmHyBeEylTXQM+NBAaWBcDFWNZDBQENh98HyYIRCA7AwdZBTAFBwp8ZGIUCTFAeTcVBDcsVk5bGgEPGxQ2DRBdMlkdNyowcRkwXyEcATU4AD4aAGUQMVUfW11VBikaHSExJhEQBDwRRgMMPyZtQ1RYPwY3Ag==",
+                "__enc_v2__:1K/SXTGXCRNDkAFqgcqmcR0AAUQgDl9bAhc+OgIfLV0BIxwtODNRP0NLPDEUTRMNC1cfcRA6Hx0AWTIvBABdIQ0REx8kAzNfITokEQ1cW1gEEBE8HiQXARMsWV1wPkEqCB4IGBRYFAAHBDILfR88HxoDJwISHAAfEmEKWi98Ng4+BDpDRkM7AiJBGzwXHxIiPwcMWV5HKBY9AA==",
+                "__enc_v2__:f2g0Ax5IENXUUUqUrwDw1BsEFUQ0WXB6Jy0NOhIsNk07XyAtDh4SBwdINgI0HEAmMgwscRcMGnA2Hz4rMBZMGhomLx87WyYdVAMzAgBCdF0oBio8eTsCERVHcl9wChwqWwQMGBBxNBwBNxYXZl0cei0OBwI4GFEVFXIRBwJwOhkUMgNDHT8NDUQHAQMGcDM6CitrWVYcMDo9PA==",
+                "__enc_v2__:XXV5ag97RwSanA8Ls9ibJhoCBhYVSUx9PhUAOjMVA30OPBMeCw0TLAUdMR04QkQ0U1VHcTs3H3wZBBcLNixwBzECLwAbMEBnViI/Jm9va3EoIj0cQDsnFxkQCllMABlLBR4FPDZmOBszGxwSaSUjSgQcOQQRDxUaEEwkXg5ZHxgXNBMgfAEiVQMhCwYHXxYDHCEvAARHRTYDLw=="
+            ]
+        },
+        {
+            "id": "cartoonunicorn",
+            "names": {
+                "zh": "独角兽 (卡通)",
+                "en": "Unicorn (Cartoon)",
+                "zh_TW": "獨角獸 (卡通)",
+                "ko": "유니콘 (카툰)",
+                "ja": "ユニコーン (カトゥーン)",
+                "es": "Unicornio (Dibujo)",
+                "fr": "Licorne (Animé)",
+                "de": "Einhorn (Cartoon)",
+                "th": "ยูนิคอร์น (การ์ตูน)",
+                "pt_BR": "Unicórnio (Desenho)",
+                "id": "Unicorn (Kartun)",
+                "ru": "Единорог (Мульт)",
+                "it": "Unicorno (Cartoon)",
+                "vi": "Kỳ lân (Cartoon)",
+                "ar": "وحيد القرن (كرتون)",
+                "hi": "यूनिकॉर्न (कार्टून)",
+                "tr": "Tek Boynuzlu At (Çizgi Film)",
+                "nl": "Eenhoorn (Tekenfilm)",
+                "pl": "Jednorożec (Kreskówka)",
+                "sv": "Enhörning (Tecknad)",
+                "fil": "Unicorn (Kartun)",
+                "cs": "Jednorožec (Kreslený)",
+                "da": "Enhjørning (Tegnefilm)",
+                "fi": "Yksisarvinen (Piirretty)",
+                "hu": "Egyszarvú (Rajzfilm)",
+                "no": "Enhjørning (Tegnefilm)",
+                "ro": "Inorog (Desen animat)",
+                "sk": "Jednorožec (Kreslený)",
+                "he": "חד-קרן (מצויר)"
+            },
+            "iconCodePoint": 58498,
+            "pro": false,
+            "colors": {
+                "sand": "#c084fc",
+                "light": "#e9d5ff",
+                "dark": "#9333ea",
+                "highlight": "#ffffff",
+                "glassLine": "#a855f7",
+                "glassFill": "rgba(255, 255, 255, 0.3)"
+            },
+            "dark": false,
+            "liquid": true,
+            "uiColors": {
+                "text": "#581c87",
+                "highlightText": "#a855f7",
+                "timerCircle": "#a855f7",
+                "buttonBg": "#80FFFFFF",
+                "presetBg": "#CCFFFFFF",
+                "presetActive": "#9333EA",
+                "sliderAccent": "#a855f7",
+                "settingsBg": "#E6FFFFFF",
+                "primaryButton": "#9333EA",
+                "themeStoreButton": "#a855f7",
+                "sliderThumb": "#a855f7"
+            },
+            "geometry": {
+                "neckY": 240,
+                "baseY": 462,
+                "neckWidth": 12,
+                "strokeWidth": 2,
+                "topSandPoints": [
+                    75,
+                    115,
+                    170,
+                    240
+                ],
+                "moundStartX": 0,
+                "moundEndX": 200
+            },
+            "paths": {
+                "glass": "M20,30 C20,135 90,225 90,240 C90,255 20,345 20,450 C20,465 180,465 180,450 C180,345 110,255 110,240 C110,225 180,135 180,30 Z",
+                "topClip": "M22.5,32.5 C22.5,135 92.5,225 92.5,237.5 L107.5,237.5 C107.5,225 177.5,135 177.5,32.5 Z",
+                "bottomClip": "M92.5,242.5 C92.5,255 22.5,345 22.5,447.5 C22.5,462.5 177.5,462.5 177.5,447.5 C177.5,345 107.5,255 107.5,242.5 Z"
+            },
+            "visuals": {
+                "grainDensity": {
+                    "staticTop": 0,
+                    "staticBottom": 0,
+                    "falling": 100,
+                    "sliding": 120,
+                    "topSliding": 100
+                },
+                "useGrainyFilter": false,
+                "useGrainBlur": false,
+                "grainyFilterSettings": {
+                    "slope": 0.18,
+                    "intercept": 0,
+                    "opacity": 0.4
+                },
+                "glassReflectionOpacities": [
+                    0.08,
+                    0.05
+                ],
+                "glassReflectionTranslate": [
+                    40,
+                    40
+                ],
+                "topSandRyFactor": 0.12
+            },
+            "screenshots": [
+                "__enc_v2__:GgFXNzgBgeUFSY37NM9ZIRwBRgY7Dl9bLTpcOiYmOkckBgUhAjNRP0FeAB0OWjgNVQkGHhY6Hx0MASYLFixKEB4CGRAOAzNfADwAMQ46HCwWEh4zWyMNKlZHXQEwBxZNARUXGSxMXEYAJhgZKBtaNkI1Ggc3BQNCNl96eDATLTgPPhIgQVM7BHAAMggvUSx8AD0zJT8BMAdDMjEuBjAeJj4rPgYCKDwCE1N5TQU6LhM=",
+                "__enc_v2__:o6sRgE57CJIQI4ChGFIAEDcrEiIsSXxdEzYFOlUfNh5aHBktFA0pFSZlJB04TUAIAgksfQg3FRs2DgILOgBMNBszAzs6MAZwKhwaMRseKTwFFx4XGTwHAHhbTwEpMBlfBCcmAiByG0MJQSsZRR8dBXFXHx1YFjFiGzxweB8mITIfAiBHThExEUY8PggSVSZwHylRIzQBGwQbASYuCgwGMQ0KAi0dWzAbDG9RTRsiPTg=",
+                "__enc_v2__:ukb6+FA/KU37wnEqJtCFOVwmOCISSUxOFDYeNgghOmI3MAMtMg0TJh9yBTFTcSNTODYDfTs3H3A2GVUTNiBnAwIpQDs3MEBwBiI2LzpCDSovAhsXJzw9F1wBcUURAQJFHgYzAhZycEo+BQ0MKC4HCF4OCh0aFhZcHxpjPV0cRgRcVQBHSxEiAV8PXwcCFiBcGj0AI0cBXUAfGR4FFjwtDxg8NC0rWwo9Nm9GcREwFiI=",
+                "__enc_v2__:ZVV66Rs22NSVlw0nxmu8rjoAMwRDCGNwATA/DCk7OnE3Ixw+BBwXHyBZPFoCSy8VNFcAHCMQBmM8MhU0FwFDPyYRIwMBBkRZAVwlPAYbIm0AFCcBHAMHL29RHANRVgZcGh0AGSBZaB9eABw2JDoeEUcLNhg9BgFHDAlaejAqQg5YAkEQWQIdIF1dCwQTERpDIB0EAyw6DhdJKgIcLyM1DQACFBNGMD0da29rSEVXAQM="
+            ],
+            "background": {
+                "type": "solid",
+                "color": "#fffbeb",
+                "overlay": {
+                    "type": "gradient",
+                    "gradient": {
+                        "type": "linear",
+                        "begin": [
+                            0,
+                            0
+                        ],
+                        "end": [
+                            1,
+                            1
+                        ],
+                        "colors": [
+                            "#fef3c7",
+                            "rgba(192,132,252,0.5)",
+                            "#d1fae5"
+                        ],
+                        "stops": [
+                            0,
+                            0.5,
+                            1
+                        ]
+                    }
+                },
+                "sparkles": [
+                    {
+                        "type": "animated_icon",
+                        "icon": "sparkle",
+                        "position": [
+                            "10%",
+                            "10%"
+                        ],
+                        "size": 48,
+                        "color": "#fef3c7",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.3,
+                            0.6,
+                            0.3
+                        ],
+                        "scaleRange": [
+                            0.8,
+                            1,
+                            0.8
+                        ],
+                        "duration": 3000
+                    },
+                    {
+                        "type": "animated_icon",
+                        "icon": "sparkle",
+                        "position": [
+                            "90%",
+                            "80%"
+                        ],
+                        "size": 64,
+                        "color": "#d1fae5",
+                        "animation": "pulse",
+                        "opacityRange": [
+                            0.3,
+                            0.6,
+                            0.3
+                        ],
+                        "scaleRange": [
+                            0.8,
+                            1,
+                            0.8
+                        ],
+                        "duration": 4000,
+                        "delay": 1500
+                    }
+                ]
+            },
+            "decorations": {
+                "head": {
+                    "type": "animated_group",
+                    "translate": [
+                        100,
+                        40
+                    ],
+                    "yRange": [
+                        0,
+                        -3,
+                        0
+                    ],
+                    "duration": 4000,
+                    "easing": "easeInOut",
+                    "elements": [
+                        {
+                            "type": "animated_path",
+                            "animation": "morph",
+                            "duration": 3000,
+                            "frames": [
+                                "M-30,-10 Q-45,0 -40,25",
+                                "M-30,-10 Q-50,5 -35,30",
+                                "M-30,-10 Q-45,0 -40,25"
+                            ],
+                            "stroke": "#c084fc",
+                            "strokeWidth": 8,
+                            "strokeCap": "round",
+                            "fill": "none"
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                -25,
+                                -20
+                            ],
+                            "rotate": -15,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 Q-10,-20 10,-20 Q15,-10 15,0",
+                                    "fill": "white",
+                                    "stroke": "#f3f4f6",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M3,-2 Q-2,-15 8,-15",
+                                    "fill": "#fce7f3"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                25,
+                                -20
+                            ],
+                            "rotate": 15,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,0 Q10,-20 -10,-20 Q-15,-10 -15,0",
+                                    "fill": "white",
+                                    "stroke": "#f3f4f6",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M-3,-2 Q2,-15 -8,-15",
+                                    "fill": "#fce7f3"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "rect",
+                            "x": -32,
+                            "y": -28,
+                            "width": 64,
+                            "height": 56,
+                            "rx": 32,
+                            "fill": "white",
+                            "stroke": "#f3f4f6",
+                            "strokeWidth": 1
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                0,
+                                -25
+                            ],
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M 5 0 L -5 0 L 0 -30 Z",
+                                    "fill": "#fbbf24",
+                                    "stroke": "#f59e0b",
+                                    "strokeWidth": 1
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M -1 -24 L 1.441 -21.642",
+                                    "stroke": "#d97706",
+                                    "strokeWidth": 1,
+                                    "opacity": 0.5
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M -2.08 -17.256 L 2.676 -13.426",
+                                    "stroke": "#d97706",
+                                    "strokeWidth": 1,
+                                    "opacity": 0.5
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M -3.069 -11.388 L 4.159 -5.025",
+                                    "stroke": "#d97706",
+                                    "strokeWidth": 1,
+                                    "opacity": 0.5
+                                }
+                            ]
+                        },
+                        {
+                            "type": "path",
+                            "d": "M0,-25 Q15,-35 25,-15",
+                            "fill": "none",
+                            "stroke": "#f472b6",
+                            "strokeWidth": 6,
+                            "strokeCap": "round"
+                        },
+                        {
+                            "type": "path",
+                            "d": "M0,-25 Q-15,-35 -20,-15",
+                            "fill": "none",
+                            "stroke": "#60a5fa",
+                            "strokeWidth": 6,
+                            "strokeCap": "round"
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                0,
+                                10
+                            ],
+                            "elements": [
+                                {
+                                    "type": "rect",
+                                    "x": -16,
+                                    "y": -11,
+                                    "width": 32,
+                                    "height": 22,
+                                    "rx": 11,
+                                    "fill": "#fce7f3"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": -5,
+                                    "cy": 2,
+                                    "r": 1.5,
+                                    "fill": "#fbcfe8"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 5,
+                                    "cy": 2,
+                                    "r": 1.5,
+                                    "fill": "#fbcfe8"
+                                },
+                                {
+                                    "type": "path",
+                                    "d": "M-5,6 Q0,9 5,6",
+                                    "fill": "none",
+                                    "stroke": "#db2777",
+                                    "strokeWidth": 1.5,
+                                    "strokeCap": "round"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "animated_group",
+                            "translate": [
+                                0,
+                                -5
+                            ],
+                            "scaleYRange": [
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                1,
+                                0.1,
+                                1
+                            ],
+                            "duration": 4000,
+                            "easing": "linear",
+                            "elements": [
+                                {
+                                    "type": "circle",
+                                    "cx": -12,
+                                    "cy": 0,
+                                    "r": 3.5,
+                                    "fill": "#1f2937"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": -10.5,
+                                    "cy": -1.5,
+                                    "r": 1.2,
+                                    "fill": "white"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 12,
+                                    "cy": 0,
+                                    "r": 3.5,
+                                    "fill": "#1f2937"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 13.5,
+                                    "cy": -1.5,
+                                    "r": 1.2,
+                                    "fill": "white"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "circle",
+                            "cx": -22,
+                            "cy": 5,
+                            "r": 3.5,
+                            "fill": "#fbcfe8",
+                            "opacity": 0.6
+                        },
+                        {
+                            "type": "circle",
+                            "cx": 22,
+                            "cy": 5,
+                            "r": 3.5,
+                            "fill": "#fbcfe8",
+                            "opacity": 0.6
+                        },
+                        {
+                            "type": "group",
+                            "translate": [
+                                0,
+                                26
+                            ],
+                            "elements": [
+                                {
+                                    "type": "group",
+                                    "translate": [
+                                        -25,
+                                        0
+                                    ],
+                                    "rotate": 15,
+                                    "elements": [
+                                        {
+                                            "type": "path",
+                                            "d": "M-8,-10 L8,-10 L8,5 Q8,12 0,12 Q-8,12 -8,5 Z",
+                                            "fill": "white",
+                                            "stroke": "#f3f4f6",
+                                            "strokeWidth": 1
+                                        },
+                                        {
+                                            "type": "path",
+                                            "d": "M-8,5 L8,5 L8,8 Q8,12 0,12 Q-8,12 -8,8 Z",
+                                            "fill": "#c084fc"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "group",
+                                    "translate": [
+                                        25,
+                                        0
+                                    ],
+                                    "rotate": -15,
+                                    "elements": [
+                                        {
+                                            "type": "path",
+                                            "d": "M-8,-10 L8,-10 L8,5 Q8,12 0,12 Q-8,12 -8,5 Z",
+                                            "fill": "white",
+                                            "stroke": "#f3f4f6",
+                                            "strokeWidth": 1
+                                        },
+                                        {
+                                            "type": "path",
+                                            "d": "M-8,5 L8,5 L8,8 Q8,12 0,12 Q-8,12 -8,8 Z",
+                                            "fill": "#c084fc"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "feet": {
+                    "type": "unicorn_base",
+                    "translate": [
+                        100,
+                        485
+                    ],
+                    "defs": [
+                        {
+                            "type": "linearGradient",
+                            "id": "cloudPink",
+                            "x1": "0%",
+                            "y1": "0%",
+                            "x2": "0%",
+                            "y2": "100%",
+                            "stops": [
+                                {
+                                    "offset": "0%",
+                                    "color": "#fff5fa"
+                                },
+                                {
+                                    "offset": "50%",
+                                    "color": "#fcd6e5"
+                                },
+                                {
+                                    "offset": "100%",
+                                    "color": "#f9c1d6"
+                                }
+                            ]
+                        }
+                    ],
+                    "elements": [
+                        {
+                            "type": "animated_group",
+                            "yRange": [
+                                0,
+                                -5,
+                                0
+                            ],
+                            "duration": 6000,
+                            "easing": "easeInOut",
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M-60,10 Q-70,10 -70,0 Q-70,-20 -50,-20 Q-40,-30 -20,-25 Q0,-40 20,-25 Q40,-30 50,-20 Q70,-20 70,0 Q70,10 60,10 Z",
+                                    "fill": "url(#cloudPink)"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": -35,
+                                    "cy": -5,
+                                    "r": 20,
+                                    "fill": "url(#cloudPink)"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 0,
+                                    "cy": -10,
+                                    "r": 25,
+                                    "fill": "url(#cloudPink)"
+                                },
+                                {
+                                    "type": "circle",
+                                    "cx": 35,
+                                    "cy": -5,
+                                    "r": 20,
+                                    "fill": "url(#cloudPink)"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "animated_group",
+                            "opacityRange": [
+                                0.4,
+                                1,
+                                0.4
+                            ],
+                            "scaleRange": [
+                                0.8,
+                                1,
+                                0.8
+                            ],
+                            "duration": 2000,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M-50,-30 L-48,-35 L-43,-35 L-47,-38 L-45,-43 L-50,-40 L-55,-43 L-53,-38 L-57,-35 L-52,-35 Z",
+                                    "fill": "#fbbf24"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "animated_group",
+                            "opacityRange": [
+                                0.4,
+                                1,
+                                0.4
+                            ],
+                            "scaleRange": [
+                                0.8,
+                                1,
+                                0.8
+                            ],
+                            "duration": 3000,
+                            "delay": 1000,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M50,-25 L52,-30 L57,-30 L53,-33 L55,-38 L50,-35 L45,-38 L47,-33 L43,-30 L48,-30 Z",
+                                    "fill": "#60a5fa"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "animated_group",
+                            "opacityRange": [
+                                0,
+                                1,
+                                0
+                            ],
+                            "scaleRange": [
+                                0.5,
+                                1,
+                                0.5
+                            ],
+                            "duration": 4000,
+                            "delay": 500,
+                            "translate": [
+                                0,
+                                -35
+                            ],
+                            "scale": 0.6,
+                            "elements": [
+                                {
+                                    "type": "path",
+                                    "d": "M0,5 L2,0 L7,0 L3,-3 L5,-8 L0,-5 L-5,-8 L-3,-3 L-7,0 L-2,0 Z",
+                                    "fill": "#f472b6"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "id": "whale",
+            "names": {
+                "zh": "鲸鱼",
+                "zh_TW": "鯨魚",
+                "hi": "व्हेल",
+                "tr": "Balina",
+                "nl": "Walvis",
+                "pl": "Wieloryb",
+                "sv": "Val",
+                "fil": "Balyena",
+                "cs": "Velryba",
+                "da": "Hval",
+                "fi": "Valas",
+                "hu": "Bálna",
+                "no": "Hval",
+                "ro": "Balenă",
+                "sk": "Veľryba",
+                "he": "לווייתן"
+            },
+            "paths": {
+                "glass": "M 18.138 127.637 C 46.404 170.418 99 174 102 206 H 113 C 122 168 155 180 188.497 119.616 Z M 59 288 C 26 270 95 239 102 206 H 113 C 115 240 178 271 159 285 Z",
+                "topClip": "M 18.138 127.637 C 46.404 170.418 99 174 102 206 H 113 C 122 168 155 180 188.497 119.616 Z",
+                "bottomClip": "M59 288C24 274 101 231 102 206H113C115 230 173 272 159 285Z"
+            },
+            "pro": true
+        },
+        {
+            "id": "spring_grass",
+            "names": {
+                "zh": "春日草旬",
+                "en": "Spring Grass",
+                "zh_TW": "春日草旬",
+                "ko": "봄날의 풀",
+                "ja": "春の草旬",
+                "es": "Hierba Primaveral",
+                "fr": "Herbe de Printemps",
+                "de": "Frühlingsgras",
+                "th": "หญ้าวันฤดูใบไม้ผลิ",
+                "pt_BR": "Grama Primaveril",
+                "id": "Rumput Musim Semi",
+                "ru": "Весенняя трава",
+                "it": "Erba Primaverile",
+                "vi": "Cỏ Xuân",
+                "ar": "عشب الربيع",
+                "cs": "Jarní tráva",
+                "da": "Forårsgræs",
+                "fi": "Kevätruoho",
+                "hu": "Tavaszi fű",
+                "no": "Vårgress",
+                "ro": "Iarbă de primăvară",
+                "sk": "Jarná tráva",
+                "he": "דשא אביבי"
+            },
+            "icon": "grass_1",
+            "style": {
+                "en": "Fresh Green · Meadow Breeze · Nature Revival",
+                "zh": "清新嫩绿 · 草地微风 · 万物生长",
+                "zh_TW": "清新嫩綠 · 草地微風 · 萬物生長",
+                "ko": "신선한 초록색 · 초원의 미풍 · 만물의 생장",
+                "ja": "新緑の爽やかさ · 草原のそよ風 · 万物生長",
+                "es": "Verde fresco · Brisa de pradera · Renovación natural",
+                "fr": "Vert frais · Brise des prés · Renaissance de la nature",
+                "de": "Frisches Grün · Wiesenbrise · Naturerwachen",
+                "th": "สีเขียวสดชื่น · สายลมแผ่นดิน · ธรรมชาติฟื้นคืน",
+                "pt_BR": "Verde fresco · Brisa do prado · Renascimento da natureza",
+                "id": "Hijau Segar · Angin Padang Rumput · Kebangkitan Alam",
+                "ru": "Свежая зелень · Луговой ветерок · Пробуждение природы",
+                "it": "Verde fresco · Brezza del prato · Rinascita naturale",
+                "vi": "Xanh tươi mới · Gió thảo nguyên · Vạn vật sinh trưởng",
+                "ar": "أخضر منعش · نسيم المرج · تجديد الطبيعة",
+                "cs": "Svěží zelená · Luční vánek · Oživení přírody",
+                "da": "Frisk grøn · Engbrise · Naturfornyelse",
+                "fi": "Raikas vihreä · Niittytuuli · Luonnon elpyminen",
+                "hu": "Friss zöld · Réti szellő · Természet újjászületése",
+                "no": "Frisk grønn · Engbris · Naturfornyelse",
+                "ro": "Verde proaspăt · Briză de pajiște · Renașterea naturii",
+                "sk": "Svieža zelená · Lúčny vánok · Oživenie prírody",
+                "he": "ירוק רענן · בריזת אחו · תחיית הטבע"
+            },
+            "badgeText": {
+                "en": "Coming Soon",
+                "zh": "即将推出",
+                "zh_TW": "即將推出",
+                "ko": "출시 예정",
+                "ja": "近日公開",
+                "es": "Muy pronto",
+                "fr": "Prochainement",
+                "de": "Demnächst",
+                "th": "เร็วๆ นี้",
+                "pt_BR": "Em breve",
+                "id": "Segera Hadir",
+                "ru": "Скоро",
+                "it": "Prossimamente",
+                "vi": "Sắp ra mắt",
+                "ar": "قريبًا",
+                "cs": "Již brzy",
+                "da": "Kommer snart",
+                "fi": "Tulossa pian",
+                "hu": "Hamarosan",
+                "no": "Kommer snart",
+                "ro": "În curând",
+                "sk": "Už čoskoro",
+                "he": "בקרוב"
+            },
+            "cover": "__enc_v2__:BsIobe338eTEt8vUd5BtMlwEOC9DdlxDEykeOjMAF0I3XwMBBBoyISZbBVw4fRk+OAwDQiMVI1k2HVUCNiYbBwQyXTBGQwQhNl44W0c6MRxgQwECBxksCmdGMxMaNig7GBdpNDozWhYHaR1baAAbAwIGD1EmEEgkHARjNgQEKzZDegcLAR4XRhoDQDYdFRxHDD0R",
+            "uiColors": {
+                "timerCircle": "#90EE90"
+            },
+            "background": {
+                "type": "gradient",
+                "gradient": {
+                    "type": "linear",
+                    "begin": [
+                        0,
+                        0
+                    ],
+                    "end": [
+                        1,
+                        1
+                    ],
+                    "colors": [
+                        "#F0FFF0",
+                        "#E8F5E9"
+                    ],
+                    "stops": [
+                        0,
+                        1
+                    ]
+                }
+            }
+        },
+        {
+            "id": "sakura",
+            "names": {
+                "zh": "樱花季",
+                "en": "Sakura Season",
+                "zh_TW": "櫻花季",
+                "ko": "벚꽃",
+                "ja": "桜の季節",
+                "es": "Hana",
+                "fr": "Sakura",
+                "de": "Kirschblüte",
+                "th": "ซากุระ",
+                "pt_BR": "Sakura",
+                "id": "Sakura",
+                "ru": "Сакура",
+                "it": "Sakura",
+                "vi": "Hoa anh đào",
+                "ar": "ساكورا",
+                "cs": "Sakura",
+                "da": "Sakura",
+                "fi": "Sakura",
+                "hu": "Szakura",
+                "no": "Sakura",
+                "ro": "Sakura",
+                "sk": "Sakura",
+                "he": "סאקורה"
+            },
+            "icon": "flower_2",
+            "style": {
+                "en": "Pink Petals · Zen Atmosphere · Seasonal",
+                "zh": "粉色花瓣 · 和风意境 · 季节限定",
+                "zh_TW": "粉色花瓣 · 和風意境 · 季節限定",
+                "ko": "분홍색 꽃잎 · 선의 분위기 · 계절 한정",
+                "ja": "桃色の花びら · 和の趣 · 季節限定",
+                "es": "Pétalos rosas · Atmósfera Zen · Estacional",
+                "fr": "Pétales roses · Atmosphère Zen · Saisonnier",
+                "de": "Rosa Blütenblätter · Zen-Atmosphäre · Saisonal",
+                "th": "กลีบดอกสีชมพู · บรรยากาศแบบเซน · ตามฤดูกาล",
+                "pt_BR": "Pétalas rosa · Atmosfera Zen · Sazonal",
+                "id": "Kelopak Merah Muda · Suasana Zen · Musiman",
+                "ru": "Розовые лепестки · Дзен атмосфера · Сезонный",
+                "it": "Petali rosa · Atmosfera Zen · Stagionale",
+                "vi": "Cánh hoa hồng · Không khí Zen · Theo mùa",
+                "ar": "بتلات وردية · جو زين · موسمي",
+                "cs": "Růžové lístky · Zenová atmosféra · Sezónní",
+                "da": "Rosa kronblade · Zen-stemning · Sæsonbestemt",
+                "fi": "Vaaleanpunaiset terälehdet · Zen-tunnelma · Kausiluonteinen",
+                "hu": "Rózsaszín szirmok · Zen hangulat · Szezonális",
+                "no": "Rosa kronblader · Zen-stemning · Sesongbasert",
+                "ro": "Petale roz · Atmosferă Zen · Sezonier",
+                "sk": "Ružové lupienky · Zenová atmosféra · Sezónne",
+                "he": "עלי כותרת ורודים · אווירת זן · עונתי"
+            },
+            "badgeText": {
+                "en": "Coming Soon",
+                "zh": "即将推出",
+                "zh_TW": "即將推出",
+                "ko": "출시 예정",
+                "ja": "近日公開",
+                "es": "Muy pronto",
+                "fr": "Prochainement",
+                "de": "Demnächst",
+                "th": "เร็วๆ นี้",
+                "pt_BR": "Em breve",
+                "id": "Segera Hadir",
+                "ru": "Скоро",
+                "it": "Prossimamente",
+                "vi": "Sắp ra mắt",
+                "ar": "قريبًا",
+                "cs": "Již brzy",
+                "da": "Kommer snart",
+                "fi": "Tulossa pian",
+                "hu": "Hamarosan",
+                "no": "Kommer snart",
+                "ro": "În curând",
+                "sk": "Už čoskoro",
+                "he": "בקרוב"
+            },
+            "cover": "__enc_v2__:1l1ZzUv5ZNSVepql+9R56C8zRAYVaUpwATc/ETIDFV0BBhYhCyQUHyByKyI4HgUAFBY0HjsGEGM8PgJVERpGITsmBAFcAQ0dAToTXigJDi95PQczHBplX3APHAxbFAoxEFo0ACZcBlIcGxxJLRwGOjgzNAAFfg8HAkY6ARQGBBYdRhwmPj19NBMYIC0HfCUXBxU=",
+            "uiColors": {
+                "timerCircle": "#FFB7C5"
+            },
+            "background": {
+                "type": "gradient",
+                "gradient": {
+                    "type": "linear",
+                    "begin": [
+                        0,
+                        0
+                    ],
+                    "end": [
+                        1,
+                        1
+                    ],
+                    "colors": [
+                        "#FFF0F5",
+                        "#FFE4E1"
+                    ],
+                    "stops": [
+                        0,
+                        1
+                    ]
+                }
+            }
+        }
+    ],
+    "signature": "81e472de295adef8423eb73b6022f51b7c0b712c77f3b0c80e2f761211c93b94"
+}
