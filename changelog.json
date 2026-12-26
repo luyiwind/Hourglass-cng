@@ -1,0 +1,2311 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26",
+  "upcoming": {},
+  "releases": [
+    {
+      "version": "1.2.15",
+      "build": 209,
+      "date": "2026-12-26",
+      "content": {
+        "en": [
+          {
+            "type": "new",
+            "text": "Stats widget now rolls over automatically at midnight: today's focus time, the 7-day chart, the 30-day heatmap, streaks and weekday labels all switch to the new day."
+          },
+          {
+            "type": "new",
+            "text": "Finishing a countdown widget timer while the app is closed now updates the stats widget immediately, no need to open the app first."
+          },
+          {
+            "type": "fixed",
+            "text": "Fixed the countdown widget digits occasionally stopping on some devices — the timer now refreshes itself when you unlock your phone."
+          }
+        ],
+        "zh": [
+          {
+            "type": "new",
+            "text": "统计小组件跨天自动切换：过了零点，今日时长、7 天柱状图、30 天热力图、连续天数和星期标签自动滚到新一天。"
+          },
+          {
+            "type": "new",
+            "text": "离线完成倒计时：App 没打开时走完的倒计时，也会立即同步到统计小组件，无需先打开 App。"
+          },
+          {
+            "type": "fixed",
+            "text": "修复倒计时小组件数字偶尔停住不走的问题——解锁屏幕后会自动刷新恢复。"
+          }
+        ],
+        "zh_TW": [
+          {
+            "type": "new",
+            "text": "統計小工具跨天自動切換：過了零點，今日時長、7 天長條圖、30 天熱力圖、連續天數與星期標籤自動滾到新的一天。"
+          },
+          {
+            "type": "new",
+            "text": "離線完成倒數：App 沒打開時走完的倒數，也會立即同步到統計小工具，無需先打開 App。"
+          },
+          {
+            "type": "fixed",
+            "text": "修復倒數小工具數字偶爾停住不走的問題——解鎖螢幕後會自動刷新恢復。"
+          }
+        ],
+        "ja": [
+          {
+            "type": "new",
+            "text": "統計ウィジェットが日付をまたいで自動的に切り替わるようになりました。0時を過ぎると、今日の集中時間・7日間グラフ・30日間ヒートマップ・連続日数・曜日ラベルが新しい一日に更新されます。"
+          },
+          {
+            "type": "new",
+            "text": "オフラインでカウントダウンを完了：アプリを開いていなくても、終了したカウントダウンが統計ウィジェットにすぐ反映されます。"
+          },
+          {
+            "type": "fixed",
+            "text": "カウントダウンウィジェットの数字が時々止まる問題を修正しました。画面のロックを解除すると自動的に更新されて動き出します。"
+          }
+        ],
+        "ko": [
+          {
+            "type": "new",
+            "text": "통계 위젯이 자정에 자동으로 넘어갑니다. 자정이 지나면 오늘 집중 시간, 7일 막대 차트, 30일 히트맵, 연속 일수, 요일 라벨이 새 하루로 업데이트됩니다."
+          },
+          {
+            "type": "new",
+            "text": "앱을 열지 않은 상태에서 완료한 카운트다운도 통계 위젯에 즉시 반영됩니다."
+          },
+          {
+            "type": "fixed",
+            "text": "카운트다운 위젯 숫자가 간헐적으로 멈추는 문제를 수정했습니다. 화면 잠금을 해제하면 자동으로 새로 고쳐져 다시 움직입니다."
+          }
+        ],
+        "de": [
+          {
+            "type": "new",
+            "text": "Das Statistik-Widget wechselt jetzt automatisch um Mitternacht: heutige Fokuszeit, 7-Tage-Diagramm, 30-Tage-Heatmap, Serien und Wochentagsbeschriftungen zeigen den neuen Tag."
+          },
+          {
+            "type": "new",
+            "text": "Ein ohne geöffnete App abgeschlossener Countdown wird jetzt sofort im Statistik-Widget aktualisiert."
+          },
+          {
+            "type": "fixed",
+            "text": "Behebt, dass die Ziffern des Countdown-Widgets auf manchen Geräten gelegentlich stehen blieben – beim Entsperren des Displays aktualisiert es sich jetzt selbst."
+          }
+        ],
+        "fr": [
+          {
+            "type": "new",
+            "text": "Le widget de statistiques passe automatiquement au nouveau jour à minuit : temps de concentration du jour, graphique sur 7 jours, carte de chaleur sur 30 jours, séries et jours de la semaine se mettent à jour."
+          },
+          {
+            "type": "new",
+            "text": "Un compte à rebours terminé sans ouvrir l'app met désormais à jour immédiatement le widget de statistiques."
+          },
+          {
+            "type": "fixed",
+            "text": "Correction des chiffres du widget de compte à rebours qui s'arrêtaient parfois – il s'actualise maintenant tout seul lorsque vous déverrouillez le téléphone."
+          }
+        ],
+        "es": [
+          {
+            "type": "new",
+            "text": "El widget de estadísticas ahora cambia automáticamente al nuevo día a medianoche: tiempo de concentración de hoy, gráfico de 7 días, mapa de calor de 30 días, rachas y días de la semana se actualizan."
+          },
+          {
+            "type": "new",
+            "text": "Un temporizador de cuenta atrás terminado sin abrir la app ahora actualiza al instante el widget de estadísticas."
+          },
+          {
+            "type": "fixed",
+            "text": "Corregido el problema por el que los dígitos del widget de cuenta atrás a veces se quedaban parados: ahora se actualiza solo al desbloquear el teléfono."
+          }
+        ],
+        "it": [
+          {
+            "type": "new",
+            "text": "Il widget statistiche passa ora automaticamente al nuovo giorno a mezzanotte: tempo di concentrazione di oggi, grafico a 7 giorni, mappa di calore a 30 giorni, serie e giorni della settimana si aggiornano."
+          },
+          {
+            "type": "new",
+            "text": "Un conto alla rovescia completato senza aprire l'app aggiorna subito il widget statistiche."
+          },
+          {
+            "type": "fixed",
+            "text": "Corretto il problema per cui le cifre del widget conto alla rovescia a volte si fermavano: ora si aggiorna da solo quando sblocchi il telefono."
+          }
+        ],
+        "pt_BR": [
+          {
+            "type": "new",
+            "text": "O widget de estatísticas agora vira o dia automaticamente à meia-noite: tempo de foco de hoje, gráfico de 7 dias, mapa de calor de 30 dias, sequências e dias da semana são atualizados."
+          },
+          {
+            "type": "new",
+            "text": "Uma contagem regressiva concluída sem abrir o app agora atualiza imediatamente o widget de estatísticas."
+          },
+          {
+            "type": "fixed",
+            "text": "Corrigido o problema em que os números do widget de contagem regressiva às vezes paravam — agora ele se atualiza sozinho ao desbloquear o celular."
+          }
+        ],
+        "th": [
+          {
+            "type": "new",
+            "text": "วิดเจ็ตสถิติเปลี่ยนเป็นวันใหม่อัตโนมัติเมื่อเที่ยงคืน: เวลาโฟกัสวันนี้ กราฟ 7 วัน แผนที่ความร้อน 30 วัน จำนวนวันต่อเนื่อง และป้ายวันในสัปดาห์อัปเดตเป็นวันใหม่แล้ว"
+          },
+          {
+            "type": "new",
+            "text": "การนับถอยหลังที่เสร็จสิ้นโดยไม่ได้เปิดแอปจะอัปเดตวิดเจ็ตสถิติทันที"
+          },
+          {
+            "type": "fixed",
+            "text": "แก้ปัญหาตัวเลขบนวิดเจ็ตนับถอยหลังบางครั้งหยุดเดิน — ปลดล็อกหน้าจอแล้วจะรีเฟรชและกลับมาเดินเอง"
+          }
+        ],
+        "hi": [
+          {
+            "type": "new",
+            "text": "स्टैट्स विजेट अब आधी रात को अपने-आप नए दिन पर आ जाता है: आज का फ़ोकस समय, 7-दिन का चार्ट, 30-दिन का हीटमैप, स्ट्रीक और सप्ताह के दिन के लेबल अपडेट होते हैं।"
+          },
+          {
+            "type": "new",
+            "text": "ऐप खोले बिना पूरा किया गया काउंटडाउन अब स्टैट्स विजेट में तुरंत अपडेट होता है।"
+          },
+          {
+            "type": "fixed",
+            "text": "काउंटडाउन विजेट के अंक कभी-कभी रुक जाने की समस्या ठीक की गई — फ़ोन अनलॉक करने पर यह अपने-आप रीफ़्रेश होकर चलने लगता है।"
+          }
+        ],
+        "id": [
+          {
+            "type": "new",
+            "text": "Widget statistik kini berpindah hari secara otomatis saat tengah malam: waktu fokus hari ini, grafik 7 hari, peta panas 30 hari, rentetan, dan label hari akan diperbarui."
+          },
+          {
+            "type": "new",
+            "text": "Hitung mundur yang selesai tanpa membuka aplikasi kini langsung memperbarui widget statistik."
+          },
+          {
+            "type": "fixed",
+            "text": "Memperbaiki angka widget hitung mundur yang kadang berhenti — kini akan menyegarkan diri saat Anda membuka kunci ponsel."
+          }
+        ],
+        "vi": [
+          {
+            "type": "new",
+            "text": "Tiện ích thống kê giờ tự động chuyển sang ngày mới vào nửa đêm: thời gian tập trung hôm nay, biểu đồ 7 ngày, bản đồ nhiệt 30 ngày, chuỗi ngày và nhãn thứ trong tuần đều được cập nhật."
+          },
+          {
+            "type": "new",
+            "text": "Đồng hồ đếm ngược hoàn thành khi không mở ứng dụng nay được đồng bộ ngay vào tiện ích thống kê."
+          },
+          {
+            "type": "fixed",
+            "text": "Sửa lỗi chữ số trên tiện ích đếm ngược đôi khi đứng yên — giờ đây sẽ tự làm mới khi bạn mở khóa điện thoại."
+          }
+        ],
+        "ru": [
+          {
+            "type": "new",
+            "text": "Виджет статистики теперь автоматически переключается на новый день в полночь: время фокуса за сегодня, график за 7 дней, тепловая карта за 30 дней, серии и подписи дней недели обновляются."
+          },
+          {
+            "type": "new",
+            "text": "Завершённый без открытия приложения таймер обратного отсчёта теперь сразу обновляет виджет статистики."
+          },
+          {
+            "type": "fixed",
+            "text": "Исправлена проблема, когда цифры виджета обратного отсчёта иногда останавливались — теперь он сам обновляется при разблокировке телефона."
+          }
+        ],
+        "tr": [
+          {
+            "type": "new",
+            "text": "İstatistik widget'ı artık gece yarısı otomatik olarak yeni güne geçiyor: bugünün odak süresi, 7 günlük grafik, 30 günlük ısı haritası, seriler ve hafta günü etiketleri güncellenir."
+          },
+          {
+            "type": "new",
+            "text": "Uygulamayı açmadan tamamlanan geri sayım artık istatistik widget'ına hemen yansıtılır."
+          },
+          {
+            "type": "fixed",
+            "text": "Geri sayım widget'ındaki rakamların ara sıra durması sorunu giderildi — telefon kilidini açtığınızda artık kendini yeniler."
+          }
+        ],
+        "nl": [
+          {
+            "type": "new",
+            "text": "De statistiek-widget gaat nu automatisch naar een nieuwe dag om middernacht: focustijd van vandaag, 7-daagse grafiek, 30-daagse heatmap, reeksen en weekdaglabels worden bijgewerkt."
+          },
+          {
+            "type": "new",
+            "text": "Een aftelling die zonder de app te openen wordt afgerond, werkt nu direct bij in de statistiek-widget."
+          },
+          {
+            "type": "fixed",
+            "text": "Opgelost dat de cijfers van de aftel-widget soms bleven hangen — hij vernieuwt zich nu zelf wanneer je je telefoon ontgrendelt."
+          }
+        ],
+        "pl": [
+          {
+            "type": "new",
+            "text": "Widget statystyk automatycznie przechodzi na nowy dzień o północy: dzisiejszy czas skupienia, wykres 7-dniowy, mapa cieplna 30 dni, serie i etykiety dni tygodnia są aktualizowane."
+          },
+          {
+            "type": "new",
+            "text": "Odliczanie zakończone bez otwierania aplikacji jest teraz od razu odzwierciedlane w widżecie statystyk."
+          },
+          {
+            "type": "fixed",
+            "text": "Naprawiono problem, w którym cyfry widżetu odliczania czasami się zatrzymywały — teraz odświeża się sam po odblokowaniu telefonu."
+          }
+        ],
+        "sv": [
+          {
+            "type": "new",
+            "text": "Statistik-widgeten byter nu automatiskt till en ny dag vid midnatt: dagens fokustid, 7-dagarsdiagrammet, 30-dagarsvärmekartan, serier och veckodagsetiketter uppdateras."
+          },
+          {
+            "type": "new",
+            "text": "En nedräkning som slutförs utan att appen öppnas uppdaterar nu statistik-widgeten direkt."
+          },
+          {
+            "type": "fixed",
+            "text": "Åtgärdat att siffrorna i nedräkningswidgeten ibland stannade — den uppdaterar sig nu själv när du låser upp telefonen."
+          }
+        ],
+        "fil": [
+          {
+            "type": "new",
+            "text": "Awtomatiko nang lumilipat ang stats widget sa bagong araw tuwing hatinggabi: ang focus time ngayong araw, 7-day chart, 30-day heatmap, streak, at mga label ng araw ay nag-a-update na."
+          },
+          {
+            "type": "new",
+            "text": "Ang countdown na natapos nang hindi binubuksan ang app ay agad nang naka-sync sa stats widget."
+          },
+          {
+            "type": "fixed",
+            "text": "Naayos ang mga digit ng countdown widget na paminsan-minsan ay tumitigil — kusang nagre-refresh na ito kapag na-unlock mo ang telepono."
+          }
+        ],
+        "cs": [
+          {
+            "type": "new",
+            "text": "Widget statistik nyní o půlnoci automaticky přechází na nový den: dnešní čas soustředění, 7denní graf, 30denní teplotní mapa, série a názvy dnů se aktualizují."
+          },
+          {
+            "type": "new",
+            "text": "Odpočet dokončený bez otevření aplikace se nyní okamžitě promítne do widgetu statistik."
+          },
+          {
+            "type": "fixed",
+            "text": "Opravena chyba, kdy se číslice widgetu odpočtu občas zastavily — nyní se po odemčení telefonu samy aktualizují."
+          }
+        ],
+        "da": [
+          {
+            "type": "new",
+            "text": "Statistik-widgetten skifter nu automatisk til en ny dag ved midnat: dagens fokustid, 7-dages-diagrammet, 30-dages-heatmappet, serier og ugedagslabels bliver opdateret."
+          },
+          {
+            "type": "new",
+            "text": "En nedtælling, der afsluttes uden at åbne appen, opdaterer nu straks statistik-widgetten."
+          },
+          {
+            "type": "fixed",
+            "text": "Rettet at cifrene i nedtællings-widgetten nogle gange gik i stå — den opdaterer sig nu selv, når du låser telefonen op."
+          }
+        ],
+        "fi": [
+          {
+            "type": "new",
+            "text": "Tilastowidget siirtyy nyt automaattisesti uuteen päivään keskiyöllä: päivän keskittymisaika, 7 päivän kaavio, 30 päivän lämpökartta, putket ja viikonpäivät päivittyvät."
+          },
+          {
+            "type": "new",
+            "text": "Ilman sovelluksen avaamista suoritettu ajastin päivittyy nyt heti tilastowidgettiin."
+          },
+          {
+            "type": "fixed",
+            "text": "Korjattu ongelma, jossa ajastinwidgetin numerot joskus pysähtyivät — se päivittää nyt itsensä, kun avaat puhelimen lukituksen."
+          }
+        ],
+        "hu": [
+          {
+            "type": "new",
+            "text": "A statisztika widget mostantól éjfélkor automatikusan új napra vált: a mai fókuszidő, a 7 napos diagram, a 30 napos hőtérkép, a sorozatok és a hétnap-címkék frissülnek."
+          },
+          {
+            "type": "new",
+            "text": "Az alkalmazás megnyitása nélkül befejezett visszaszámlálás mostantól azonnal megjelenik a statisztika widgeten."
+          },
+          {
+            "type": "fixed",
+            "text": "Javítva, hogy a visszaszámláló widget számai néha megálltak — mostantól a telefon zárolásának feloldásakor automatikusan frissül."
+          }
+        ],
+        "no": [
+          {
+            "type": "new",
+            "text": "Statistikk-widgeten bytter nå automatisk til en ny dag ved midnatt: dagens fokustid, 7-dagersdiagrammet, 30-dagers heatmap, serier og ukedagsetiketter oppdateres."
+          },
+          {
+            "type": "new",
+            "text": "En nedtelling som fullføres uten å åpne appen, oppdaterer nå statistikk-widgeten med en gang."
+          },
+          {
+            "type": "fixed",
+            "text": "Rettet at tallene i nedtellingswidgeten noen ganger stoppet — den oppdaterer seg nå selv når du låser opp telefonen."
+          }
+        ],
+        "ro": [
+          {
+            "type": "new",
+            "text": "Widgetul de statistici trece acum automat la o zi nouă la miezul nopții: timpul de concentrare de azi, graficul pe 7 zile, harta termică pe 30 de zile, seriile și etichetele zilelor se actualizează."
+          },
+          {
+            "type": "new",
+            "text": "O numărătoare inversă finalizată fără a deschide aplicația se reflectă acum imediat în widgetul de statistici."
+          },
+          {
+            "type": "fixed",
+            "text": "Rezolvată problema în care cifrele widgetului de numărătoare inversă se opreau uneori — acum se actualizează singur când deblochezi telefonul."
+          }
+        ],
+        "sk": [
+          {
+            "type": "new",
+            "text": "Widget štatistík teraz o polnoci automaticky prechádza na nový deň: dnešný čas sústredenia, 7-dňový graf, 30-dňová tepelná mapa, série a názvy dní sa aktualizujú."
+          },
+          {
+            "type": "new",
+            "text": "Odpočítavanie dokončené bez otvorenia aplikácie sa teraz okamžite premietne do widgetu štatistík."
+          },
+          {
+            "type": "fixed",
+            "text": "Opravená chyba, keď sa číslice widgetu odpočítavania občas zastavili — teraz sa po odomknutí telefónu samy aktualizujú."
+          }
+        ],
+        "he": [
+          {
+            "type": "new",
+            "text": "ווידג'ט הסטטיסטיקות עובר כעת אוטומטית ליום חדש בחצות: זמן המיקוד של היום, תרשים 7 הימים, מפת החום של 30 הימים, רצפים ותוויות ימי השבוע מתעדכנים."
+          },
+          {
+            "type": "new",
+            "text": "ספירה לאחור שהושלמה בלי לפתוח את האפליקציה מתעדכנת כעת מיד בווידג'ט הסטטיסטיקות."
+          },
+          {
+            "type": "fixed",
+            "text": "תוקנה הבעיה שהספרות בווידג'ט הספירה לאחור לפעמים נעצרו — כעת הוא מתרענן מעצמו כשפותחים את נעילת הטלפון."
+          }
+        ],
+        "ar": [
+          {
+            "type": "new",
+            "text": "يتم الآن تحديث أداة الإحصائيات تلقائيًا لليوم الجديد عند منتصف الليل: وقت التركيز اليومي، ومخطط 7 أيام، والخريطة الحرارية لـ 30 يومًا، والسلاسل وعلامات أيام الأسبوع."
+          },
+          {
+            "type": "new",
+            "text": "العد التنازلي الذي يكتمل دون فتح التطبيق أصبح يُحدَّث فورًا في أداة الإحصائيات."
+          },
+          {
+            "type": "fixed",
+            "text": "تم إصلاح مشكلة توقف أرقام أداة العد التنازلي أحيانًا — أصبحت تُحدَّث تلقائيًا عند فتح قفل الهاتف."
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.2.15",
+      "build": 208,
+      "date": "2026-12-25",
+      "content": {
+        "en": [
+          {
+            "type": "fixed",
+            "text": "Improved the bottom liquid glass: brighter Fresnel edge highlights, smoother edge refraction, and the nashiji grain now scrolls together with the page. Fixed the glass and grain briefly disappearing during page overscroll stretch."
+          }
+        ],
+        "zh": [
+          {
+            "type": "fixed",
+            "text": "优化底部液态玻璃效果：边缘 Fresnel 高光更通透，边缘折射更顺滑；香梨纹随页面滑动同步移动。修复页面拖到底产生拉伸时玻璃与纹理短暂消失的问题。"
+          }
+        ],
+        "zh_TW": [
+          {
+            "type": "fixed",
+            "text": "優化底部液態玻璃效果：邊緣 Fresnel 高光更通透，邊緣折射更順滑；香梨紋隨頁面滑動同步移動。修復頁面拖到底產生拉伸時玻璃與紋理短暫消失的問題。"
+          }
+        ],
+        "ja": [
+          {
+            "type": "fixed",
+            "text": "下部のリキッドガラスを最適化しました。フレネル縁ハイライトがより自然に、縁の屈折が滑らかになり、梨地（ナシジ）の粒がページのスクロールに合わせて動くようになりました。ページをオーバースクロールで引っ張った際にガラスと粒が一時的に消える問題を修正しました。"
+          }
+        ],
+        "ko": [
+          {
+            "type": "fixed",
+            "text": "하단 리퀴드 글라스를 개선했습니다. 프레넬 가장자리 하이라이트가 더 자연스러워지고, 가장자리 굴절이 매끄러워졌으며, 나시지 그레인이 페이지 스크롤에 맞춰 함께 움직입니다. 페이지를 오버스크롤로 늘렸을 때 유리와 그레인이 잠시 사라지던 문제를 수정했습니다."
+          }
+        ],
+        "de": [
+          {
+            "type": "fixed",
+            "text": "Flüssigglas am unteren Rand verbessert: hellere Fresnel-Randhighlights, weichere Randbrechung und die Nashiji-Körnung scrollt jetzt mit der Seite mit. Behoben: Glas und Körnung verschwanden kurzzeitig beim Overscroll-Strecken der Seite."
+          }
+        ],
+        "fr": [
+          {
+            "type": "fixed",
+            "text": "Verre liquide du bas amélioré : reflets de bord de Fresnel plus lumineux, réfraction de bord plus douce, et le grain nashiji défile désormais avec la page. Correction de la disparition brève du verre et du grain lors de l’étirement d’overscroll."
+          }
+        ],
+        "es": [
+          {
+            "type": "fixed",
+            "text": "Mejorado el vidrio líquido inferior: reflejos de borde Fresnel más luminosos, refracción de borde más suave y el grano nashiji ahora se desplaza junto con la página. Corregida la desaparición momentánea del vidrio y el grano al estirar la página con overscroll."
+          }
+        ],
+        "it": [
+          {
+            "type": "fixed",
+            "text": "Migliorato il vetro liquido inferiore: riflessi di bordo Fresnel più luminosi, rifrazione del bordo più morbida e la grana nashiji ora scorre insieme alla pagina. Corretta la scomparsa temporanea di vetro e grana durante lo stiramento da overscroll."
+          }
+        ],
+        "pt_BR": [
+          {
+            "type": "fixed",
+            "text": "Melhorado o vidro líquido inferior: reflexos de borda Fresnel mais luminosos, refração de borda mais suave e o grão nashiji agora rola junto com a página. Corrigido o desaparecimento breve do vidro e do grão ao esticar a página com overscroll."
+          }
+        ],
+        "th": [
+          {
+            "type": "fixed",
+            "text": "ปรับปรุงกระจกเหลวด้านล่าง: ไฮไลต์ขอบ Fresnel สว่างขึ้น การหักเหของขอบนุ่มขึ้น และลายนาชิจิเลื่อนตามหน้าพร้อมกันแล้ว แก้ไขปัญหากระจกและลายหายไปชั่วขณะเมื่อยืดหน้าด้วยการโอเวอร์สโครล"
+          }
+        ],
+        "hi": [
+          {
+            "type": "fixed",
+            "text": "नीचे के लिक्विड ग्लास को बेहतर बनाया गया: चमकीले फ़्रेनल किनारे हाइलाइट, स्मूद किनारे अपवर्तन, और नाशिजी ग्रेन अब पेज के साथ स्क्रॉल करता है। ओवरस्क्रॉल स्ट्रेच के दौरान ग्लास और ग्रेन के थोड़ी देर गायब होने की समस्या ठीक की गई।"
+          }
+        ],
+        "id": [
+          {
+            "type": "fixed",
+            "text": "Memperbaiki kaca cair bawah: sorotan tepi Fresnel lebih terang, pembiasan tepi lebih halus, dan butiran nashiji sekarang ikut bergulir bersama halaman. Memperbaiki kaca dan butiran yang sempat hilang saat halaman direntangkan overscroll."
+          }
+        ],
+        "vi": [
+          {
+            "type": "fixed",
+            "text": "Cải tiến kính lỏng phía dưới: viền sáng Fresnel rõ hơn, khúc xạ viền mượt hơn và hạt nashiji giờ cuộn cùng với trang. Sửa lỗi kính và hạt biến mất tạm thời khi kéo giãn trang quá đà."
+          }
+        ],
+        "ru": [
+          {
+            "type": "fixed",
+            "text": "Улучшено нижнее жидкое стекло: более яркие блики Френеля по краям, более плавное преломление на кромке, а зернистость насидзи теперь прокручивается вместе со страницей. Исправлено кратковременное исчезновение стекла и зернистости при растяжении страницы за границу."
+          }
+        ],
+        "tr": [
+          {
+            "type": "fixed",
+            "text": "Alt taraftaki sıvı cam iyileştirildi: daha parlak Fresnel kenar vurguları, daha yumuşak kenar kırılması ve nashiji dokusu artık sayfayla birlikte kayıyor. Aşırı kaydırma esnasında cam ve dokunun kısa süreliğine kaybolması düzeltildi."
+          }
+        ],
+        "nl": [
+          {
+            "type": "fixed",
+            "text": "Onderaan vloeibaar glas verbeterd: helderdere Fresnel-randaccenten, vloeiendere randbreking en de nashiji-korrel schuift nu mee met de pagina. Opgelost: glas en korrel verdwenen kortstondig bij overscroll-strekken."
+          }
+        ],
+        "pl": [
+          {
+            "type": "fixed",
+            "text": "Ulepszono dolne szkło płynne: jaśniejsze refleksy Fresnela na krawędzi, płynniejsze załamanie na brzegu, a ziarno nashiji przewija się teraz wraz ze stroną. Naprawiono chwilowe znikanie szkła i ziarna podczas rozciągania strony przez overscroll."
+          }
+        ],
+        "sv": [
+          {
+            "type": "fixed",
+            "text": "Förbättrade det nedre flytande glaset: ljusare Fresnel-kantljus, mjukare kantbrytning och nashiji-kornet följer nu med sidan. Åtgärdade att glaset och kornet kort försvann vid overscroll-sträckning."
+          }
+        ],
+        "fil": [
+          {
+            "type": "fixed",
+            "text": "Pinahusay ang bottom liquid glass: mas maliwanag na Fresnel edge highlights, mas makinis na edge refraction, at ang nashiji grain ay gumugulong na kasama ng page. Inayos ang panandaliang pagkawala ng glass at grain kapag ini-stretch ang page sa overscroll."
+          }
+        ],
+        "cs": [
+          {
+            "type": "fixed",
+            "text": "Vylepšeno spodní tekuté sklo: jasnější odlesky Fresnel na okraji, plynulejší lom na okraji a zrno nashiji se nyní posouvá spolu se stránkou. Opraveno krátkodobé zmizení skla a zrna při přetažení stránky přes okraj."
+          }
+        ],
+        "da": [
+          {
+            "type": "fixed",
+            "text": "Forbedret det nederste flydende glas: lysere Fresnel-kantreflekser, blødere kantbrydning, og nashiji-kornet ruller nu med siden. Rettede, at glas og korn kortvarigt forsvandt ved overscroll-stræk."
+          }
+        ],
+        "fi": [
+          {
+            "type": "fixed",
+            "text": "Parannettu alareunan nestelasia: kirkkaammat Fresnel-reunakorostukset, pehmeämpi reunataitto, ja nashiji-rae vierii nyt sivun mukana. Korjattu lasin ja rakeen hetkellinen katoaminen sivun overscroll-venytyksen aikana."
+          }
+        ],
+        "hu": [
+          {
+            "type": "fixed",
+            "text": "Fejlesztettük az alsó folyékony üveget: fényesebb Fresnel-élkiemelések, lágyabb éltörés, és a nashiji-szemcse most az oldallal együtt görög. Javítva: az üveg és a szemcse rövid időre eltűnt az oldal overscroll-nyújtásakor."
+          }
+        ],
+        "no": [
+          {
+            "type": "fixed",
+            "text": "Forbedret det nederste flytende glasset: lysere Fresnel-kantreflekser, mykere kantbrytning, og nashiji-kornet ruller nå med siden. Rettet at glass og korn kort forsvant ved overscroll-strekk."
+          }
+        ],
+        "ro": [
+          {
+            "type": "fixed",
+            "text": "Îmbunătățit sticla lichidă de jos: reflexe Fresnel mai luminoase pe margini, refracție mai lină pe margine, iar granulația nashiji se derulează acum împreună cu pagina. Remediată dispariția scurtă a sticlei și granulației la întinderea paginii prin overscroll."
+          }
+        ],
+        "sk": [
+          {
+            "type": "fixed",
+            "text": "Vylepšené spodné tekuté sklo: jasnejšie odlesky Fresnel na okraji, plynulejší lom na okraji a zrno nashiji sa teraz posúva spolu so stránkou. Opravené krátkodobé zmiznutie skla a zrna pri natiahnutí stránky cez overscroll."
+          }
+        ],
+        "he": [
+          {
+            "type": "fixed",
+            "text": "שופר הזכוכית הנוזלית התחתונה: הדגשות Fresnel בהירות יותר בקצה, שבירה חלקה יותר בקצה, וגרעיני הנשיג'י גוללים כעת יחד עם העמוד. תוקנה היעלמות רגעית של הזכוכית והגרעינים במתיחת העמוד בגלילת יתר."
+          }
+        ],
+        "ar": [
+          {
+            "type": "fixed",
+            "text": "تم تحسين الزجاج السائل السفلي: إبرازات حواف Fresnel أكثر سطوعًا، وانكسار الحواف أكثر نعومة، وحبيبات الناشيجي تتحرك الآن مع الصفحة. تم إصلاح اختفاء الزجاج والحبيبات لفترة وجيزة عند تمدد الصفحة بالتمرير الزائد."
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.2.15",
+      "build": 207,
+      "date": "2026-12-24",
+      "content": {
+        "en": [
+          {
+            "type": "fixed",
+            "text": "Fixed occasional crashes when starting the timer or the end-of-timer alarm on some devices."
+          },
+          {
+            "type": "fixed",
+            "text": "Fixed rare crashes while resizing the home screen timer widget."
+          },
+          {
+            "type": "fixed",
+            "text": "Fixed crashes when starting timer notifications on Android 7.x devices."
+          }
+        ],
+        "zh": [
+          {
+            "type": "fixed",
+            "text": "修复部分设备上启动计时或到点响铃时偶发崩溃的问题。"
+          },
+          {
+            "type": "fixed",
+            "text": "修复调整桌面计时小组件尺寸时偶发崩溃的问题。"
+          },
+          {
+            "type": "fixed",
+            "text": "修复 Android 7.x 设备上启动计时通知时可能崩溃的问题。"
+          }
+        ],
+        "zh_TW": [
+          {
+            "type": "fixed",
+            "text": "修復部分裝置上啟動計時或到點響鈴時偶發閃退的問題。"
+          },
+          {
+            "type": "fixed",
+            "text": "修復調整桌面計時小工具尺寸時偶發閃退的問題。"
+          },
+          {
+            "type": "fixed",
+            "text": "修復 Android 7.x 裝置上啟動計時通知時可能閃退的問題。"
+          }
+        ],
+        "ja": [
+          {
+            "type": "fixed",
+            "text": "一部の端末でタイマー開始時や終了アラーム再生時にまれにクラッシュする問題を修正しました。"
+          },
+          {
+            "type": "fixed",
+            "text": "ホーム画面のタイマーウィジェットのサイズ変更時にまれにクラッシュする問題を修正しました。"
+          },
+          {
+            "type": "fixed",
+            "text": "Android 7.x 端末でタイマー通知を開始するとクラッシュする問題を修正しました。"
+          }
+        ],
+        "ko": [
+          {
+            "type": "fixed",
+            "text": "일부 기기에서 타이머를 시작하거나 종료 알람이 울릴 때 간헐적으로 앱이 종료되던 문제를 수정했습니다."
+          },
+          {
+            "type": "fixed",
+            "text": "홈 화면 타이머 위젯의 크기를 조절할 때 드물게 앱이 종료되던 문제를 수정했습니다."
+          },
+          {
+            "type": "fixed",
+            "text": "Android 7.x 기기에서 타이머 알림을 시작할 때 앱이 종료되던 문제를 수정했습니다."
+          }
+        ],
+        "de": [
+          {
+            "type": "fixed",
+            "text": "Gelegentliche Abstürze beim Starten des Timers oder beim Abspielen des End-Alarms auf einigen Geräten behoben."
+          },
+          {
+            "type": "fixed",
+            "text": "Seltene Abstürze beim Ändern der Größe des Timer-Widgets auf dem Startbildschirm behoben."
+          },
+          {
+            "type": "fixed",
+            "text": "Abstürze beim Starten von Timer-Benachrichtigungen auf Android-7.x-Geräten behoben."
+          }
+        ],
+        "fr": [
+          {
+            "type": "fixed",
+            "text": "Correction de plantages occasionnels au démarrage du minuteur ou lors de la sonnerie de fin sur certains appareils."
+          },
+          {
+            "type": "fixed",
+            "text": "Correction de plantages rares lors du redimensionnement du widget minuteur de l’écran d’accueil."
+          },
+          {
+            "type": "fixed",
+            "text": "Correction de plantages lors du démarrage des notifications de minuteur sur Android 7.x."
+          }
+        ],
+        "es": [
+          {
+            "type": "fixed",
+            "text": "Corregidos cierres inesperados ocasionales al iniciar el temporizador o al sonar la alarma de fin en algunos dispositivos."
+          },
+          {
+            "type": "fixed",
+            "text": "Corregidos cierres inesperados poco frecuentes al cambiar el tamaño del widget de temporizador en la pantalla de inicio."
+          },
+          {
+            "type": "fixed",
+            "text": "Corregidos los cierres inesperados al iniciar las notificaciones del temporizador en dispositivos Android 7.x."
+          }
+        ],
+        "it": [
+          {
+            "type": "fixed",
+            "text": "Corretti rari arresti anomali all’avvio del timer o alla riproduzione dell’allarme di fine su alcuni dispositivi."
+          },
+          {
+            "type": "fixed",
+            "text": "Corretti rari arresti anomali durante il ridimensionamento del widget timer nella schermata Home."
+          },
+          {
+            "type": "fixed",
+            "text": "Corretti gli arresti anomali all’avvio delle notifiche del timer su dispositivi Android 7.x."
+          }
+        ],
+        "pt_BR": [
+          {
+            "type": "fixed",
+            "text": "Corrigidas falhas ocasionais ao iniciar o timer ou ao tocar o alarme de fim em alguns aparelhos."
+          },
+          {
+            "type": "fixed",
+            "text": "Corrigidas falhas raras ao redimensionar o widget de timer na tela inicial."
+          },
+          {
+            "type": "fixed",
+            "text": "Corrigidas falhas ao iniciar as notificações do timer em aparelhos Android 7.x."
+          }
+        ],
+        "th": [
+          {
+            "type": "fixed",
+            "text": "แก้ไขปัญหาการปิดแอปโดยไม่คาดคิดเป็นครั้งคราวเมื่อเริ่มตัวจับเวลาหรือเมื่อเสียงแจ้งเตือนสิ้นสุดดังขึ้นบนอุปกรณ์บางรุ่น"
+          },
+          {
+            "type": "fixed",
+            "text": "แก้ไขปัญหาการปิดแอปโดยไม่คาดคิดที่พบได้ยากขณะปรับขนาดวิดเจ็ตตัวจับเวลาบนหน้าจอหลัก"
+          },
+          {
+            "type": "fixed",
+            "text": "แก้ไขปัญหาการปิดแอปเมื่อเริ่มการแจ้งเตือนตัวจับเวลาบนอุปกรณ์ Android 7.x"
+          }
+        ],
+        "hi": [
+          {
+            "type": "fixed",
+            "text": "कुछ डिवाइस पर टाइमर शुरू करते समय या समाप्ति अलार्म बजते समय होने वाले कभी-कभी के क्रैश ठीक किए गए।"
+          },
+          {
+            "type": "fixed",
+            "text": "होम स्क्रीन टाइमर विजेट का आकार बदलते समय होने वाले दुर्लभ क्रैश ठीक किए गए।"
+          },
+          {
+            "type": "fixed",
+            "text": "Android 7.x डिवाइस पर टाइमर नोटिफिकेशन शुरू करते समय होने वाले क्रैश ठीक किए गए।"
+          }
+        ],
+        "id": [
+          {
+            "type": "fixed",
+            "text": "Memperbaiki crash sesekali saat memulai timer atau saat alarm waktu habis berbunyi di beberapa perangkat."
+          },
+          {
+            "type": "fixed",
+            "text": "Memperbaiki crash langka saat mengubah ukuran widget timer di layar utama."
+          },
+          {
+            "type": "fixed",
+            "text": "Memperbaiki crash saat memulai notifikasi timer di perangkat Android 7.x."
+          }
+        ],
+        "vi": [
+          {
+            "type": "fixed",
+            "text": "Sửa lỗi ứng dụng thoát đột ngột không thường xuyên khi bắt đầu hẹn giờ hoặc khi chuông báo kết thúc vang lên trên một số thiết bị."
+          },
+          {
+            "type": "fixed",
+            "text": "Sửa lỗi ứng dụng thoát đột ngột hiếm gặp khi thay đổi kích thước tiện ích hẹn giờ trên màn hình chính."
+          },
+          {
+            "type": "fixed",
+            "text": "Sửa lỗi ứng dụng thoát đột ngột khi bắt đầu thông báo hẹn giờ trên thiết bị Android 7.x."
+          }
+        ],
+        "ru": [
+          {
+            "type": "fixed",
+            "text": "Исправлены случайные сбои при запуске таймера или воспроизведении сигнала окончания на некоторых устройствах."
+          },
+          {
+            "type": "fixed",
+            "text": "Исправлены редкие сбои при изменении размера виджета таймера на главном экране."
+          },
+          {
+            "type": "fixed",
+            "text": "Исправлены сбои при запуске уведомлений таймера на устройствах Android 7.x."
+          }
+        ],
+        "tr": [
+          {
+            "type": "fixed",
+            "text": "Bazı cihazlarda zamanlayıcıyı başlatırken veya bitiş alarmı çalarken ara sıra oluşan çökmeler düzeltildi."
+          },
+          {
+            "type": "fixed",
+            "text": "Ana ekrandaki zamanlayıcı widget’ının boyutunu değiştirirken nadiren oluşan çökmeler düzeltildi."
+          },
+          {
+            "type": "fixed",
+            "text": "Android 7.x cihazlarda zamanlayıcı bildirimlerini başlatırken oluşan çökmeler düzeltildi."
+          }
+        ],
+        "nl": [
+          {
+            "type": "fixed",
+            "text": "Zeldzame crashes verholpen bij het starten van de timer of het afspelen van het eindalarm op sommige apparaten."
+          },
+          {
+            "type": "fixed",
+            "text": "Zeldzame crashes verholpen bij het wijzigen van de grootte van de timerwidget op het startscherm."
+          },
+          {
+            "type": "fixed",
+            "text": "Crashes verholpen bij het starten van timermeldingen op Android 7.x-apparaten."
+          }
+        ],
+        "pl": [
+          {
+            "type": "fixed",
+            "text": "Naprawiono sporadyczne awarie podczas uruchamiania timera lub odtwarzania alarmu końcowego na niektórych urządzeniach."
+          },
+          {
+            "type": "fixed",
+            "text": "Naprawiono rzadkie awarie podczas zmiany rozmiaru widżetu timera na ekranie głównym."
+          },
+          {
+            "type": "fixed",
+            "text": "Naprawiono awarie podczas uruchamiania powiadomień timera na urządzeniach z Androidem 7.x."
+          }
+        ],
+        "sv": [
+          {
+            "type": "fixed",
+            "text": "Åtgärdade tillfälliga krascher när timern startas eller sluttiden ljuder på vissa enheter."
+          },
+          {
+            "type": "fixed",
+            "text": "Åtgärdade sällsynta krascher när timerwidgeten på startskärmen ändrar storlek."
+          },
+          {
+            "type": "fixed",
+            "text": "Åtgärdade krascher när timeraviseringar startas på Android 7.x-enheter."
+          }
+        ],
+        "fil": [
+          {
+            "type": "fixed",
+            "text": "Inayos ang paminsan-minsang pag-crash kapag sinisimulan ang timer o kapag tumutunog ang alarm sa pagtatapos sa ilang device."
+          },
+          {
+            "type": "fixed",
+            "text": "Inayos ang bihirang pag-crash kapag pinaliliit o pinalalaki ang timer widget sa home screen."
+          },
+          {
+            "type": "fixed",
+            "text": "Inayos ang pag-crash kapag sinisimulan ang mga notification ng timer sa mga device na Android 7.x."
+          }
+        ],
+        "cs": [
+          {
+            "type": "fixed",
+            "text": "Opraveny občasné pády při spuštění časovače nebo při přehrání závěrečného alarmu na některých zařízeních."
+          },
+          {
+            "type": "fixed",
+            "text": "Opraveny vzácné pády při změně velikosti widgetu časovače na domovské obrazovce."
+          },
+          {
+            "type": "fixed",
+            "text": "Opraveny pády při spuštění oznámení časovače na zařízeních s Androidem 7.x."
+          }
+        ],
+        "da": [
+          {
+            "type": "fixed",
+            "text": "Rettede lejlighedsvise nedbrud ved start af timeren eller når slutalarmen spiller på visse enheder."
+          },
+          {
+            "type": "fixed",
+            "text": "Rettede sjældne nedbrud ved ændring af størrelsen på timer-widgetten på startskærmen."
+          },
+          {
+            "type": "fixed",
+            "text": "Rettede nedbrud ved start af timer-notifikationer på Android 7.x-enheder."
+          }
+        ],
+        "fi": [
+          {
+            "type": "fixed",
+            "text": "Korjattiin satunnaiset kaatumiset ajastimen käynnistyksen tai loppuhälytyksen soidessa joillakin laitteilla."
+          },
+          {
+            "type": "fixed",
+            "text": "Korjattiin harvinaiset kaatumiset, kun aloitusnäytön ajastinwidgetin kokoa muutetaan."
+          },
+          {
+            "type": "fixed",
+            "text": "Korjattiin kaatumiset ajastimen ilmoitusten käynnistyksessä Android 7.x -laitteilla."
+          }
+        ],
+        "hu": [
+          {
+            "type": "fixed",
+            "text": "Kijavítottuk az alkalmi összeomlásokat az időzítő indításakor vagy a befejező riasztás lejátszásakor egyes készülékeken."
+          },
+          {
+            "type": "fixed",
+            "text": "Kijavítottuk a ritka összeomlásokat a kezdőképernyő időzítő-widgetjének átméretezésekor."
+          },
+          {
+            "type": "fixed",
+            "text": "Kijavítottuk az összeomlásokat az időzítő értesítéseinek indításakor Android 7.x készülékeken."
+          }
+        ],
+        "no": [
+          {
+            "type": "fixed",
+            "text": "Fikset sporadiske krasj ved start av timeren eller når sluttalarmen spilles av på enkelte enheter."
+          },
+          {
+            "type": "fixed",
+            "text": "Fikset sjeldne krasj ved endring av størrelsen på timer-widgeten på startskjermen."
+          },
+          {
+            "type": "fixed",
+            "text": "Fikset krasj ved start av timervarsler på Android 7.x-enheter."
+          }
+        ],
+        "ro": [
+          {
+            "type": "fixed",
+            "text": "Am remediat blocările ocazionale la pornirea cronometrului sau la redarea alarmei de final pe unele dispozitive."
+          },
+          {
+            "type": "fixed",
+            "text": "Am remediat blocările rare la redimensionarea widgetului cronometrului de pe ecranul de pornire."
+          },
+          {
+            "type": "fixed",
+            "text": "Am remediat blocările la pornirea notificărilor cronometrului pe dispozitivele Android 7.x."
+          }
+        ],
+        "sk": [
+          {
+            "type": "fixed",
+            "text": "Opravené občasné pády pri spustení časovača alebo prehrávaní záverečného alarmu na niektorých zariadeniach."
+          },
+          {
+            "type": "fixed",
+            "text": "Opravené zriedkavé pády pri zmene veľkosti widgetu časovača na domovskej obrazovke."
+          },
+          {
+            "type": "fixed",
+            "text": "Opravené pády pri spustení upozornení časovača na zariadeniach so systémom Android 7.x."
+          }
+        ],
+        "he": [
+          {
+            "type": "fixed",
+            "text": "תוקנו קריסות מזדמנות בעת הפעלת הטיימר או השמעת התראת הסיום במכשירים מסוימים."
+          },
+          {
+            "type": "fixed",
+            "text": "תוקנו קריסות נדירות בעת שינוי גודל ווידג׳ט הטיימר במסך הבית."
+          },
+          {
+            "type": "fixed",
+            "text": "תוקנו קריסות בעת הפעלת התראות הטיימר במכשירי Android 7.x."
+          }
+        ],
+        "ar": [
+          {
+            "type": "fixed",
+            "text": "تم إصلاح حالات التعطل العرضية عند بدء المؤقت أو عند تشغيل تنبيه الانتهاء على بعض الأجهزة."
+          },
+          {
+            "type": "fixed",
+            "text": "تم إصلاح حالات التعطل النادرة عند تغيير حجم أداة المؤقت في الشاشة الرئيسية."
+          },
+          {
+            "type": "fixed",
+            "text": "تم إصلاح حالات التعطل عند بدء إشعارات المؤقت على أجهزة Android 7.x."
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.2.15",
+      "build": 206,
+      "date": "2026-12-23",
+      "content": {
+        "en": [
+          {
+            "type": "new",
+            "text": "Timer widget editor: on the 2×2 size the progress bar is hidden automatically, and the “Show progress bar” switch is greyed out and off (restores your setting when resized back)."
+          },
+          {
+            "type": "improved",
+            "text": "Timer widget: on 2×2, the “N days left” pill is no longer clipped by the progress bar."
+          },
+          {
+            "type": "fixed",
+            "text": "Stats widget: follows the system light/dark mode automatically, even without opening the app or editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Stats widget: fixed white borders and blank bars turning white; translucent colors now look more natural."
+          }
+        ],
+        "zh": [
+          {
+            "type": "new",
+            "text": "计时小组件编辑页：2×2 尺寸下自动隐藏进度条，并将「显示进度条」开关置灰关闭（拖回大尺寸后恢复原设置）。"
+          },
+          {
+            "type": "improved",
+            "text": "计时小组件：2×2 下「还剩 N 天」胶囊不再被进度条挤出裁切。"
+          },
+          {
+            "type": "fixed",
+            "text": "统计小组件：支持跟随系统深浅色自动切换，不打开 App 或编辑页也能生效。"
+          },
+          {
+            "type": "fixed",
+            "text": "统计小组件：修复白色边框与空白柱体发白，半透明图形配色更自然。"
+          }
+        ],
+        "zh_TW": [
+          {
+            "type": "new",
+            "text": "計時小工具編輯頁：2×2 尺寸下自動隱藏進度條，並將「顯示進度條」開關置灰關閉（拖回大尺寸後恢復原設定）。"
+          },
+          {
+            "type": "improved",
+            "text": "計時小工具：2×2 下「還剩 N 天」膠囊不再被進度條擠出裁切。"
+          },
+          {
+            "type": "fixed",
+            "text": "統計小工具：支援跟隨系統深淺色自動切換，不開啟 App 或編輯頁也能生效。"
+          },
+          {
+            "type": "fixed",
+            "text": "統計小工具：修復白色邊框與空白柱體泛白，半透明圖形配色更自然。"
+          }
+        ],
+        "ja": [
+          {
+            "type": "new",
+            "text": "タイマーウィジェット編集画面：2×2 サイズではプログレスバーを自動的に非表示にし、「プログレスバーを表示」スイッチをグレーアウトしてオフにします（サイズを戻すと元の設定に復元）。"
+          },
+          {
+            "type": "improved",
+            "text": "タイマーウィジェット：2×2 でも「あと N 日」のピルがプログレスバーに押し出されて途切れなくなりました。"
+          },
+          {
+            "type": "fixed",
+            "text": "統計ウィジェット：アプリや編集画面を開かなくても、システムのライト/ダークモードに自動で追従します。"
+          },
+          {
+            "type": "fixed",
+            "text": "統計ウィジェット：白い枠線や空のバーが白くなる問題を修正し、半透明の色味がより自然になりました。"
+          }
+        ],
+        "ko": [
+          {
+            "type": "new",
+            "text": "타이머 위젯 편집 화면: 2×2 크기에서는 진행 표시줄이 자동으로 숨겨지고 ‘진행 표시줄 표시’ 스위치가 회색으로 비활성화됩니다(큰 크기로 되돌리면 원래 설정 복원)."
+          },
+          {
+            "type": "improved",
+            "text": "타이머 위젯: 2×2에서 ‘N일 남음’ 캡슐이 진행 표시줄에 밀려 잘리지 않습니다."
+          },
+          {
+            "type": "fixed",
+            "text": "통계 위젯: 앱이나 편집 화면을 열지 않아도 시스템 라이트/다크 모드를 자동으로 따릅니다."
+          },
+          {
+            "type": "fixed",
+            "text": "통계 위젯: 흰 테두리와 빈 막대가 하얗게 보이던 문제를 수정하고, 반투명 색상이 더 자연스러워졌습니다."
+          }
+        ],
+        "de": [
+          {
+            "type": "new",
+            "text": "Timer-Widget-Editor: Bei 2×2 wird der Fortschrittsbalken automatisch ausgeblendet und der Schalter „Fortschrittsbalken anzeigen“ ausgegraut und ausgeschaltet (beim Zurückziehen auf größere Größe wird die Einstellung wiederhergestellt)."
+          },
+          {
+            "type": "improved",
+            "text": "Timer-Widget: Bei 2×2 wird die „Noch N Tage“-Pille nicht mehr vom Fortschrittsbalken abgeschnitten."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistik-Widget: folgt automatisch dem hellen/dunklen Systemmodus, auch ohne App oder Editor zu öffnen."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistik-Widget: Weiße Rahmen und leere Balken werden nicht mehr weiß; halbtransparente Farben wirken natürlicher."
+          }
+        ],
+        "fr": [
+          {
+            "type": "new",
+            "text": "Éditeur du widget minuteur : en 2×2, la barre de progression est masquée automatiquement et l’interrupteur « Afficher la barre de progression » est grisé et désactivé (votre réglage est restauré en agrandissant à nouveau)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget minuteur : en 2×2, la pastille « N jours restants » n’est plus coupée par la barre de progression."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistiques : suit automatiquement le mode clair/sombre du système, même sans ouvrir l’app ni l’éditeur."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistiques : correction des bordures blanches et des barres vides qui blanchissaient ; les couleurs semi-transparentes sont plus naturelles."
+          }
+        ],
+        "es": [
+          {
+            "type": "new",
+            "text": "Editor del widget de temporizador: en 2×2 la barra de progreso se oculta automáticamente y el interruptor «Mostrar barra de progreso» se desactiva y queda en gris (al volver a un tamaño mayor se restaura tu ajuste)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget de temporizador: en 2×2 la cápsula «Quedan N días» ya no queda cortada por la barra de progreso."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget de estadísticas: sigue automáticamente el modo claro/oscuro del sistema, incluso sin abrir la app ni el editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget de estadísticas: corregidos los bordes blancos y las barras vacías que se veían blancas; los colores semitransparentes se ven más naturales."
+          }
+        ],
+        "it": [
+          {
+            "type": "new",
+            "text": "Editor del widget timer: in 2×2 la barra di avanzamento viene nascosta automaticamente e l’interruttore «Mostra barra di avanzamento» appare grigio e disattivato (riportando la dimensione maggiore torna l’impostazione originale)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget timer: in 2×2 la capsule «Mancano N giorni» non viene più tagliata dalla barra di avanzamento."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistiche: segue automaticamente il tema chiaro/scuro di sistema, anche senza aprire l’app o l’editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistiche: corretti bordo bianco e barre vuote che apparivano bianche; i colori semitrasparenti sono più naturali."
+          }
+        ],
+        "pt_BR": [
+          {
+            "type": "new",
+            "text": "Editor do widget de timer: em 2×2 a barra de progresso é ocultada automaticamente e a chave “Mostrar barra de progresso” fica desativada e cinza (ao voltar para um tamanho maior, sua configuração é restaurada)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget de timer: em 2×2 a cápsula “Faltam N dias” não é mais cortada pela barra de progresso."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget de estatísticas: segue automaticamente o modo claro/escuro do sistema, mesmo sem abrir o app ou o editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget de estatísticas: corrigidas bordas brancas e barras vazias que ficavam brancas; as cores semitransparentes ficaram mais naturais."
+          }
+        ],
+        "th": [
+          {
+            "type": "new",
+            "text": "หน้าตั้งค่าวิดเจ็ตตัวจับเวลา: ขนาด 2×2 จะซ่อนแถบความคืบหน้าอัตโนมัติ และสวิตช์ “แสดงแถบความคืบหน้า” จะเป็นสีเทาและปิดอยู่ (เมื่อขยายกลับเป็นขนาดใหญ่ขึ้นจะคืนค่าที่ตั้งไว้)"
+          },
+          {
+            "type": "improved",
+            "text": "วิดเจ็ตตัวจับเวลา: ขนาด 2×2 ป้าย “เหลืออีก N วัน” ไม่ถูกแถบความคืบหน้าดันจนโดนตัดอีกแล้ว"
+          },
+          {
+            "type": "fixed",
+            "text": "วิดเจ็ตสถิติ: เปลี่ยนตามโหมดสว่าง/มืดของระบบอัตโนมัติ แม้ไม่เปิดแอปหรือหน้าตั้งค่า"
+          },
+          {
+            "type": "fixed",
+            "text": "วิดเจ็ตสถิติ: แก้ขอบสีขาวและแท่งว่างที่กลายเป็นสีขาว และสีโปร่งแสงดูเป็นธรรมชาติขึ้น"
+          }
+        ],
+        "hi": [
+          {
+            "type": "new",
+            "text": "टाइमर विजेट एडिटर: 2×2 आकार में प्रगति बार अपने आप छिप जाता है और “प्रगति बार दिखाएँ” स्विच ग्रे और बंद हो जाता है (बड़े आकार में वापस लाने पर आपकी सेटिंग बहाल हो जाती है)।"
+          },
+          {
+            "type": "improved",
+            "text": "टाइमर विजेट: 2×2 में “N दिन बाकी” पिल अब प्रगति बार से दबकर कटता नहीं है।"
+          },
+          {
+            "type": "fixed",
+            "text": "स्टैट्स विजेट: ऐप या एडिटर खोले बिना भी सिस्टम के लाइट/डार्क मोड का अपने आप पालन करता है।"
+          },
+          {
+            "type": "fixed",
+            "text": "स्टैट्स विजेट: सफ़ेद बॉर्डर और खाली बार के सफ़ेद दिखने की समस्या ठीक की गई; अर्ध-पारदर्शी रंग अब अधिक प्राकृतिक दिखते हैं।"
+          }
+        ],
+        "id": [
+          {
+            "type": "new",
+            "text": "Editor widget timer: pada ukuran 2×2 bilah progres disembunyikan otomatis dan sakelar “Tampilkan bilah progres” menjadi abu-abu dan nonaktif (pengaturan dipulihkan saat ukuran diperbesar lagi)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget timer: pada 2×2 pil “Tersisa N hari” tidak lagi terpotong oleh bilah progres."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistik: mengikuti mode terang/gelap sistem secara otomatis, bahkan tanpa membuka aplikasi atau editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistik: memperbaiki bingkai putih dan batang kosong yang tampak putih; warna semi-transparan kini terlihat lebih alami."
+          }
+        ],
+        "vi": [
+          {
+            "type": "new",
+            "text": "Trình chỉnh sửa tiện ích hẹn giờ: ở kích thước 2×2, thanh tiến trình tự động ẩn và công tắc “Hiển thị thanh tiến trình” bị xám và tắt (khi kéo lại kích thước lớn hơn sẽ khôi phục cài đặt)."
+          },
+          {
+            "type": "improved",
+            "text": "Tiện ích hẹn giờ: ở 2×2, nhãn “Còn N ngày” không còn bị thanh tiến trình cắt mất."
+          },
+          {
+            "type": "fixed",
+            "text": "Tiện ích thống kê: tự động theo chế độ sáng/tối của hệ thống, kể cả khi không mở ứng dụng hay trình chỉnh sửa."
+          },
+          {
+            "type": "fixed",
+            "text": "Tiện ích thống kê: sửa viền trắng và cột trống bị trắng; màu bán trong suốt trông tự nhiên hơn."
+          }
+        ],
+        "ru": [
+          {
+            "type": "new",
+            "text": "Редактор виджета таймера: в размере 2×2 полоса прогресса скрывается автоматически, а переключатель «Показывать полосу прогресса» становится серым и выключенным (при возврате к большему размеру настройка восстанавливается)."
+          },
+          {
+            "type": "improved",
+            "text": "Виджет таймера: в 2×2 плашка «Осталось N дн.» больше не обрезается полосой прогресса."
+          },
+          {
+            "type": "fixed",
+            "text": "Виджет статистики: автоматически следует светлой/тёмной теме системы, даже без открытия приложения или редактора."
+          },
+          {
+            "type": "fixed",
+            "text": "Виджет статистики: исправлены белая рамка и пустые столбцы, которые выглядели белыми; полупрозрачные цвета теперь выглядят естественнее."
+          }
+        ],
+        "tr": [
+          {
+            "type": "new",
+            "text": "Zamanlayıcı widget düzenleyicisi: 2×2 boyutta ilerleme çubuğu otomatik gizlenir ve “İlerleme çubuğunu göster” anahtarı gri ve kapalı olur (daha büyük boyuta dönünce ayarınız geri yüklenir)."
+          },
+          {
+            "type": "improved",
+            "text": "Zamanlayıcı widget: 2×2’de “N gün kaldı” rozeti artık ilerleme çubuğu tarafından kesilmiyor."
+          },
+          {
+            "type": "fixed",
+            "text": "İstatistik widget: uygulamayı veya düzenleyiciyi açmasanız bile sistemin açık/koyu modunu otomatik izler."
+          },
+          {
+            "type": "fixed",
+            "text": "İstatistik widget: beyaz çerçeve ve boş çubukların beyaz görünmesi düzeltildi; yarı saydam renkler daha doğal görünüyor."
+          }
+        ],
+        "nl": [
+          {
+            "type": "new",
+            "text": "Editor van timerwidget: bij 2×2 wordt de voortgangsbalk automatisch verborgen en staat de schakelaar ‘Voortgangsbalk tonen’ grijs en uit (bij groter maken wordt je instelling hersteld)."
+          },
+          {
+            "type": "improved",
+            "text": "Timerwidget: bij 2×2 wordt de badge ‘N dagen over’ niet meer afgesneden door de voortgangsbalk."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistiekwidget: volgt automatisch de lichte/donkere systeemmodus, ook zonder de app of editor te openen."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistiekwidget: witte randen en lege balken die wit oplichtten zijn verholpen; halftransparante kleuren zien er natuurlijker uit."
+          }
+        ],
+        "pl": [
+          {
+            "type": "new",
+            "text": "Edytor widżetu minutnika: w rozmiarze 2×2 pasek postępu jest automatycznie ukrywany, a przełącznik „Pokaż pasek postępu” jest wyszarzony i wyłączony (po powiększeniu przywracane jest ustawienie)."
+          },
+          {
+            "type": "improved",
+            "text": "Widżet minutnika: w 2×2 plakietka „Pozostało N dni” nie jest już przycinana przez pasek postępu."
+          },
+          {
+            "type": "fixed",
+            "text": "Widżet statystyk: automatycznie podąża za jasnym/ciemnym motywem systemu, nawet bez otwierania aplikacji ani edytora."
+          },
+          {
+            "type": "fixed",
+            "text": "Widżet statystyk: naprawiono białe obramowania i puste słupki, które wyglądały na białe; półprzezroczyste kolory wyglądają naturalniej."
+          }
+        ],
+        "sv": [
+          {
+            "type": "new",
+            "text": "Redigeraren för timerwidgeten: i 2×2 döljs förloppsindikatorn automatiskt och reglaget ”Visa förloppsindikator” blir grått och avstängt (inställningen återställs när du drar ut till större storlek)."
+          },
+          {
+            "type": "improved",
+            "text": "Timerwidgeten: i 2×2 klipps inte längre ”N dagar kvar”-brickan av förloppsindikatorn."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistikwidgeten: följer automatiskt systemets ljust/mörkt-läge, även utan att öppna appen eller redigeraren."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistikwidgeten: vita ramar och tomma staplar som blev vita är åtgärdade; halvgenomskinliga färger ser mer naturliga ut."
+          }
+        ],
+        "fil": [
+          {
+            "type": "new",
+            "text": "Editor ng timer widget: sa 2×2 awtomatikong nakatago ang progress bar at naka-gray at off ang “Ipakita ang progress bar” switch (ibinabalik ang setting kapag pinalaki ulit)."
+          },
+          {
+            "type": "improved",
+            "text": "Timer widget: sa 2×2 hindi na hinihiwa ng progress bar ang “N araw na lang” pill."
+          },
+          {
+            "type": "fixed",
+            "text": "Stats widget: awtomatikong sumusunod sa light/dark mode ng system kahit hindi binubuksan ang app o editor."
+          },
+          {
+            "type": "fixed",
+            "text": "Stats widget: inayos ang puting border at blangkong bar na nagiging puti; mas natural na ngayon ang semi-transparent na kulay."
+          }
+        ],
+        "cs": [
+          {
+            "type": "new",
+            "text": "Editor widgetu časovače: při velikosti 2×2 se ukazatel průběhu automaticky skryje a přepínač „Zobrazit ukazatel průběhu“ zešedne a vypne se (po zvětšení se nastavení obnoví)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget časovače: při 2×2 už štítek „Zbývá N dní“ neukrojí ukazatel průběhu."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistik: automaticky sleduje světlý/tmavý režim systému, i bez otevření aplikace nebo editoru."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget statistik: opraveny bílé rámečky a prázdné sloupce, které byly bílé; poloprůhledné barvy vypadají přirozeněji."
+          }
+        ],
+        "da": [
+          {
+            "type": "new",
+            "text": "Editor til timer-widget: ved 2×2 skjules statuslinjen automatisk, og kontakten »Vis statuslinje« bliver grå og slået fra (indstillingen gendannes, når du trækker den større igen)."
+          },
+          {
+            "type": "improved",
+            "text": "Timer-widget: ved 2×2 bliver »N dage tilbage«-mærket ikke længere skåret af statuslinjen."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistik-widget: følger automatisk systemets lyse/mørke tilstand, selv uden at appen eller editoren åbnes."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistik-widget: hvide kanter og tomme bjælker, der blev hvide, er rettet; halvgennemsigtige farver ser mere naturlige ud."
+          }
+        ],
+        "fi": [
+          {
+            "type": "new",
+            "text": "Ajastinwidgetin muokkain: 2×2-koossa edistymispalkki piilotetaan automaattisesti ja ”Näytä edistymispalkki” -kytkin muuttuu harmaaksi ja pois päältä (asetus palautuu, kun koko suurennetaan takaisin)."
+          },
+          {
+            "type": "improved",
+            "text": "Ajastinwidget: 2×2-koossa ”N päivää jäljellä” -merkki ei enää leikkaudu edistymispalkin takia."
+          },
+          {
+            "type": "fixed",
+            "text": "Tilastowidget: seuraa automaattisesti järjestelmän vaaleaa/tummaa tilaa, vaikka sovellusta tai muokkainta ei avattaisi."
+          },
+          {
+            "type": "fixed",
+            "text": "Tilastowidget: valkoiset reunat ja tyhjät palkit, jotka näkyivät valkoisina, on korjattu; puoliläpinäkyvät värit näyttävät luonnollisemmilta."
+          }
+        ],
+        "hu": [
+          {
+            "type": "new",
+            "text": "Időzítő-widget szerkesztője: 2×2 méretben a folyamatjelző automatikusan elrejtőzik, a „Folyamatjelző megjelenítése” kapcsoló pedig szürkén kikapcsolt állapotba kerül (nagyobb méretre visszahúzva az eredeti beállítás visszaáll)."
+          },
+          {
+            "type": "improved",
+            "text": "Időzítő-widget: 2×2 méretben a „Még N nap” címke nem lóg ki többé a folyamatjelző miatt."
+          },
+          {
+            "type": "fixed",
+            "text": "Statisztika-widget: automatikusan követi a rendszer világos/sötét módját, az alkalmazás vagy a szerkesztő megnyitása nélkül is."
+          },
+          {
+            "type": "fixed",
+            "text": "Statisztika-widget: javítva a fehér keret és az üres sávok fehéredése; az áttetsző színek természetesebben jelennek meg."
+          }
+        ],
+        "no": [
+          {
+            "type": "new",
+            "text": "Redigeringsvinduet for timer-widget: ved 2×2 skjules fremdriftslinjen automatisk, og bryteren «Vis fremdriftslinje» blir grå og avslått (innstillingen gjenopprettes når du drar den større igjen)."
+          },
+          {
+            "type": "improved",
+            "text": "Timer-widget: ved 2×2 blir ikke «N dager igjen»-merket kuttet av fremdriftslinjen lenger."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistikk-widget: følger automatisk systemets lyse/mørke modus, selv uten å åpne appen eller redigeringsvinduet."
+          },
+          {
+            "type": "fixed",
+            "text": "Statistikk-widget: hvite kanter og tomme søyler som ble hvite er rettet; halvgjennomsiktige farger ser mer naturlige ut."
+          }
+        ],
+        "ro": [
+          {
+            "type": "new",
+            "text": "Editorul widgetului de cronometru: la 2×2 bara de progres se ascunde automat și comutatorul „Afișează bara de progres” devine gri și oprit (setarea revine când mărești din nou)."
+          },
+          {
+            "type": "improved",
+            "text": "Widgetul de cronometru: la 2×2 pastila „Au mai rămas N zile” nu mai este tăiată de bara de progres."
+          },
+          {
+            "type": "fixed",
+            "text": "Widgetul de statistici: urmează automat modul luminos/întunecat al sistemului, chiar și fără a deschide aplicația sau editorul."
+          },
+          {
+            "type": "fixed",
+            "text": "Widgetul de statistici: s-au corectat marginile albe și barele goale care apăreau albe; culorile semitransparente arată mai natural."
+          }
+        ],
+        "sk": [
+          {
+            "type": "new",
+            "text": "Editor widgetu časovača: pri veľkosti 2×2 sa ukazovateľ priebehu automaticky skryje a prepínač „Zobraziť ukazovateľ priebehu“ zošedne a vypne sa (po zväčšení sa nastavenie obnoví)."
+          },
+          {
+            "type": "improved",
+            "text": "Widget časovača: pri 2×2 už štítok „Zostáva N dní“ neoreže ukazovateľ priebehu."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget štatistík: automaticky sleduje svetlý/tmavý režim systému, aj bez otvorenia aplikácie alebo editora."
+          },
+          {
+            "type": "fixed",
+            "text": "Widget štatistík: opravené biele rámčeky a prázdne stĺpce, ktoré boli biele; polopriesvitné farby vyzerajú prirodzenejšie."
+          }
+        ],
+        "he": [
+          {
+            "type": "new",
+            "text": "עורך ווידג׳ט הטיימר: בגודל 2×2 פס ההתקדמות מוסתר אוטומטית, ומתג «הצג פס התקדמות» הופך לאפור וכבוי (כשמגדילים בחזרה, ההגדרה משוחזרת)."
+          },
+          {
+            "type": "improved",
+            "text": "ווידג׳ט הטיימר: בגודל 2×2 התגית «נותרו N ימים» כבר לא נחתכת על ידי פס ההתקדמות."
+          },
+          {
+            "type": "fixed",
+            "text": "ווידג׳ט הסטטיסטיקות: עוקב אוטומטית אחר מצב בהיר/כהה של המערכת, גם בלי לפתוח את האפליקציה או את העורך."
+          },
+          {
+            "type": "fixed",
+            "text": "ווידג׳ט הסטטיסטיקות: תוקנו מסגרות לבנות ועמודות ריקות שהופיעו לבנות; צבעים שקופים למחצה נראים טבעיים יותר."
+          }
+        ],
+        "ar": [
+          {
+            "type": "new",
+            "text": "محرر أداة المؤقت: في حجم 2×2 يُخفى شريط التقدم تلقائيًا ويصبح مفتاح «إظهار شريط التقدم» رماديًا ومغلقًا (تتم استعادة الإعداد عند تكبير الحجم مرة أخرى)."
+          },
+          {
+            "type": "improved",
+            "text": "أداة المؤقت: في حجم 2×2 لم تعد شارة «متبقي N يوم» مقصوصة بسبب شريط التقدم."
+          },
+          {
+            "type": "fixed",
+            "text": "أداة الإحصاءات: تتبع تلقائيًا الوضع الفاتح/الداكن للنظام، حتى دون فتح التطبيق أو المحرر."
+          },
+          {
+            "type": "fixed",
+            "text": "أداة الإحصاءات: تم إصلاح الحدود البيضاء والأعمدة الفارغة التي كانت تظهر باللون الأبيض؛ أصبحت الألوان شبه الشفافة أكثر طبيعية."
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.2.15",
+      "build": 205,
+      "date": "2026-12-23",
+      "content": {
+        "en": [
+          {
+            "type": "new",
+            "text": "Focus stats widget: choose main/secondary metrics with 7-day bars or a 30-day heatmap, following your theme and system dark mode."
+          },
+          {
+            "type": "new",
+            "text": "Progress bar toggle added to the timer widget editor."
+          },
+          {
+            "type": "improved",
+            "text": "Stats and timer widget editors now use a draggable bottom panel with live preview."
+          }
+        ],
+        "zh": [
+          {
+            "type": "new",
+            "text": "专注统计小组件：可选主指标 / 次指标与 7 日柱状图、30 日热力图，支持跟随主题配色与系统深色模式。"
+          },
+          {
+            "type": "new",
+            "text": "计时小组件编辑页新增进度条显示开关。"
+          },
+          {
+            "type": "improved",
+            "text": "统计 / 计时小组件编辑页改为可拖拽底部面板，并支持实时预览。"
+          }
+        ],
+        "zh_TW": [
+          {
+            "type": "new",
+            "text": "專注統計小工具：可選主指標 / 次指標與 7 日柱狀圖、30 日熱力圖，支援跟隨主題配色與系統深色模式。"
+          },
+          {
+            "type": "new",
+            "text": "計時小工具編輯頁新增進度條顯示開關。"
+          },
+          {
+            "type": "improved",
+            "text": "統計 / 計時小工具編輯頁改為可拖曳底部面板，並支援即時預覽。"
+          }
+        ],
+        "ja": [
+          {
+            "type": "new",
+            "text": "フォーカス統計ウィジェット：メイン / サブ指標と7日間バー・30日間ヒートマップを選択でき、テーマ配色とシステムダークモードに対応します。"
+          },
+          {
+            "type": "new",
+            "text": "タイマーウィジェットの編集画面に進捗バー表示の切り替えを追加しました。"
+          },
+          {
+            "type": "improved",
+            "text": "統計 / タイマーウィジェットの編集画面をドラッグ可能なボトムパネルに変更し、ライブプレビューに対応しました。"
+          }
+        ],
+        "ko": [
+          {
+            "type": "new",
+            "text": "집중 통계 위젯: 주요/보조 지표와 7일 막대, 30일 히트맵을 선택할 수 있으며 테마 색상과 시스템 다크 모드를 따릅니다."
+          },
+          {
+            "type": "new",
+            "text": "타이머 위젯 편집 화면에 진행 바 표시 전환을 추가했습니다."
+          },
+          {
+            "type": "improved",
+            "text": "통계/타이머 위젯 편집 화면을 드래그 가능한 하단 패널로 변경하고 실시간 미리보기를 지원합니다."
+          }
+        ],
+        "de": [
+          {
+            "type": "new",
+            "text": "Fokus-Statistik-Widget: Haupt-/Nebenwert sowie 7-Tage-Balken oder 30-Tage-Heatmap wählbar, mit Themenfarben und System-Dunkelmodus."
+          },
+          {
+            "type": "new",
+            "text": "Schalter für die Fortschrittsbalken-Anzeige im Timer-Widget-Editor."
+          },
+          {
+            "type": "improved",
+            "text": "Editoren für Statistik- und Timer-Widget nutzen jetzt ein verschiebbares unteres Panel mit Live-Vorschau."
+          }
+        ],
+        "fr": [
+          {
+            "type": "new",
+            "text": "Widget de statistiques de concentration : indicateur principal/secondaire, barres sur 7 jours ou carte thermique sur 30 jours, avec thème et mode sombre système."
+          },
+          {
+            "type": "new",
+            "text": "Option d'affichage de la barre de progression dans l'éditeur du widget minuteur."
+          },
+          {
+            "type": "improved",
+            "text": "Les éditeurs des widgets de statistiques et minuteur utilisent désormais un panneau inférieur déplaçable avec aperçu en direct."
+          }
+        ],
+        "es": [
+          {
+            "type": "new",
+            "text": "Widget de estadísticas de concentración: métrica principal/secundaria, barras de 7 días o mapa de calor de 30 días, con tema y modo oscuro del sistema."
+          },
+          {
+            "type": "new",
+            "text": "Opción para mostrar la barra de progreso en el editor del widget de temporizador."
+          },
+          {
+            "type": "improved",
+            "text": "Los editores de los widgets de estadísticas y temporizador ahora usan un panel inferior arrastrable con vista previa en vivo."
+          }
+        ],
+        "it": [
+          {
+            "type": "new",
+            "text": "Widget statistiche di concentrazione: metrica principale/secondaria, barre a 7 giorni o mappa di calore a 30 giorni, con tema e modalità scura di sistema."
+          },
+          {
+            "type": "new",
+            "text": "Opzione di visualizzazione della barra di avanzamento nell'editor del widget timer."
+          },
+          {
+            "type": "improved",
+            "text": "Gli editor dei widget statistiche e timer ora usano un pannello inferiore trascinabile con anteprima dal vivo."
+          }
+        ],
+        "pt_BR": [
+          {
+            "type": "new",
+            "text": "Widget de estatísticas de foco: métrica principal/secundária, barras de 7 dias ou mapa de calor de 30 dias, com tema e modo escuro do sistema."
+          },
+          {
+            "type": "new",
+            "text": "Opção de exibir barra de progresso no editor do widget de temporizador."
+          },
+          {
+            "type": "improved",
+            "text": "Os editores dos widgets de estatísticas e temporizador agora usam um painel inferior arrastável com prévia ao vivo."
+          }
+        ],
+        "th": [
+          {
+            "type": "new",
+            "text": "วิดเจ็ตสถิติการโฟกัส: เลือกตัวชี้วัดหลัก/รอง แท่ง 7 วัน หรือฮีตแมป 30 วัน พร้อมตามสีธีมและโหมดมืดของระบบ"
+          },
+          {
+            "type": "new",
+            "text": "เพิ่มสวิตช์แสดงแถบความคืบหน้าในหน้าต่างแก้ไขวิดเจ็ตตัวจับเวลา"
+          },
+          {
+            "type": "improved",
+            "text": "หน้าต่างแก้ไขวิดเจ็ตสถิติ/ตัวจับเวลาเปลี่ยนเป็นแผงล่างที่เลื่อนได้พร้อมตัวอย่างแบบเรียลไทม์"
+          }
+        ],
+        "hi": [
+          {
+            "type": "new",
+            "text": "फ़ोकस आँकड़े विजेट: मुख्य/द्वितीयक मीट्रिक, 7-दिन बार या 30-दिन हीटमैप, थीम रंग और सिस्टम डार्क मोड के साथ।"
+          },
+          {
+            "type": "new",
+            "text": "टाइमर विजेट एडिटर में प्रगति बार दिखाने का स्विच।"
+          },
+          {
+            "type": "improved",
+            "text": "आँकड़े/टाइमर विजेट एडिटर अब लाइव प्रीव्यू के साथ खींचने योग्य निचला पैनल हैं।"
+          }
+        ],
+        "id": [
+          {
+            "type": "new",
+            "text": "Widget statistik fokus: metrik utama/sekunder, batang 7 hari atau peta panas 30 hari, mengikuti warna tema dan mode gelap sistem."
+          },
+          {
+            "type": "new",
+            "text": "Sakelar tampilkan bilah progres di editor widget timer."
+          },
+          {
+            "type": "improved",
+            "text": "Editor widget statistik/timer kini memakai panel bawah yang dapat digeser dengan pratinjau langsung."
+          }
+        ],
+        "vi": [
+          {
+            "type": "new",
+            "text": "Tiện ích thống kê tập trung: chọn chỉ số chính/phụ, cột 7 ngày hoặc bản đồ nhiệt 30 ngày, theo màu chủ đề và chế độ tối hệ thống."
+          },
+          {
+            "type": "new",
+            "text": "Thêm tùy chọn hiển thị thanh tiến trình trong trình sửa tiện ích hẹn giờ."
+          },
+          {
+            "type": "improved",
+            "text": "Trình sửa tiện ích thống kê/hẹn giờ dùng bảng dưới kéo được, có xem trước trực tiếp."
+          }
+        ],
+        "ru": [
+          {
+            "type": "new",
+            "text": "Виджет статистики фокуса: основной/дополнительный показатель, столбцы за 7 дней или тепловая карта за 30 дней, с цветами темы и системной тёмной темой."
+          },
+          {
+            "type": "new",
+            "text": "Переключатель показа полосы прогресса в редакторе виджета таймера."
+          },
+          {
+            "type": "improved",
+            "text": "Редакторы виджетов статистики и таймера теперь используют перетаскиваемую нижнюю панель с предпросмотром в реальном времени."
+          }
+        ],
+        "tr": [
+          {
+            "type": "new",
+            "text": "Odak istatistik widget'ı: ana/ikincil metrik, 7 günlük çubuklar veya 30 günlük ısı haritası; tema renklerini ve sistem koyu modunu izler."
+          },
+          {
+            "type": "new",
+            "text": "Zamanlayıcı widget'ı düzenleyicisine ilerleme çubuğu gösterme anahtarı eklendi."
+          },
+          {
+            "type": "improved",
+            "text": "İstatistik/zamanlayıcı widget'ı düzenleyicileri artık canlı önizlemeli sürüklenebilir alt panel kullanıyor."
+          }
+        ],
+        "nl": [
+          {
+            "type": "new",
+            "text": "Focusstatistiekwidget: hoofd-/nevenmetriek, 7-daagse balken of 30-daagse heatmap, volgt themakleuren en systeemdonkere modus."
+          },
+          {
+            "type": "new",
+            "text": "Schakelaar voor voortgangsbalk in de editor van de timerwidget."
+          },
+          {
+            "type": "improved",
+            "text": "Editors van statistiek- en timerwidgets gebruiken nu een versleepbaar onderpaneel met live voorbeeld."
+          }
+        ],
+        "pl": [
+          {
+            "type": "new",
+            "text": "Widget statystyk skupienia: główny/dodatkowy wskaźnik, słupki 7-dniowe lub mapa ciepła 30 dni, zgodne z motywem i systemowym trybem ciemnym."
+          },
+          {
+            "type": "new",
+            "text": "Przełącznik wyświetlania paska postępu w edytorze widgetu timera."
+          },
+          {
+            "type": "improved",
+            "text": "Edytory widgetów statystyk i timera korzystają teraz z przesuwanego dolnego panelu z podglądem na żywo."
+          }
+        ],
+        "sv": [
+          {
+            "type": "new",
+            "text": "Fokusstatistikwidget: huvud-/sekundärt mått, 7-dagars staplar eller 30-dagars värmekarta, följer temafärger och systemets mörka läge."
+          },
+          {
+            "type": "new",
+            "text": "Reglage för att visa förloppsindikator i timerwidgetens redigerare."
+          },
+          {
+            "type": "improved",
+            "text": "Redigerarna för statistik- och timerwidget använder nu en flyttbar nedre panel med liveförhandsvisning."
+          }
+        ],
+        "fil": [
+          {
+            "type": "new",
+            "text": "Focus stats widget: pangunahing/pangalawang sukatan, 7-araw na bar o 30-araw na heatmap, sumusunod sa kulay ng tema at system dark mode."
+          },
+          {
+            "type": "new",
+            "text": "Switch para ipakita ang progress bar sa editor ng timer widget."
+          },
+          {
+            "type": "improved",
+            "text": "Gumagamit na ng naia-drag na bottom panel ang editors ng stats/timer widget, may live preview."
+          }
+        ],
+        "cs": [
+          {
+            "type": "new",
+            "text": "Widget statistik soustředění: hlavní/vedlejší metrika, 7denní sloupce nebo 30denní tepelná mapa, podle barev motivu a systémového tmavého režimu."
+          },
+          {
+            "type": "new",
+            "text": "Přepínač zobrazení pruhu průběhu v editoru widgetu časovače."
+          },
+          {
+            "type": "improved",
+            "text": "Editors widgetů statistik a časovače nyní používají přetahovatelný spodní panel s živým náhledem."
+          }
+        ],
+        "da": [
+          {
+            "type": "new",
+            "text": "Fokusstatistikwidget: hoved-/sekundær måling, 7-dages søjler eller 30-dages heatmap, følger temafarver og systemets mørke tilstand."
+          },
+          {
+            "type": "new",
+            "text": "Til/fra-knap til visning af statuslinje i timerwidgettens editor."
+          },
+          {
+            "type": "improved",
+            "text": "Editorerne til statistik- og timerwidget bruger nu et trækbart bundpanel med live forhåndsvisning."
+          }
+        ],
+        "fi": [
+          {
+            "type": "new",
+            "text": "Keskittymistilastowidget: pää-/toissijainen mittari, 7 päivän pylväät tai 30 päivän lämpökartta, seuraa teemavärejä ja järjestelmän tummaa tilaa."
+          },
+          {
+            "type": "new",
+            "text": "Kytkin edistymispalkin näyttämiseen ajastinwidgetin muokkaimessa."
+          },
+          {
+            "type": "improved",
+            "text": "Tilasto- ja ajastinwidgetien muokkaimet käyttävät nyt vedettävää alapaneelia ja live-esikatselua."
+          }
+        ],
+        "hu": [
+          {
+            "type": "new",
+            "text": "Fókuszstatisztika-widget: fő-/másodlagos mutató, 7 napos oszlopok vagy 30 napos hőtérkép, követi a témaszíneket és a rendszer sötét módját."
+          },
+          {
+            "type": "new",
+            "text": "Folyamatjelző megjelenítésének kapcsolója az időzítő widget szerkesztőjében."
+          },
+          {
+            "type": "improved",
+            "text": "A statisztikai és időzítő widget szerkesztője húzható alsó panelt és élő előnézetet használ."
+          }
+        ],
+        "no": [
+          {
+            "type": "new",
+            "text": "Fokusstatistikkwidget: hoved-/sekundærmåling, 7-dagers søyler eller 30-dagers varmekart, følger temafarger og systemets mørke modus."
+          },
+          {
+            "type": "new",
+            "text": "Bryter for å vise fremdriftslinje i timerwidgetens redigerer."
+          },
+          {
+            "type": "improved",
+            "text": "Redigererne for statistikk- og timerwidget bruker nå et flyttbart bunnpanel med live forhåndsvisning."
+          }
+        ],
+        "ro": [
+          {
+            "type": "new",
+            "text": "Widget statistici de concentrare: metrică principală/secundară, bare de 7 zile sau hartă termică de 30 de zile, cu tema și modul întunecat al sistemului."
+          },
+          {
+            "type": "new",
+            "text": "Comutator pentru afișarea barei de progres în editorul widgetului cronometru."
+          },
+          {
+            "type": "improved",
+            "text": "Editoarele widgeturilor de statistici și cronometru folosesc acum un panou inferior glisabil cu previzualizare live."
+          }
+        ],
+        "sk": [
+          {
+            "type": "new",
+            "text": "Widget štatistík sústredenia: hlavná/vedľajšia metrika, 7-dňové stĺpce alebo 30-dňová tepelná mapa, podľa farieb motívu a systémového tmavého režimu."
+          },
+          {
+            "type": "new",
+            "text": "Prepínač zobrazenia pruhu priebehu v editore widgetu časovača."
+          },
+          {
+            "type": "improved",
+            "text": "Editory widgetov štatistík a časovača teraz používajú presúvateľný spodný panel so živým náhľadom."
+          }
+        ],
+        "he": [
+          {
+            "type": "new",
+            "text": "יישומון נתוני מיקוד: מדד ראשי/משני, עמודות 7 ימים או מפת חום ל-30 יום, תואם לערכת הנושא ולמצב הכהה של המערכת."
+          },
+          {
+            "type": "new",
+            "text": "מתג להצגת פס התקדמות בעורך יישומון הטיימר."
+          },
+          {
+            "type": "improved",
+            "text": "עורכי יישומוני הנתונים והטיימר משתמשים כעת בפאנל תחתון נגרר עם תצוגה חיה."
+          }
+        ],
+        "ar": [
+          {
+            "type": "new",
+            "text": "أداة إحصاءات التركيز: المقياس الرئيسي/الثانوي وأعمدة 7 أيام أو خريطة حرارية لـ 30 يومًا، مع ألوان الثيم والوضع الداكن للنظام."
+          },
+          {
+            "type": "new",
+            "text": "مفتاح لعرض شريط التقدم في محرر أداة المؤقت."
+          },
+          {
+            "type": "improved",
+            "text": "محررا أداتي الإحصاءات والمؤقت يستخدمان الآن لوحة سفلية قابلة للسحب مع معاينة مباشرة."
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.2.15",
+      "build": 204,
+      "date": "2026-12-21",
+      "content": {
+        "en": [
+          "Smoother transitions between standard and Zen mode",
+          "More theme polish and finer animation details",
+          "Screen frost is now off by default — you can turn it on in Settings"
+        ],
+        "zh": [
+          "优化标准模式与 Zen 模式的切换流畅度",
+          "更多主题细节打磨与动画优化",
+          "「屏幕结霜」改为默认关闭，可在设置中手动开启"
+        ],
+        "zh_TW": [
+          "優化標準模式與 Zen 模式的切換流暢度",
+          "更多主題細節打磨與動畫優化",
+          "「螢幕結霜」改為預設關閉，可在設定中手動開啟"
+        ],
+        "ja": [
+          "標準モードと Zen モードの切り替えをより滑らかに",
+          "テーマの細部とアニメーションをさらに磨き込み",
+          "「画面の霜」はデフォルトでオフになりました（設定でオンにできます）"
+        ],
+        "ko": [
+          "표준 모드와 Zen 모드 전환을 더 부드럽게",
+          "더 많은 테마 디테일과 애니메이션 다듬기",
+          "화면 서리 효과가 기본적으로 꺼지도록 변경되었습니다(설정에서 켤 수 있음)"
+        ],
+        "de": [
+          "Flüssigere Übergänge zwischen Standard- und Zen-Modus",
+          "Mehr Theme-Feinschliff und Animationsdetails",
+          "Bildschirmfrost ist jetzt standardmäßig aus – kann in den Einstellungen aktiviert werden"
+        ],
+        "fr": [
+          "Transitions plus fluides entre le mode standard et le mode Zen",
+          "Plus de finitions de thèmes et de détails d'animation",
+          "Le givre d'écran est désormais désactivé par défaut — activez-le dans les Réglages"
+        ],
+        "es": [
+          "Transiciones más fluidas entre el modo estándar y el modo Zen",
+          "Más pulido de temas y detalles de animación",
+          "La escarcha de pantalla ahora está desactivada por defecto; actívala en Ajustes"
+        ],
+        "it": [
+          "Transizioni più fluide tra modalità standard e Zen",
+          "Più rifiniture dei temi e dettagli di animazione",
+          "Il ghiaccio sullo schermo è ora disattivato per impostazione predefinita — attivalo nelle Impostazioni"
+        ],
+        "pt_BR": [
+          "Transições mais suaves entre o modo padrão e o Zen",
+          "Mais polimento de temas e detalhes de animação",
+          "O gelo na tela agora vem desativado por padrão — ative-o nas Configurações"
+        ],
+        "th": [
+          "การสลับระหว่างโหมดมาตรฐานกับโหมด Zen ลื่นไหลขึ้น",
+          "ขัดเกลาธีมและรายละเอียดแอนิเมชันเพิ่มเติม",
+          "เอฟเฟกต์น้ำค้างแข็งบนหน้าจอปิดไว้เป็นค่าเริ่มต้นแล้ว เปิดได้ในการตั้งค่า"
+        ],
+        "hi": [
+          "सामान्य और Zen मोड के बीच आसान ट्रांज़िशन",
+          "थीम की और बारीकियाँ और एनिमेशन सुधार",
+          "स्क्रीन फ्रॉस्ट अब डिफ़ॉल्ट रूप से बंद है — इसे सेटिंग्स में चालू करें"
+        ],
+        "id": [
+          "Transisi lebih mulus antara mode standar dan Zen",
+          "Lebih banyak polesan tema dan detail animasi",
+          "Efek embun beku layar kini nonaktif secara default — aktifkan di Pengaturan"
+        ],
+        "vi": [
+          "Chuyển cảnh mượt hơn giữa chế độ tiêu chuẩn và Zen",
+          "Tinh chỉnh thêm chủ đề và chi tiết hoạt ảnh",
+          "Hiệu ứng băng giá màn hình giờ mặc định tắt — bật trong Cài đặt"
+        ],
+        "ru": [
+          "Более плавные переходы между стандартным и Zen-режимом",
+          "Больше проработки тем и деталей анимации",
+          "Эффект инея на экране теперь отключён по умолчанию — включите его в настройках"
+        ],
+        "tr": [
+          "Standart ve Zen modu arasında daha akıcı geçişler",
+          "Daha fazla tema detayı ve animasyon iyileştirmesi",
+          "Ekran donuğu artık varsayılan olarak kapalı — Ayarlar'dan açabilirsiniz"
+        ],
+        "nl": [
+          "Vloeiendere overgangen tussen standaard- en Zen-modus",
+          "Meer themadetails en animatieverfijning",
+          "Schermvorst staat nu standaard uit — schakel het in via Instellingen"
+        ],
+        "pl": [
+          "Płynniejsze przejścia między trybem standardowym a Zen",
+          "Więcej dopracowanych motywów i detali animacji",
+          "Szron na ekranie jest teraz domyślnie wyłączony — włącz go w Ustawieniach"
+        ],
+        "sv": [
+          "Smidigare övergångar mellan standard- och Zen-läge",
+          "Mer temadetaljer och animationsputsning",
+          "Skärmfrost är nu avstängt som standard – aktivera det i Inställningar"
+        ],
+        "fil": [
+          "Mas maayos na paglipat sa pagitan ng standard at Zen mode",
+          "Higit pang polish sa tema at detalye ng animation",
+          "Naka-off na ngayon bilang default ang screen frost — i-on ito sa Mga Setting"
+        ],
+        "cs": [
+          "Plynulejší přechody mezi standardním a Zen režimem",
+          "Více vyladěných motivů a detailů animací",
+          "Námraza na obrazovce je nyní ve výchozím nastavení vypnutá — zapnete ji v Nastavení"
+        ],
+        "da": [
+          "Blødere overgange mellem standard- og Zen-tilstand",
+          "Mere temapolering og animationsdetaljer",
+          "Skærmfrost er nu slået fra som standard – slå det til i Indstillinger"
+        ],
+        "fi": [
+          "Sujuvammat siirtymät perustilan ja Zen-tilan välillä",
+          "Lisää teemojen viimeistelyä ja animaatiotarkkuutta",
+          "Näytön huurre on nyt oletuksena pois päältä – voit ottaa sen käyttöön Asetuksista"
+        ],
+        "hu": [
+          "Gördülékenyebb váltás a normál és a Zen mód között",
+          "Több témacsillagozás és animációs finomítás",
+          "A képernyőzúzmara mostantól alapértelmezés szerint ki van kapcsolva – a Beállításokban bekapcsolható"
+        ],
+        "no": [
+          "Mykere overganger mellom standard- og Zen-modus",
+          "Mer temapolering og animasjonsdetaljer",
+          "Skjermfrost er nå av som standard – slå det på i Innstillinger"
+        ],
+        "ro": [
+          "Tranziții mai fluide între modul standard și Zen",
+          "Mai multe finisaje de teme și detalii de animație",
+          "Gheața pe ecran este acum dezactivată implicit — activeaz-o din Setări"
+        ],
+        "sk": [
+          "Plynulejšie prechody medzi štandardným a Zen režimom",
+          "Viac vyladených tém a detailov animácií",
+          "Námraza na obrazovke je teraz predvolene vypnutá — zapnete ju v Nastaveniach"
+        ],
+        "he": [
+          "מעברים חלקים יותר בין מצב רגיל למצב Zen",
+          "יותר ליטוש ערכות נושא ופרטי אנימציה",
+          "כפור המסך מושבת כעת כברירת מחדל — ניתן להפעיל אותו בהגדרות"
+        ],
+        "ar": [
+          "انتقالات أكثر سلاسة بين الوضع القياسي ووضع Zen",
+          "المزيد من تحسين السمات وتفاصيل الحركات",
+          "تأثير الصقيع على الشاشة أصبح معطلاً افتراضيًا — يمكنك تفعيله من الإعدادات"
+        ]
+      }
+    },
+    {
+      "version": "1.2.14",
+      "build": 202,
+      "date": "2026-12-18",
+      "content": {
+        "en": [
+          "🎄 Christmas theme: golden sand, festive green, snow inside the glass, snowy video and bell sound.",
+          "🕒 Home widget: 4x2/2x2/2x4, keeps counting when closed; long-press for recent durations; daily reminder.",
+          "🧊 Screen frost: grows and melts at the edges when idle; fills fast in focus, breathes gently, recedes on pause, and finger trails heal.",
+          "⏳ Flip clock: dimensional flip with perspective, landing bounce and crisp sound.",
+          "🎁 Pulse animation is now free."
+        ],
+        "zh": [
+          "🎄 圣诞主题：金砂缓缓流动、圣诞绿界面、瓶内飘雪，配雪景视频背景和铃铛点击音。",
+          "🕒 桌面小组件：4×2 / 2×2 / 2×4 规格，App 关闭也继续计时；长按图标直达最近时长，每日提醒可自选时间。",
+          "🧊 屏幕结霜：空闲时四周缓缓结霜又融化；专注时快速结满，内层霜斑轻轻呼吸，暂停缓慢消退，手指划过可擦出霜痕并慢慢长回。",
+          "⏳ 翻页时钟：更有立体感的翻页动画，带透视、落地回弹和清脆翻页声。",
+          "🎁 跃动动画免费：跃动动画改为免费使用。"
+        ],
+        "zh_TW": [
+          "🎄 聖誕主題：金砂緩緩流動、聖誕綠介面、瓶內飄雪，配雪景影片背景和鈴鐺點擊音。",
+          "🕒 桌面小工具：4×2 / 2×2 / 2×4 規格，App 關掉也繼續計時；長按圖示直達最近時長，每日提醒可自選時間。",
+          "🧊 螢幕結霜：空閒時四周緩緩結霜又融化；專注時快速結滿，內層霜斑輕輕呼吸，暫停緩慢消退，手指劃過可擦出霜痕並慢慢長回。",
+          "⏳ 翻頁時鐘：更有立體感的翻頁動畫，帶透視、落地回彈和清脆翻頁聲。",
+          "🎁 躍動動畫免費：躍動動畫改為免費使用。"
+        ],
+        "ja": [
+          "🎄 クリスマステーマ：金の砂、ホリデーグリーン、ガラス内の雪、雪の動画とベルの音。",
+          "🕒 ホームウィジェット：4×2/2×2/2×4、アプリを閉じても計時。長押しで最近の時間、毎日のリマインダーも設定可能。",
+          "🧊 画面の霜：待機中は端からゆっくり成長・融解。集中中はすぐ満ち、内側が静かに呼吸し、一時停止で後退、指の跡はゆっくり修復。",
+          "⏳ パタパタ時計：遠近感のある立体的な反転、着地の跳ね返りと軽快な音。",
+          "🎁 パルスアニメが無料に。"
+        ],
+        "ko": [
+          "🎄 크리스마스 테마: 금빛 모래, 홀리데이 그린, 유리 속 눈, 눈 내리는 영상과 종소리.",
+          "🕒 홈 위젯: 4×2/2×2/2×4, 앱을 닫아도 계속 작동; 길게 눌러 최근 시간, 매일 알림 설정.",
+          "🧊 화면 성에: 대기 중 가장자리에서 서서히 생기고 녹음; 집중 중에는 빠르게 차오르고, 안쪽이 부드럽게 숨쉬며, 일시정지 시 물러나고 손가락 자국은 천천히 회복.",
+          "⏳ 플립 시계: 원근감 있는 입체 반전, 착지 반동과 맑은 소리.",
+          "🎁 펄스 애니메이션이 무료가 되었습니다."
+        ],
+        "de": [
+          "🎄 Weihnachtsthema: goldener Sand, festliches Grün, Schnee im Glas, Schneevideo und Glöckchen.",
+          "🕒 Homescreen-Widget: 4×2/2×2/2×4, zählt bei geschlossener App weiter; langes Drücken für letzte Zeiten und tägliche Erinnerung.",
+          "🧊 Bildschirmfrost: bildet sich im Leerlauf an den Rändern und taut; bei Fokus schnell voll, atmet sanft, schwindet in Pause, Fingerspuren heilen.",
+          "⏳ Klappuhr: räumliches Umblättern mit Perspektive, Aufprall und klarem Ton.",
+          "🎁 Puls-Animation ist jetzt kostenlos."
+        ],
+        "fr": [
+          "🎄 Thème de Noël : sable doré, vert festif, neige dans le verre, vidéo enneigée et grelot.",
+          "🕒 Widget d'accueil : 4×2/2×2/2×4, continue même app fermée ; appui long pour les durées récentes et rappel quotidien.",
+          "🧊 Givre : se forme et fond sur les bords au repos ; en concentration il remplit vite, respire doucement, recule en pause et les traces de doigt se referment.",
+          "⏳ Horloge à volets : bascule en relief avec perspective, rebond à l'arrivée et son net.",
+          "🎁 L'animation pulsée est gratuite."
+        ],
+        "es": [
+          "🎄 Tema de Navidad: arena dorada, verde festivo, nieve en el cristal, vídeo nevado y campana.",
+          "🕒 Widget de inicio: 4×2/2×2/2×4, sigue contando con la app cerrada; pulsación larga para duraciones recientes y recordatorio diario.",
+          "🧊 Escarcha: crece y se derrite en los bordes en reposo; en concentración llena rápido, respira suave, retrocede en pausa y las marcas de dedo se curan.",
+          "⏳ Reloj de volteo: volteo con perspectiva, rebote al caer y sonido nítido.",
+          "🎁 La animación de pulso es gratis."
+        ],
+        "it": [
+          "🎄 Tema di Natale: sabbia dorata, verde festoso, neve nel vetro, video innevato e campanello.",
+          "🕒 Widget home: 4×2/2×2/2×4, continua ad app chiusa; pressione lunga per durate recenti e promemoria giornaliero.",
+          "🧊 Brina: cresce e si scioglie ai bordi in inattività; in concentrazione riempie presto, respira piano, si ritira in pausa e le tracce delle dita si rimarginano.",
+          "⏳ Orologio a palette: ribaltamento tridimensionale con prospettiva, rimbalzo e suono nitido.",
+          "🎁 L'animazione a impulsi è gratis."
+        ],
+        "pt_BR": [
+          "🎄 Tema de Natal: areia dourada, verde festivo, neve no vidro, vídeo nevado e sininho.",
+          "🕒 Widget da tela inicial: 4×2/2×2/2×4, continua com o app fechado; toque longo para durações recentes e lembrete diário.",
+          "🧊 Geada: cresce e derrete nas bordas em repouso; no foco enche rápido, respira suave, recua na pausa e as marcas dos dedos se recuperam.",
+          "⏳ Relógio de virada: virada tridimensional com perspectiva, quique e som nítido.",
+          "🎁 A animação de pulso agora é grátis."
+        ],
+        "th": [
+          "🎄 ธีมคริสต์มาส: ทรายทอง สีเขียวเทศกาล หิมะในแก้ว วิดีโอหิมะและเสียงกระดิ่ง",
+          "🕒 วิดเจ็ตหน้าจอหลัก: 4×2/2×2/2×4 นับต่อแม้ปิดแอป กดค้างเพื่อดูระยะเวลาล่าสุดและตั้งเตือนรายวัน",
+          "🧊 คราบน้ำแข็ง: ก่อตัวและละลายที่ขอบขณะว่าง ในโฟกัสจะเต็มเร็ว หายใจเบา ๆ ลดลงเมื่อหยุดพัก และรอยนิ้วจะค่อย ๆ คืนตัว",
+          "⏳ นาฬิกาพลิก: พลิกสามมิติพร้อมมุมมอง การเด้งตอนลงและเสียงชัด",
+          "🎁 แอนิเมชันพัลส์ฟรีแล้ว"
+        ],
+        "hi": [
+          "🎄 क्रिसमस थीम: सुनहरी रेत, त्योहारी हरा, काँच में बर्फ़, बर्फ़ीला वीडियो और घंटी की आवाज़।",
+          "🕒 होम विजेट: 4×2/2×2/2×4, ऐप बंद होने पर भी चलता है; पिछली अवधियों के लिए लंबा दबाएँ और रोज़ाना रिमाइंडर सेट करें।",
+          "🧊 स्क्रीन फ्रॉस्ट: खाली समय में किनारों पर बनता और पिघलता है; फ़ोकस में तेज़ी से भरता है, धीरे साँस लेता है, पॉज़ पर घटता है और उँगली के निशान भरते हैं।",
+          "⏳ फ्लिप घड़ी: परिप्रेक्ष्य, लैंडिंग बाउंस और स्पष्ट आवाज़ के साथ त्रि-आयामी फ्लिप।",
+          "🎁 पल्स एनिमेशन अब मुफ़्त है।"
+        ],
+        "id": [
+          "🎄 Tema Natal: pasir emas, hijau meriah, salju di dalam kaca, video bersalju dan suara lonceng.",
+          "🕒 Widget beranda: 4×2/2×2/2×4, tetap berjalan saat aplikasi ditutup; tekan lama untuk durasi terakhir dan pengingat harian.",
+          "🧊 Embun beku: tumbuh dan meleleh di tepi saat diam; saat fokus cepat penuh, bernapas lembut, surut saat jeda, dan jejak jari pulih perlahan.",
+          "⏳ Jam balik: animasi balik berdimensi dengan perspektif, pantulan mendarat dan suara tajam.",
+          "🎁 Animasi pulsa kini gratis."
+        ],
+        "vi": [
+          "🎄 Chủ đề Giáng Sinh: cát vàng, xanh lễ hội, tuyết trong kính, video tuyết và tiếng chuông.",
+          "🕒 Widget màn hình chính: 4×2/2×2/2×4, vẫn chạy khi đóng ứng dụng; nhấn giữ để xem thời lượng gần đây và nhắc nhở hằng ngày.",
+          "🧊 Sương giá: mọc và tan ở viền khi rảnh; khi tập trung lấp nhanh, khẽ \"thở\", lùi khi tạm dừng và vết ngón tay dần lành.",
+          "⏳ Đồng hồ lật: lật ba chiều có phối cảnh, nảy khi hạ và âm thanh rõ.",
+          "🎁 Hoạt ảnh xung hiện miễn phí."
+        ],
+        "ru": [
+          "🎄 Новогодняя тема: золотой песок, праздничная зелень, снег в стекле, снежное видео и звон колокольчика.",
+          "🕒 Виджет экрана: 4×2/2×2/2×4, считает при закрытом приложении; долгое нажатие для последних длительностей и ежедневное напоминание.",
+          "🧊 Иней: в покое растёт и тает по краям; в фокусе быстро заполняет, мягко дышит, на паузе отступает, а следы пальцев затягиваются.",
+          "⏳ Часы-перекидушка: объёмное перелистывание с перспективой, отскоком и чётким звуком.",
+          "🎁 Пульсирующая анимация бесплатна."
+        ],
+        "tr": [
+          "🎄 Noel teması: altın kum, bayram yeşili, camda kar, karlı video ve çan sesi.",
+          "🕒 Ana ekran widget'ı: 4×2/2×2/2×4, uygulama kapalıyken de sayar; son süreler için uzun basın ve günlük hatırlatma.",
+          "🧊 Ekran kırağı: boştayken kenarlarda oluşur ve erir; odakta hızla dolar, nazikçe nefes alır, duraklatınca geri çekilir ve parmak izleri iyileşir.",
+          "⏳ Çevirme saat: perspektifli üç boyutlu çevirme, iniş sekmesi ve net ses.",
+          "🎁 Nabız animasyonu artık ücretsiz."
+        ],
+        "nl": [
+          "🎄 Kerstthema: gouden zand, feestelijk groen, sneeuw in het glas, sneeuwvideo en belletje.",
+          "🕒 Startschermwidget: 4×2/2×2/2×4, telt door als de app dicht is; lang indrukken voor recente duur en dagelijkse herinnering.",
+          "🧊 Schermvorst: groeit en smelt aan de randen bij stilstand; bij focus snel vol, ademt zacht, trekt terug bij pauze en vingersporen herstellen.",
+          "⏳ Flapklok: ruimtelijke flip met perspectief, landingstuiter en helder geluid.",
+          "🎁 Pulsanimatie is nu gratis."
+        ],
+        "pl": [
+          "🎄 Motyw świąteczny: złoty piasek, świąteczna zieleń, śnieg w szkle, śnieżne wideo i dzwonek.",
+          "🕒 Widget ekranu: 4×2/2×2/2×4, liczy przy zamkniętej aplikacji; długie naciśnięcie dla ostatnich czasów i codzienne przypomnienie.",
+          "🧊 Szron: rośnie i topi się na krawędziach w spoczynku; w skupieniu szybko wypełnia, delikatnie oddycha, w pauzie ustępuje, a ślady palca się goją.",
+          "⏳ Zegar klapkowy: przestrzenne przewracanie z perspektywą, odbiciem i wyraźnym dźwiękiem.",
+          "🎁 Animacja pulsowania jest gratis."
+        ],
+        "sv": [
+          "🎄 Jultema: gyllene sand, festligt grönt, snö i glaset, snövideo och bjällra.",
+          "🕒 Startskärmswidget: 4×2/2×2/2×4, räknar vidare när appen är stängd; långt tryck för senaste längder och daglig påminnelse.",
+          "🧊 Skärmfrost: växer och smälter vid kanterna i vila; vid fokus fylls det snabbt, andas lugnt, drar sig tillbaka vid paus och fingeravtryck läks.",
+          "⏳ Vändklocka: rumslig vändning med perspektiv, landning och klart ljud.",
+          "🎁 Pulsanimationen är nu gratis."
+        ],
+        "cs": [
+          "🎄 Vánoční téma: zlatý písek, sváteční zeleň, sníh ve skle, zasněžené video a zvuk zvonku.",
+          "🕒 Widget na plochu: 4×2/2×2/2×4, počítá i po zavření aplikace; dlouhý stisk pro poslední délky a denní připomínku.",
+          "🧊 Námraza: v klidu se tvoří a taje u okrajů; při soustředění rychle zesílí, jemně dýchá, při pauze ustupuje a stopy prstu se zacelují.",
+          "⏳ Překlápěcí hodiny: prostorové překlápění s perspektivou, odskokem a jasným zvukem.",
+          "🎁 Pulzující animace je nyní zdarma."
+        ],
+        "da": [
+          "🎄 Jultema: gyldent sand, festlig grøn, sne i glasset, snevideobaggrund og klokkespil.",
+          "🕒 Startskærms-widget: 4×2/2×2/2×4, tæller videre når appen er lukket; langt tryk for seneste varigheder og daglig påmindelse.",
+          "🧊 Skærmfrost: dannes og smelter ved kanterne i tomgang; fylder hurtigt ved fokus, ånder roligt, trækker sig ved pause, og fingeraftryk heles.",
+          "⏳ Vendeklokke: rumlig vending med perspektiv, landing og klar lyd.",
+          "🎁 Pulsanimation er nu gratis."
+        ],
+        "fi": [
+          "🎄 Jouluteema: kultainen hiekka, juhlava vihreä, lumi lasissa, luminen video ja kulkunen.",
+          "🕒 Kotinäytön widget: 4×2/2×2/2×4, laskee myös suljettuna; pitkä painallus viime kestoille ja päivittäinen muistutus.",
+          "🧊 Näytön huurre: kasvaa ja sulaa reunoilla levossa; täyttyy nopeasti keskittyessä, hengittää kevyesti, vetäytyy tauolla ja sormenjäljet paranevat.",
+          "⏳ Kääntökello: tilallinen käännös perspektiivillä, laskeutumisponnahduksella ja kirkkaalla äänellä.",
+          "🎁 Pulssianimaatio on nyt ilmainen."
+        ],
+        "hu": [
+          "🎄 Karácsonyi téma: aranyhomok, ünnepi zöld, hó az üvegben, havas videó és csengettyű.",
+          "🕒 Kezdőképernyő-widget: 4×2/2×2/2×4, zárt app mellett is számol; hosszú nyomás a legutóbbi időtartamokhoz és napi emlékeztető.",
+          "🧊 Képernyő-dér: tétlenül nő és olvad a széleken; fókuszban gyorsan megtelik, finoman lélegzik, szünetben visszahúzódik, az ujjnyomok begyógyulnak.",
+          "⏳ Billenőóra: térhatású billenés perspektívával, landolási visszapattanással és tiszta hanggal.",
+          "🎁 A pulzáló animáció most ingyenes."
+        ],
+        "no": [
+          "🎄 Jultema: gyldent sand, festlig grønt, snø i glasset, snøvideo og bjelle.",
+          "🕒 Hjemmeskjerm-widget: 4×2/2×2/2×4, teller videre når appen er lukket; langt trykk for siste varigheter og daglig påminnelse.",
+          "🧊 Skjermfrost: vokser og smelter ved kantene i ro; ved fokus fylles det raskt, puster rolig, trekker seg ved pause og fingeravtrykk leges.",
+          "⏳ Vendeklokke: romlig vending med perspektiv, landing og klar lyd.",
+          "🎁 Pulsanimasjon er nå gratis."
+        ],
+        "ro": [
+          "🎄 Tema de Crăciun: nisip auriu, verde festiv, zăpadă în sticlă, video înzăpezit și clopoțel.",
+          "🕒 Widget ecran principal: 4×2/2×2/2×4, numără și cu aplicația închisă; apăsare lungă pentru durate recente și memento zilnic.",
+          "🧊 Brumă: crește și se topește pe margini în repaus; la focus se umple repede, respiră ușor, se retrage la pauză, iar urmele degetelor se vindecă.",
+          "⏳ Ceas cu clapete: întoarcere tridimensională cu perspectivă, rebound și sunet clar.",
+          "🎁 Animația puls este acum gratuită."
+        ],
+        "sk": [
+          "🎄 Vianočná téma: zlatý piesok, sviatočná zeleň, sneh v skle, zasnežené video a zvonček.",
+          "🕒 Widget na plochu: 4×2/2×2/2×4, počíta aj po zavretí aplikácie; dlhé stlačenie pre posledné dĺžky a denná pripomienka.",
+          "🧊 Námraza: v pokoji rastie a topí sa na okrajoch; pri sústredení rýchlo zaplní, jemne dýcha, pri pauze ustúpi a stopy prstov sa zacelia.",
+          "⏳ Preklápacie hodiny: priestorové preklápanie s perspektívou, odskokom a jasným zvukom.",
+          "🎁 Pulzujúca animácia je teraz zadarmo."
+        ],
+        "he": [
+          "🎄 ערכת חג המולד: חול זהוב, ירוק חגיגי, שלג בתוך הזכוכית, וידאו מושלג וצלצול פעמון.",
+          "🕒 ווידג'ט מסך הבית: 4×2/2×2/2×4, ממשיך לספור כשהאפליקציה סגורה; לחיצה ארוכה למשכים אחרונים ותזכורת יומית.",
+          "🧊 כפור מסך: גדל ונמס בשוליים במנוחה; בריכוז מתמלא מהר, נושם בעדינות, נסוג בהשהיה ועקבות אצבע מחלימים.",
+          "⏳ שעון מתהפך: היפוך תלת־ממדי עם פרספקטיבה, קפיצה בנחיתה וצליל חד.",
+          "🎁 אנימציית פעימה חינם כעת."
+        ],
+        "ar": [
+          "🎄 ثيم عيد الميلاد: رمل ذهبي، أجواء خضراء احتفالية، ثلج داخل الزجاج، خلفية فيديو ثلجية وصوت جرس.",
+          "🕒 أداة الشاشة الرئيسية: 4×2/2×2/2×4، تواصل العد عند إغلاق التطبيق؛ اضغط مطولًا لعرض المدد الأخيرة، مع تذكير يومي.",
+          "🧊 تجمّد الشاشة: يتكوّن ويذوب عند الحواف في وضع الخمول؛ يمتلئ سريعًا أثناء التركيز، ويتنفس بهدوء، ويتراجع عند الإيقاف المؤقت، وتلتئم آثار الإصبع تدريجيًا.",
+          "⏳ ساعة القلب: قلب ثلاثي الأبعاد بمنظور وارتداد عند الهبوط وصوت واضح.",
+          "🎁 حركة النبض أصبحت مجانية."
+        ]
+      }
+    }
+  ]
+}
